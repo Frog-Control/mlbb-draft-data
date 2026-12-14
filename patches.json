@@ -3024,8 +3024,3325 @@
       "summary": "Eudoraのリワーク（Superconductorを軸とした新キット）。Hanzo・Lukas・Suyou・Miyaをバフ、Aamon・Leomord・Sora・Yu Zhongをナーフ。UIアート刷新、Overdrive Mode復帰。※日付は2026-01-28を採用。Fandomのinfoboxには2026-01-08との記載もあり未確定。",
       "title": "Patch 2.1.47",
       "version": "2.1.47"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [
+        "Lord調整：基礎ゴールド 80→50、毎分の増加量 8→10。",
+        "Turtleナーフ：基礎ゴールド 40→30。",
+        "ミニオンバフ：遠距離ミニオンの基礎ゴールド 21→25。ミッドレーンの序中盤ファーム速度を向上。",
+        "クリープナーフ：序中盤のレジェンドクリープのゴールド報酬を削減（出典で数値確認できず概要のみ）。"
+      ],
+      "buffs": [
+        {
+          "detail": "スキル1 Headbuttのクールダウン 13-10秒→11-8.5秒。",
+          "en_keywords": [
+            "Headbutt",
+            "Skill 1",
+            "cooldown",
+            "Akai",
+            "buff"
+          ],
+          "hero": "Akai"
+        },
+        {
+          "detail": "ウルト Detona's Welcomeのクールダウン 60-50秒→50-40秒。",
+          "en_keywords": [
+            "Detona's Welcome",
+            "Ultimate",
+            "cooldown",
+            "Barats",
+            "buff"
+          ],
+          "hero": "Barats"
+        },
+        {
+          "detail": "属性 Attack Speed Ratio 40%→70%。中盤以降の戦闘力を強化。",
+          "en_keywords": [
+            "Attack Speed Ratio",
+            "Ling",
+            "buff"
+          ],
+          "hero": "Ling"
+        },
+        {
+          "detail": "ウルト King's Callingのスロウ 20%→30%、クールダウン 60-50秒→55-45秒。",
+          "en_keywords": [
+            "King's Calling",
+            "Ultimate",
+            "slow",
+            "cooldown",
+            "Minsitthar",
+            "buff"
+          ],
+          "hero": "Minsitthar"
+        }
+      ],
+      "date": "2025-12-31",
+      "items": [
+        "Genius Wand バフ：固有パッシブMagicの魔法防御低下 3+(0.3×ヒーローレベル)→2.5+(0.5×ヒーローレベル)/スタック。",
+        "Glowing Wand ナーフ：魔法攻撃 75→50。",
+        "Lightning Truncheon バフ：固有パッシブの基礎ダメージ 170→255。",
+        "War Axe ナーフ：スペルヴァンプ 12%→8%。",
+        "Wishing Lantern ナーフ：Butterfly Goddess発動に必要なダメージ 800→900。"
+      ],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "スキル2 Shield of Spiritの基礎ダメージ 180-255→140-265。序盤ダメージを削減。",
+          "en_keywords": [
+            "Shield of Spirit",
+            "Skill 2",
+            "base damage",
+            "damage",
+            "Baxia",
+            "nerf"
+          ],
+          "hero": "Baxia"
+        },
+        {
+          "detail": "ウルト Tsunami Slamのクールダウン 50-40秒→56-48秒。",
+          "en_keywords": [
+            "Tsunami Slam",
+            "Ultimate",
+            "cooldown",
+            "Kalea",
+            "nerf"
+          ],
+          "hero": "Kalea"
+        },
+        {
+          "detail": "ウルト Phantom Executionのクールダウン 27-21秒→36-28秒。",
+          "en_keywords": [
+            "Phantom Execution",
+            "Ultimate",
+            "cooldown",
+            "Lancelot",
+            "nerf"
+          ],
+          "hero": "Lancelot"
+        },
+        {
+          "detail": "ウルト Bravest Fighterのクールダウン 20-15秒→30-24秒。",
+          "en_keywords": [
+            "Bravest Fighter",
+            "Ultimate",
+            "cooldown",
+            "Lapu-Lapu",
+            "nerf"
+          ],
+          "hero": "Lapu-Lapu"
+        },
+        {
+          "detail": "スキル1 Void Blastの射程 5.7→5.5。カイト性能を抑制。",
+          "en_keywords": [
+            "Void Blast",
+            "Skill 1",
+            "range",
+            "Yve",
+            "nerf"
+          ],
+          "hero": "Yve"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "2.1.40a 2025-12-31 Akai Barats Ling Minsitthar Baxia Kalea Lancelot Lapu-Lapu Yve Genius Wand Glowing Wand Lightning Truncheon War Axe Wishing Lantern Patch 2.1.40a 競技向け小規模調整。Akai・Barats・Ling・Minsittharをバフ、Baxia・Kalea・Lancelot・Lapu-Lapu・Yveをナーフ。魔法装備とWar Axeを調整し、Lord/Turtle/ミニオンのゴールドを変更。出典により件数はヒーロー単位4バフ5ナーフ、スキル行単位では6バフ8ナーフ1調整と数え方が異なる。 Akai Headbutt Skill 1 cooldown Akai buff スキル1 Headbuttのクールダウン 13-10秒→11-8.5秒。 Barats Detona's Welcome Ultimate cooldown Barats buff ウルト Detona's Welcomeのクールダウン 60-50秒→50-40秒。 Ling Attack Speed Ratio Ling buff 属性 Attack Speed Ratio 40%→70%。中盤以降の戦闘力を強化。 Minsitthar King's Calling Ultimate slow cooldown Minsitthar buff ウルト King's Callingのスロウ 20%→30%、クールダウン 60-50秒→55-45秒。 Baxia Shield of Spirit Skill 2 base damage damage Baxia nerf スキル2 Shield of Spiritの基礎ダメージ 180-255→140-265。序盤ダメージを削減。 Kalea Tsunami Slam Ultimate cooldown Kalea nerf ウルト Tsunami Slamのクールダウン 50-40秒→56-48秒。 Lancelot Phantom Execution Ultimate cooldown Lancelot nerf ウルト Phantom Executionのクールダウン 27-21秒→36-28秒。 Lapu-Lapu Bravest Fighter Ultimate cooldown Lapu-Lapu nerf ウルト Bravest Fighterのクールダウン 20-15秒→30-24秒。 Yve Void Blast Skill 1 range Yve nerf スキル1 Void Blastの射程 5.7→5.5。カイト性能を抑制。 Genius Wand バフ：固有パッシブMagicの魔法防御低下 3+(0.3×ヒーローレベル)→2.5+(0.5×ヒーローレベル)/スタック。 Genius Wand Magic Glowing Wand ナーフ：魔法攻撃 75→50。 Glowing Wand Lightning Truncheon バフ：固有パッシブの基礎ダメージ 170→255。 Lightning Truncheon War Axe ナーフ：スペルヴァンプ 12%→8%。 War Axe Wishing Lantern ナーフ：Butterfly Goddess発動に必要なダメージ 800→900。 Wishing Lantern Butterfly Goddess Lord調整：基礎ゴールド 80→50、毎分の増加量 8→10。 Lord Turtleナーフ：基礎ゴールド 40→30。 Turtle ミニオンバフ：遠距離ミニオンの基礎ゴールド 21→25。ミッドレーンの序中盤ファーム速度を向上。 クリープナーフ：序中盤のレジェンドクリープのゴールド報酬を削減（出典で数値確認できず概要のみ）。",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/2.1.40a",
+      "summary": "競技向け小規模調整。Akai・Barats・Ling・Minsittharをバフ、Baxia・Kalea・Lancelot・Lapu-Lapu・Yveをナーフ。魔法装備とWar Axeを調整し、Lord/Turtle/ミニオンのゴールドを変更。出典により件数はヒーロー単位4バフ5ナーフ、スキル行単位では6バフ8ナーフ1調整と数え方が異なる。",
+      "title": "Patch 2.1.40a",
+      "version": "2.1.40a"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "新ヒーロー。パッシブ Mystic SurgeでウルトによりTank/Assassinスタイルを切替。スキル1 Sundering Strike、スキル2 Windstride、ウルト Shifting Skies（TankはStormbindで5回攻撃しスタン、AssassinはHeaven's Wrathで15回攻撃）。",
+          "en_keywords": [
+            "Mystic Surge",
+            "Tank",
+            "Assassin",
+            "Sundering Strike",
+            "Windstride",
+            "Shifting Skies",
+            "Stormbind",
+            "Heaven's Wrath",
+            "Passive",
+            "Ultimate"
+          ],
+          "hero": "Sora"
+        },
+        {
+          "detail": "パッシブ Smart Heartの移動速度ボーナス 7.5%/スタック→5%。スキル1 Love Wavesのクールダウン 7秒→8秒、憑依中はクールダウン50%短縮。ウルト Heartguardのクールダウン 20秒→60秒、憑依持続 12秒→20秒、シールドは解除まで持続、クールダウンは発動直後から開始。",
+          "en_keywords": [
+            "Smart Heart",
+            "Love Waves",
+            "Heartguard",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "movement speed",
+            "cooldown",
+            "shield",
+            "Angela"
+          ],
+          "hero": "Angela"
+        },
+        {
+          "detail": "スキル1のダメージ 300-400(+魔力90%)→300-500(+魔力100%)。スキル2のダメージ 250-375(+魔力50%)→150-275(+魔力30%)。",
+          "en_keywords": [
+            "Skill 1",
+            "Skill 2",
+            "damage",
+            "magic power",
+            "Nana",
+            "adjustment"
+          ],
+          "hero": "Nana"
+        },
+        {
+          "detail": "パッシブ Crimson Butterfliesのマナ回復 5%→3%、間隔 0.25秒→0.33秒。スキル2 Lantern Flareの基礎ダメージ 33-88(+魔力28%)→45-95(+魔力30%)、叩きつけ基礎ダメージ 300-800→200-300(+対象最大HP10-15%)、Soul Snare間隔 0.25秒→0.33秒、マナ消費方式を変更。ウルト Crimson BeaconのSoul Snare間隔 1秒→0.5秒。",
+          "en_keywords": [
+            "Crimson Butterflies",
+            "Lantern Flare",
+            "Soul Snare",
+            "Crimson Beacon",
+            "Passive",
+            "Skill 2",
+            "Ultimate",
+            "healing",
+            "base damage",
+            "damage"
+          ],
+          "hero": "Zhuxin"
+        }
+      ],
+      "battlefield": [
+        "Mythic BattlefieldをMythical Honor Battlefieldに改称し、専用ステータス調整はMythical Honor到達後のみ有効。",
+        "Mythical Honor Battlefield：ゴールドレーン攻城ミニオンの追加ゴールド 30%→40%、ベースタワーHP 7300→8200、ベースHP 7900→9000。",
+        "シーズン38終了・シーズン39開始（2025-12-18）。推奨レーン/装備を最適化。クイックコミュニケーションに信号4種追加。"
+      ],
+      "buffs": [
+        {
+          "detail": "スキル1 Annihilateのダメージ 215-390(+魔力60%)→400-600(+魔力100%)。各対象には1回のみ命中。",
+          "en_keywords": [
+            "Annihilate",
+            "Skill 1",
+            "damage",
+            "magic power",
+            "Atlas",
+            "buff"
+          ],
+          "hero": "Atlas"
+        },
+        {
+          "detail": "スキル2 Frosty Breezeに新効果：魔力100ごとに凍結時間+0.06秒。",
+          "en_keywords": [
+            "Frosty Breeze",
+            "Skill 2",
+            "magic power",
+            "Aurora",
+            "buff"
+          ],
+          "hero": "Aurora"
+        },
+        {
+          "detail": "ウルト Detona's Welcome：外すとクールダウン50%短縮、命中でBig Guy最大スタック。キャンセル時返還 60%→50%、追加ダメージのHPボーナス 1.8%総HP→5%総HP。リスポーン時のスタック獲得は削除。",
+          "en_keywords": [
+            "Detona's Welcome",
+            "Big Guy",
+            "Ultimate",
+            "cooldown",
+            "extra damage",
+            "damage",
+            "Barats",
+            "buff"
+          ],
+          "hero": "Barats"
+        },
+        {
+          "detail": "スキル1 Moonlight Immersionの持続回復 250-400(+魔力60%)→360-585(+魔力90%)、混成防御増加の持続 3秒→5秒、クールダウン 11-7秒→11-8.5秒、マナ 110-210→60-120。ウルト中は混成防御増加が2倍。",
+          "en_keywords": [
+            "Moonlight Immersion",
+            "Skill 1",
+            "Ultimate",
+            "healing",
+            "magic power",
+            "cooldown",
+            "Estes",
+            "buff"
+          ],
+          "hero": "Estes"
+        },
+        {
+          "detail": "ウルト Valkyrie Descentのクールダウン 54-46秒（発動時開始）→34-26秒（発動後開始）。降下中ダメージ軽減50%。",
+          "en_keywords": [
+            "Valkyrie Descent",
+            "Ultimate",
+            "cooldown",
+            "damage",
+            "damage reduction",
+            "Freya",
+            "buff"
+          ],
+          "hero": "Freya"
+        },
+        {
+          "detail": "ウルトの命中時爆発ダメージ加算 160-240%総魔力→240-360%総物理防御。",
+          "en_keywords": [
+            "Ultimate",
+            "damage",
+            "magic power",
+            "physical defense",
+            "Johnson",
+            "buff"
+          ],
+          "hero": "Johnson"
+        },
+        {
+          "detail": "パッシブのクールダウン 12秒→8秒。",
+          "en_keywords": [
+            "Passive",
+            "cooldown",
+            "Khufra",
+            "buff"
+          ],
+          "hero": "Khufra"
+        },
+        {
+          "detail": "パッシブ The Oath Keeperをリワーク：通常攻撃/スキルで対象ごとにエネルギー25、100で次の通常攻撃が200%クリティカルダメージ＋HP回復100(+10×レベル)(+追加最大HP12%)。通常クリティカル不可、クリティカル率1%をクリティカルダメージ1%に変換。騎乗時はエネルギー獲得+200%。スキル1はシールド削除、クリープへのダメージ200%。",
+          "en_keywords": [
+            "The Oath Keeper",
+            "Passive",
+            "Skill 1",
+            "basic attack",
+            "critical",
+            "damage",
+            "HP regen",
+            "healing",
+            "shield",
+            "creep"
+          ],
+          "hero": "Leomord"
+        },
+        {
+          "detail": "パッシブのシールド頻度 6秒ごと→6-3秒ごと（ウルトレベル依存）、味方への定期シールドは削除しスキル使用時のみ。スキル1のクールダウン 10秒固定→10-8秒、基礎ダメージ 300-550→400-650。ウルト Noumenon Blastのスロウ 50%→60%、基礎ダメージ 500-900→600-1200。",
+          "en_keywords": [
+            "Noumenon Blast",
+            "Passive",
+            "Ultimate",
+            "Skill 1",
+            "shield",
+            "cooldown",
+            "base damage",
+            "damage",
+            "slow",
+            "Lolita"
+          ],
+          "hero": "Lolita"
+        },
+        {
+          "detail": "スキル2のクールダウン 14-8秒→12-8秒、Lightning Stormの追加ダメージ 40→50-100。",
+          "en_keywords": [
+            "Lightning Storm",
+            "Skill 2",
+            "cooldown",
+            "extra damage",
+            "damage",
+            "Lukas",
+            "buff"
+          ],
+          "hero": "Lukas"
+        },
+        {
+          "detail": "スキル1の射程 7→7.5。スキル2の射程 5→5.5、GloomがShadow Energyを吸収後の範囲 5→5.5。",
+          "en_keywords": [
+            "Gloom",
+            "Shadow Energy",
+            "Skill 1",
+            "Skill 2",
+            "range",
+            "Lylia",
+            "buff"
+          ],
+          "hero": "Lylia"
+        },
+        {
+          "detail": "パッシブ Moonlight Shadowの総物理攻撃ボーナス 20%→25%、攻撃効果継承 20%→25%。ウルトの移動速度ボーナス 35-65%→全レベル65%。",
+          "en_keywords": [
+            "Moonlight Shadow",
+            "Passive",
+            "Ultimate",
+            "physical attack",
+            "movement speed",
+            "Miya",
+            "buff"
+          ],
+          "hero": "Miya"
+        },
+        {
+          "detail": "スキル2 Jabのクールダウン 8-6秒→7-5.5秒。ウルト Knockout Strikeのクールダウン 17-13秒→15-12秒。",
+          "en_keywords": [
+            "Jab",
+            "Knockout Strike",
+            "Skill 2",
+            "Ultimate",
+            "cooldown",
+            "Paquito",
+            "buff"
+          ],
+          "hero": "Paquito"
+        },
+        {
+          "detail": "スキル2の追加回復の魔力ボーナス 45%→65%、移動速度ボーナスは魔力20ごと+1%→魔力10ごと+1%。ウルトのクールダウン 42-34秒→38-30秒。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "healing",
+            "magic power",
+            "movement speed",
+            "cooldown",
+            "Rafaela",
+            "buff"
+          ],
+          "hero": "Rafaela"
+        },
+        {
+          "detail": "スキル2の突進速度 6→8。ウルトの基礎ダメージ 270-430→600-1000。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Tigreal",
+            "buff"
+          ],
+          "hero": "Tigreal"
+        },
+        {
+          "detail": "スキル1 Phoenix Strike：前2波ダメージ 200-275(+魔力30%)→150-275(+魔力50%)、第3波 385-660(+魔力120%)→360-660(+魔力120%)、マナ 70-120→50-75、クールダウン 6秒→5秒。",
+          "en_keywords": [
+            "Phoenix Strike",
+            "Skill 1",
+            "damage",
+            "magic power",
+            "cooldown",
+            "Zetian",
+            "buff"
+          ],
+          "hero": "Zetian"
+        },
+        {
+          "detail": "基礎攻撃速度 1.2→1.05、物理攻撃成長 6.65→9。パッシブの通常攻撃ダメージ 100%総物理攻撃→100(+80%総物理攻撃)、Dragon Flurry 30(+40%総物理攻撃)→80(+30%総物理攻撃)、発動条件にスキル命中を追加。スキル2後の通常攻撃は削除。",
+          "en_keywords": [
+            "Dragon Flurry",
+            "Passive",
+            "Skill 2",
+            "base attack",
+            "attack speed",
+            "physical attack",
+            "physical attack growth",
+            "basic attack",
+            "damage",
+            "Zilong"
+          ],
+          "hero": "Zilong"
+        }
+      ],
+      "date": "2025-12-18",
+      "items": [
+        "Roaming Blessing全体バフ：視界公開ゴールド 30→30+(1×レベル)、EXP 30/60→25+(5×レベル)、8分以降の5秒ごとゴールド 9→10、EXP 18→20。",
+        "Conceal/Dire Hit調整：近くの味方が倒したミニオン/クリープからの収入を削除。敵ヒーローにダメージを与えるとゴールド30+(2×レベル)とEXP20+(8×レベル)を獲得（クールダウン15秒）。",
+        "Encourage/Favorナーフ：近くの味方が倒したミニオン/クリープからの収入 40%→35%。Encourageは近くの味方に混成防御20を付与。",
+        "Demon Hunter Sword調整：吸血8%を削除し、固有パッシブDevourを通常攻撃ごとにHP20+(4×レベル)回復にリワーク。その後ナーフで回復 20+(4×レベル)→10+(4×レベル)も併記。",
+        "Rose Gold Meteor調整：物理攻撃 40→30。Dragon Scaleは吸血1%ごとに混成防御+1→追加物理攻撃4ごとに混成防御+1。Lifelineは敵ヒーローのダメージを受けた時のみ発動。",
+        "Queen's Wingsバフ：固有パッシブDemonizeは敵ヒーローのダメージを受けた時のみ発動。",
+        "バトルスペル Ice Retributionナーフ：奪う移動速度 70+(2×レベル)→50+(2×レベル)。",
+        "バトルスペル Vengeanceナーフ：ダメージ 受けたダメージの35%→25%。"
+      ],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "スキル2の挑発時間 1.5秒固定→0.9-1.5秒（チャージ時間依存）、突進距離 3-4.4→2.2-4.4。",
+          "en_keywords": [
+            "Skill 2",
+            "Gatotkaca",
+            "nerf"
+          ],
+          "hero": "Gatotkaca"
+        },
+        {
+          "detail": "スキル1 Rhapsodyの基礎ダメージ 60-120→60-100。ミニオン/クリープへの追加ダメージを削除。",
+          "en_keywords": [
+            "Rhapsody",
+            "Skill 1",
+            "base damage",
+            "damage",
+            "minion",
+            "creep",
+            "extra damage",
+            "Granger",
+            "nerf"
+          ],
+          "hero": "Granger"
+        },
+        {
+          "detail": "パッシブ：スキル使用中の制御免疫を削除し中断不可に変更。ウルトのチャージ中は制御免疫を獲得。",
+          "en_keywords": [
+            "Passive",
+            "Ultimate",
+            "control immunity",
+            "Grock",
+            "nerf"
+          ],
+          "hero": "Grock"
+        },
+        {
+          "detail": "スキル2の強化通常攻撃ボーナス 90%総物理攻撃(+90%総魔力)→100%総物理攻撃(+60%総魔力)、シールド 120-270(+魔力100%)→120-270(+魔力120%)。タワーへの強化通常攻撃は50-100＋通常ダメージのみ。",
+          "en_keywords": [
+            "Skill 2",
+            "enhanced basic attack",
+            "basic attack",
+            "physical attack",
+            "magic power",
+            "shield",
+            "damage",
+            "Harith",
+            "nerf"
+          ],
+          "hero": "Harith"
+        },
+        {
+          "detail": "スキル2の移動距離-20%、クールダウン 20-16秒→16-14秒。ウルトのクールダウン 50秒→40秒。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "cooldown",
+            "Hayabusa",
+            "nerf"
+          ],
+          "hero": "Hayabusa"
+        }
+      ],
+      "new_hero": [
+        "Sora"
+      ],
+      "revamp": [],
+      "search_text": "2.1.40 2025-12-18 Atlas Aurora Barats Estes Freya Johnson Khufra Leomord Lolita Lukas Lylia Miya Paquito Rafaela Tigreal Zetian Zilong Gatotkaca Granger Grock Harith Hayabusa Sora Angela Nana Zhuxin Roaming Conceal/Dire Demon Hunter Rose Gold Queen's Patch 2.1.40 新ヒーローSora追加とシーズン39開始。ロームヒーローとRoaming Blessingを中心に17人バフ、5人ナーフ、3人調整。Mythic BattlefieldはMythical Honor Battlefieldに改称。mlbbhub一覧ではスキル行単位で19バフ9ナーフ6調整1リワークと数え方が異なる。 Atlas Annihilate Skill 1 damage magic power Atlas buff スキル1 Annihilateのダメージ 215-390(+魔力60%)→400-600(+魔力100%)。各対象には1回のみ命中。 Aurora Frosty Breeze Skill 2 magic power Aurora buff スキル2 Frosty Breezeに新効果：魔力100ごとに凍結時間+0.06秒。 Barats Detona's Welcome Big Guy Ultimate cooldown extra damage damage Barats buff ウルト Detona's Welcome：外すとクールダウン50%短縮、命中でBig Guy最大スタック。キャンセル時返還 60%→50%、追加ダメージのHPボーナス 1.8%総HP→5%総HP。リスポーン時のスタック獲得は削除。 Estes Moonlight Immersion Skill 1 Ultimate healing magic power cooldown Estes buff スキル1 Moonlight Immersionの持続回復 250-400(+魔力60%)→360-585(+魔力90%)、混成防御増加の持続 3秒→5秒、クールダウン 11-7秒→11-8.5秒、マナ 110-210→60-120。ウルト中は混成防御増加が2倍。 Freya Valkyrie Descent Ultimate cooldown damage damage reduction Freya buff ウルト Valkyrie Descentのクールダウン 54-46秒（発動時開始）→34-26秒（発動後開始）。降下中ダメージ軽減50%。 Johnson Ultimate damage magic power physical defense Johnson buff ウルトの命中時爆発ダメージ加算 160-240%総魔力→240-360%総物理防御。 Khufra Passive cooldown Khufra buff パッシブのクールダウン 12秒→8秒。 Leomord The Oath Keeper Passive Skill 1 basic attack critical damage HP regen healing shield creep パッシブ The Oath Keeperをリワーク：通常攻撃/スキルで対象ごとにエネルギー25、100で次の通常攻撃が200%クリティカルダメージ＋HP回復100(+10×レベル)(+追加最大HP12%)。通常クリティカル不可、クリティカル率1%をクリティカルダメージ1%に変換。騎乗時はエネルギー獲得+200%。スキル1はシールド削除、クリープへのダメージ200%。 Lolita Noumenon Blast Passive Ultimate Skill 1 shield cooldown base damage damage slow Lolita パッシブのシールド頻度 6秒ごと→6-3秒ごと（ウルトレベル依存）、味方への定期シールドは削除しスキル使用時のみ。スキル1のクールダウン 10秒固定→10-8秒、基礎ダメージ 300-550→400-650。ウルト Noumenon Blastのスロウ 50%→60%、基礎ダメージ 500-900→600-1200。 Lukas Lightning Storm Skill 2 cooldown extra damage damage Lukas buff スキル2のクールダウン 14-8秒→12-8秒、Lightning Stormの追加ダメージ 40→50-100。 Lylia Gloom Shadow Energy Skill 1 Skill 2 range Lylia buff スキル1の射程 7→7.5。スキル2の射程 5→5.5、GloomがShadow Energyを吸収後の範囲 5→5.5。 Miya Moonlight Shadow Passive Ultimate physical attack movement speed Miya buff パッシブ Moonlight Shadowの総物理攻撃ボーナス 20%→25%、攻撃効果継承 20%→25%。ウルトの移動速度ボーナス 35-65%→全レベル65%。 Paquito Jab Knockout Strike Skill 2 Ultimate cooldown Paquito buff スキル2 Jabのクールダウン 8-6秒→7-5.5秒。ウルト Knockout Strikeのクールダウン 17-13秒→15-12秒。 Rafaela Skill 2 Ultimate healing magic power movement speed cooldown Rafaela buff スキル2の追加回復の魔力ボーナス 45%→65%、移動速度ボーナスは魔力20ごと+1%→魔力10ごと+1%。ウルトのクールダウン 42-34秒→38-30秒。 Tigreal Skill 2 Ultimate base damage damage Tigreal buff スキル2の突進速度 6→8。ウルトの基礎ダメージ 270-430→600-1000。 Zetian Phoenix Strike Skill 1 damage magic power cooldown Zetian buff スキル1 Phoenix Strike：前2波ダメージ 200-275(+魔力30%)→150-275(+魔力50%)、第3波 385-660(+魔力120%)→360-660(+魔力120%)、マナ 70-120→50-75、クールダウン 6秒→5秒。 Zilong Dragon Flurry Passive Skill 2 base attack attack speed physical attack physical attack growth basic attack damage Zilong 基礎攻撃速度 1.2→1.05、物理攻撃成長 6.65→9。パッシブの通常攻撃ダメージ 100%総物理攻撃→100(+80%総物理攻撃)、Dragon Flurry 30(+40%総物理攻撃)→80(+30%総物理攻撃)、発動条件にスキル命中を追加。スキル2後の通常攻撃は削除。 Gatotkaca Skill 2 Gatotkaca nerf スキル2の挑発時間 1.5秒固定→0.9-1.5秒（チャージ時間依存）、突進距離 3-4.4→2.2-4.4。 Granger Rhapsody Skill 1 base damage damage minion creep extra damage Granger nerf スキル1 Rhapsodyの基礎ダメージ 60-120→60-100。ミニオン/クリープへの追加ダメージを削除。 Grock Passive Ultimate control immunity Grock nerf パッシブ：スキル使用中の制御免疫を削除し中断不可に変更。ウルトのチャージ中は制御免疫を獲得。 Harith Skill 2 enhanced basic attack basic attack physical attack magic power shield damage Harith nerf スキル2の強化通常攻撃ボーナス 90%総物理攻撃(+90%総魔力)→100%総物理攻撃(+60%総魔力)、シールド 120-270(+魔力100%)→120-270(+魔力120%)。タワーへの強化通常攻撃は50-100＋通常ダメージのみ。 Hayabusa Skill 2 Ultimate cooldown Hayabusa nerf スキル2の移動距離-20%、クールダウン 20-16秒→16-14秒。ウルトのクールダウン 50秒→40秒。 Sora Mystic Surge Tank Assassin Sundering Strike Windstride Shifting Skies Stormbind Heaven's Wrath Passive Ultimate 新ヒーロー。パッシブ Mystic SurgeでウルトによりTank/Assassinスタイルを切替。スキル1 Sundering Strike、スキル2 Windstride、ウルト Shifting Skies（TankはStormbindで5回攻撃しスタン、AssassinはHeaven's Wrathで15回攻撃）。 Angela Smart Heart Love Waves Heartguard Passive Skill 1 Ultimate movement speed cooldown shield Angela パッシブ Smart Heartの移動速度ボーナス 7.5%/スタック→5%。スキル1 Love Wavesのクールダウン 7秒→8秒、憑依中はクールダウン50%短縮。ウルト Heartguardのクールダウン 20秒→60秒、憑依持続 12秒→20秒、シールドは解除まで持続、クールダウンは発動直後から開始。 Nana Skill 1 Skill 2 damage magic power Nana adjustment スキル1のダメージ 300-400(+魔力90%)→300-500(+魔力100%)。スキル2のダメージ 250-375(+魔力50%)→150-275(+魔力30%)。 Zhuxin Crimson Butterflies Lantern Flare Soul Snare Crimson Beacon Passive Skill 2 Ultimate healing base damage damage パッシブ Crimson Butterfliesのマナ回復 5%→3%、間隔 0.25秒→0.33秒。スキル2 Lantern Flareの基礎ダメージ 33-88(+魔力28%)→45-95(+魔力30%)、叩きつけ基礎ダメージ 300-800→200-300(+対象最大HP10-15%)、Soul Snare間隔 0.25秒→0.33秒、マナ消費方式を変更。ウルト Crimson BeaconのSoul Snare間隔 1秒→0.5秒。 Roaming Blessing全体バフ：視界公開ゴールド 30→30+(1×レベル)、EXP 30/60→25+(5×レベル)、8分以降の5秒ごとゴールド 9→10、EXP 18→20。 Roaming Blessing Conceal/Dire Hit調整：近くの味方が倒したミニオン/クリープからの収入を削除。敵ヒーローにダメージを与えるとゴールド30+(2×レベル)とEXP20+(8×レベル)を獲得（クールダウン15秒）。 Conceal Dire Hit Encourage/Favorナーフ：近くの味方が倒したミニオン/クリープからの収入 40%→35%。Encourageは近くの味方に混成防御20を付与。 Encourage Favor Demon Hunter Sword調整：吸血8%を削除し、固有パッシブDevourを通常攻撃ごとにHP20+(4×レベル)回復にリワーク。その後ナーフで回復 20+(4×レベル)→10+(4×レベル)も併記。 Demon Hunter Sword Devour Rose Gold Meteor調整：物理攻撃 40→30。Dragon Scaleは吸血1%ごとに混成防御+1→追加物理攻撃4ごとに混成防御+1。Lifelineは敵ヒーローのダメージを受けた時のみ発動。 Rose Gold Meteor Dragon Scale Lifeline Queen's Wingsバフ：固有パッシブDemonizeは敵ヒーローのダメージを受けた時のみ発動。 Queen's Wings Demonize バトルスペル Ice Retributionナーフ：奪う移動速度 70+(2×レベル)→50+(2×レベル)。 Ice Retribution バトルスペル Vengeanceナーフ：ダメージ 受けたダメージの35%→25%。 Vengeance Mythic BattlefieldをMythical Honor Battlefieldに改称し、専用ステータス調整はMythical Honor到達後のみ有効。 Mythic Battlefield Mythical Honor Battlefield Mythical Honor Mythical Honor Battlefield：ゴールドレーン攻城ミニオンの追加ゴールド 30%→40%、ベースタワーHP 7300→8200、ベースHP 7900→9000。 シーズン38終了・シーズン39開始（2025-12-18）。推奨レーン/装備を最適化。クイックコミュニケーションに信号4種追加。",
+      "server": "original",
+      "source_url": "https://www.mlbb.wiki/wiki/patch-notes/2.1.40",
+      "summary": "新ヒーローSora追加とシーズン39開始。ロームヒーローとRoaming Blessingを中心に17人バフ、5人ナーフ、3人調整。Mythic BattlefieldはMythical Honor Battlefieldに改称。mlbbhub一覧ではスキル行単位で19バフ9ナーフ6調整1リワークと数え方が異なる。",
+      "title": "Patch 2.1.40",
+      "version": "2.1.40"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [],
+      "buffs": [
+        {
+          "detail": "スキル1 Bat Impactのクールダウン 18-8秒→12-8秒。",
+          "en_keywords": [
+            "Bat Impact",
+            "Skill 1",
+            "cooldown",
+            "Cecilion",
+            "buff"
+          ],
+          "hero": "Cecilion"
+        },
+        {
+          "detail": "ウルト Grenade Bombardmentのリチャージ 10-6秒→10-5秒、クールダウン 2-1秒→1.5-0.5秒。",
+          "en_keywords": [
+            "Grenade Bombardment",
+            "Ultimate",
+            "cooldown",
+            "Clint",
+            "buff"
+          ],
+          "hero": "Clint"
+        },
+        {
+          "detail": "スキル1 Leap of Faithのダメージがレベルで伸びないバグを修正。スキル2 Valkyrie Slashの操作を最適化し、背後の対象に当たって突進が失敗しなくなった。",
+          "en_keywords": [
+            "Leap of Faith",
+            "Valkyrie Slash",
+            "Skill 1",
+            "Skill 2",
+            "damage",
+            "Freya",
+            "buff"
+          ],
+          "hero": "Freya"
+        },
+        {
+          "detail": "パッシブ Blessing of Wilderness：強化通常攻撃が防御を無視するバグを修正。基礎ダメージ 140(+70%総物理攻撃)(+9×レベル)→110(+130%総物理攻撃)(+12×レベル)、背後の敵への基礎ダメージ 70(+50%総物理攻撃)(+7×レベル)→40(+100%総物理攻撃)(+10×レベル)。ウルト Power of Wildnessの説明にWilderness Markスタックごとの追加ダメージ行を追加。",
+          "en_keywords": [
+            "Blessing of Wilderness",
+            "Power of Wildness",
+            "Wilderness Mark",
+            "Passive",
+            "Ultimate",
+            "enhanced basic attack",
+            "basic attack",
+            "base damage",
+            "damage",
+            "physical attack"
+          ],
+          "hero": "Hilda"
+        },
+        {
+          "detail": "パッシブ Smith's Legacyの強化通常攻撃のクリープへのダメージ 75%→85%。",
+          "en_keywords": [
+            "Smith's Legacy",
+            "Passive",
+            "enhanced basic attack",
+            "basic attack",
+            "creep",
+            "damage",
+            "Julian",
+            "buff"
+          ],
+          "hero": "Julian"
+        },
+        {
+          "detail": "スキル1 Expansionとスキル2 Gaugeのクールダウン 2.5-1.5秒→2.5-1秒。",
+          "en_keywords": [
+            "Expansion",
+            "Gauge",
+            "Skill 1",
+            "Skill 2",
+            "cooldown",
+            "Nolan",
+            "buff"
+          ],
+          "hero": "Nolan"
+        },
+        {
+          "detail": "スキル1 Blade Surgeのクールダウン 8.5秒→8秒、斬撃ダメージ（タップ）375-495→375-555。スキル2 Soul Severとウルト Evil Quellerのクールダウン 8.5秒→8秒。",
+          "en_keywords": [
+            "Blade Surge",
+            "Soul Sever",
+            "Evil Queller",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "cooldown",
+            "damage",
+            "Suyou",
+            "buff"
+          ],
+          "hero": "Suyou"
+        }
+      ],
+      "date": "2025-11-27",
+      "items": [
+        "Fighter Emblem ナーフ：基礎属性 スペルヴァンプ12%→混成吸血10%。"
+      ],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "移動速度 260→250。スキル1 Yo-Yo Blitzの基礎ダメージ 70-95→60-85。",
+          "en_keywords": [
+            "Yo-Yo Blitz",
+            "Skill 1",
+            "movement speed",
+            "base damage",
+            "damage",
+            "Cici",
+            "nerf"
+          ],
+          "hero": "Cici"
+        },
+        {
+          "detail": "パッシブ：通常攻撃ダメージ 総物理攻撃21%+総魔力26%→総物理攻撃18%+総魔力24%、強化通常攻撃 総物理攻撃26%+総魔力31%→総物理攻撃22.5%+総魔力30%、攻撃効果継承 21%→24%、強化時 26%→30%。スキル2 Chemical Refinementのクールダウン 10-8秒→12-10秒。",
+          "en_keywords": [
+            "Chemical Refinement",
+            "Passive",
+            "Skill 2",
+            "basic attack",
+            "damage",
+            "physical attack",
+            "magic power",
+            "enhanced basic attack",
+            "cooldown",
+            "Kimmy"
+          ],
+          "hero": "Kimmy"
+        },
+        {
+          "detail": "スキル2 Thorned Roseのクールダウン 10-7秒→11-8.5秒。",
+          "en_keywords": [
+            "Thorned Rose",
+            "Skill 2",
+            "cooldown",
+            "Lancelot",
+            "nerf"
+          ],
+          "hero": "Lancelot"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "2.1.30a 2025-11-27 Cecilion Clint Freya Hilda Julian Nolan Suyou Cici Kimmy Lancelot Fighter Emblem Patch 2.1.30a 競技向け調整。Cecilion・Clint・Freya・Hilda・Julian・Nolan・Suyouをバフ、Cici・Kimmy・Lancelotをナーフ。Fighterエンブレムを調整。mlbbhub一覧では7バフ4ナーフと表示され、詳細ページの3ナーフと数え方が異なる。 Cecilion Bat Impact Skill 1 cooldown Cecilion buff スキル1 Bat Impactのクールダウン 18-8秒→12-8秒。 Clint Grenade Bombardment Ultimate cooldown Clint buff ウルト Grenade Bombardmentのリチャージ 10-6秒→10-5秒、クールダウン 2-1秒→1.5-0.5秒。 Freya Leap of Faith Valkyrie Slash Skill 1 Skill 2 damage Freya buff スキル1 Leap of Faithのダメージがレベルで伸びないバグを修正。スキル2 Valkyrie Slashの操作を最適化し、背後の対象に当たって突進が失敗しなくなった。 Hilda Blessing of Wilderness Power of Wildness Wilderness Mark Passive Ultimate enhanced basic attack basic attack base damage damage physical attack パッシブ Blessing of Wilderness：強化通常攻撃が防御を無視するバグを修正。基礎ダメージ 140(+70%総物理攻撃)(+9×レベル)→110(+130%総物理攻撃)(+12×レベル)、背後の敵への基礎ダメージ 70(+50%総物理攻撃)(+7×レベル)→40(+100%総物理攻撃)(+10×レベル)。ウルト Power of Wildnessの説明にWilderness Markスタックごとの追加ダメージ行を追加。 Julian Smith's Legacy Passive enhanced basic attack basic attack creep damage Julian buff パッシブ Smith's Legacyの強化通常攻撃のクリープへのダメージ 75%→85%。 Nolan Expansion Gauge Skill 1 Skill 2 cooldown Nolan buff スキル1 Expansionとスキル2 Gaugeのクールダウン 2.5-1.5秒→2.5-1秒。 Suyou Blade Surge Soul Sever Evil Queller Skill 1 Skill 2 Ultimate cooldown damage Suyou buff スキル1 Blade Surgeのクールダウン 8.5秒→8秒、斬撃ダメージ（タップ）375-495→375-555。スキル2 Soul Severとウルト Evil Quellerのクールダウン 8.5秒→8秒。 Cici Yo-Yo Blitz Skill 1 movement speed base damage damage Cici nerf 移動速度 260→250。スキル1 Yo-Yo Blitzの基礎ダメージ 70-95→60-85。 Kimmy Chemical Refinement Passive Skill 2 basic attack damage physical attack magic power enhanced basic attack cooldown Kimmy パッシブ：通常攻撃ダメージ 総物理攻撃21%+総魔力26%→総物理攻撃18%+総魔力24%、強化通常攻撃 総物理攻撃26%+総魔力31%→総物理攻撃22.5%+総魔力30%、攻撃効果継承 21%→24%、強化時 26%→30%。スキル2 Chemical Refinementのクールダウン 10-8秒→12-10秒。 Lancelot Thorned Rose Skill 2 cooldown Lancelot nerf スキル2 Thorned Roseのクールダウン 10-7秒→11-8.5秒。 Fighter Emblem ナーフ：基礎属性 スペルヴァンプ12%→混成吸血10%。 Fighter Emblem",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/2.1.30a",
+      "summary": "競技向け調整。Cecilion・Clint・Freya・Hilda・Julian・Nolan・Suyouをバフ、Cici・Kimmy・Lancelotをナーフ。Fighterエンブレムを調整。mlbbhub一覧では7バフ4ナーフと表示され、詳細ページの3ナーフと数え方が異なる。",
+      "title": "Patch 2.1.30a",
+      "version": "2.1.30a"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "リワーク。パッシブ Power of Einherjar：Sacred Orb最大6、通常攻撃で1獲得・戦闘外で徐々に回復、1消費で次の通常攻撃の攻撃速度+100%。スキル1 Valkyrie Shieldbind：跳躍してシールド獲得・物理ダメージ・打ち上げ。スキル2 Valkyrie Slash：前方突進斬撃、基礎クールダウンなしでOrb2消費。ウルト Valkyrie Descent：対象エリアへ降下しスロウ、着地後Valkyrie状態で通常攻撃強化・HP回復・スプラッシュ。",
+          "en_keywords": [
+            "Power of Einherjar",
+            "Sacred Orb",
+            "Valkyrie Shieldbind",
+            "Valkyrie Slash",
+            "Valkyrie Descent",
+            "Valkyrie",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Freya"
+        },
+        {
+          "detail": "スキル1 Starmoon Shockwaveのクールダウン 7秒固定→7-5秒。スキル2 Crescent Moonのダメージ 20(+35%総物理攻撃)(+35%総魔力)→20(+35%総魔力)。",
+          "en_keywords": [
+            "Starmoon Shockwave",
+            "Crescent Moon",
+            "Skill 1",
+            "Skill 2",
+            "cooldown",
+            "damage",
+            "physical attack",
+            "magic power",
+            "Chang'e",
+            "adjustment"
+          ],
+          "hero": "Chang'e"
+        },
+        {
+          "detail": "物理攻撃成長 7.5→5。ウルト Hunt of Bone命中後に攻撃速度+30%。",
+          "en_keywords": [
+            "Hunt of Bone",
+            "Ultimate",
+            "physical attack",
+            "physical attack growth",
+            "attack speed",
+            "Obsidia",
+            "adjustment"
+          ],
+          "hero": "Obsidia"
+        }
+      ],
+      "battlefield": [
+        "WanwanのTiger Pace中、通常攻撃が外れてもダッシュするバグを修正。",
+        "レーン選択マッチメイキング：Needed Laneは1レーンのみ選択可能。メイン画面を刷新。"
+      ],
+      "buffs": [
+        {
+          "detail": "パッシブ Blessing of Wildernessを再設計：ブッシュ進入で次の通常攻撃を強化（140(+70%総物理攻撃)(+9×レベル)、40%スロウ3秒）、追跡速度 10→13、Wilderness Markの防御低下 4%/スタック→3%。スキル1 Combat Ritualは移動速度+60%と最大HP10-20%のシールド3秒に再設計。スキル2 Art of Huntingの3段目後隙-33%。ウルト Power of Wildnessの追跡範囲を最適化。",
+          "en_keywords": [
+            "Blessing of Wilderness",
+            "Wilderness Mark",
+            "Combat Ritual",
+            "Art of Hunting",
+            "Power of Wildness",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "basic attack"
+          ],
+          "hero": "Hilda"
+        },
+        {
+          "detail": "パッシブ Transcendenceを常時化：スキル命中で移動速度+50%（1.2秒で減衰）、敵ヒーロー命中でエネルギー獲得、3つで次スキルがTranscendence状態。スキル1 Infinite Extensionの通常時幅 0.6→0.9、マナ 50-75→30-55。スキル2 Mystic Fieldの拘束 1.2秒→0.8秒、幅 通常3.5→4.3/Transcendence5.0→4.3。ウルト Dawning Lightの幅 通常2.2→3.0/Transcendence3.8→3.0。",
+          "en_keywords": [
+            "Transcendence",
+            "Infinite Extension",
+            "Mystic Field",
+            "Dawning Light",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "movement speed",
+            "decay"
+          ],
+          "hero": "Xavier"
+        },
+        {
+          "detail": "新パッシブ Rage Incarnate：スキル使用後3秒Motivationで敵ヒーローから受けたダメージの5%(+1%×レベル)HP回復、Enraged時は2倍。スキル2 Motivation Roarは自身と最もHPの低い味方を回復、不足HP回復 5%→8%、Enraged時は周囲全味方。ウルト Minoan Furyのスロウ 40%→60%、打ち上げ 1秒→0.8秒。",
+          "en_keywords": [
+            "Rage Incarnate",
+            "Motivation",
+            "Enraged",
+            "Motivation Roar",
+            "Minoan Fury",
+            "Passive",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "HP regen"
+          ],
+          "hero": "Minotaur"
+        },
+        {
+          "detail": "パッシブ Frigid Breathの範囲 2→3、物理/魔法防御ボーナス 16-30→20+追加HP0.5%。スキル2 Perfect Matchの帰還時ダメージ/スタン範囲 2.5→3、スタン 1秒→0.8秒。ウルト Fatal Linksの第1段階スロウ範囲 3.5→3。",
+          "en_keywords": [
+            "Frigid Breath",
+            "Perfect Match",
+            "Fatal Links",
+            "Passive",
+            "Skill 2",
+            "Ultimate",
+            "magic defense",
+            "damage",
+            "stun",
+            "slow"
+          ],
+          "hero": "Atlas"
+        },
+        {
+          "detail": "パッシブ Elapsed DaytimeのSword Intent獲得 30→34、通常攻撃長押しのSwordout検出時間-40%。制御で中断されてもSword Intentを保持。",
+          "en_keywords": [
+            "Elapsed Daytime",
+            "Sword Intent",
+            "Swordout",
+            "Passive",
+            "basic attack",
+            "Benedetta",
+            "buff"
+          ],
+          "hero": "Benedetta"
+        },
+        {
+          "detail": "パッシブ Asura's Wrathの最大スタック時追加攻撃 6×レベル→8×レベル。ウルト Decimationのダメージ 800-1000(+100%総物理攻撃)→700-1100(+120%総物理攻撃)。Sky Piercerのダメージが処刑インジケーターに寄与。",
+          "en_keywords": [
+            "Asura's Wrath",
+            "Decimation",
+            "Sky Piercer",
+            "Passive",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "Martis",
+            "buff"
+          ],
+          "hero": "Martis"
+        },
+        {
+          "detail": "スキル1 Soul Lockに新効果：敵ヒーロー命中で物理防御-40%（3秒）。スロウ 60%2秒→40%3秒、クールダウン 8-5秒→8-6秒。",
+          "en_keywords": [
+            "Soul Lock",
+            "Skill 1",
+            "physical defense",
+            "slow",
+            "cooldown",
+            "Balmond",
+            "buff"
+          ],
+          "hero": "Balmond"
+        },
+        {
+          "detail": "スキル2 Space Escapeのクールダウン 11-8秒→8-6秒、帽子へ戻っても移動速度ボーナスが消えない。ウルト Deadly Magicの炎の輪が敵ヒーローに遮られない、前隙 0.4秒→0.33秒、スロウは1.5秒後に15%まで減衰。",
+          "en_keywords": [
+            "Space Escape",
+            "Deadly Magic",
+            "Skill 2",
+            "Ultimate",
+            "cooldown",
+            "movement speed",
+            "slow",
+            "decay",
+            "Harley",
+            "buff"
+          ],
+          "hero": "Harley"
+        },
+        {
+          "detail": "スキル2 Ghost Burstersのマナ 75-125→45-70。ウルト Nether Realmの前隙を削除。",
+          "en_keywords": [
+            "Ghost Bursters",
+            "Nether Realm",
+            "Skill 2",
+            "Ultimate",
+            "Faramis",
+            "buff"
+          ],
+          "hero": "Faramis"
+        },
+        {
+          "detail": "ウルト Cauterant Infernoの追加最大HP 600→800-1200、追加最大HPボーナス 30-50%追加最大HP→50%追加最大HP。",
+          "en_keywords": [
+            "Cauterant Inferno",
+            "Ultimate",
+            "Thamuz",
+            "buff"
+          ],
+          "hero": "Thamuz"
+        },
+        {
+          "detail": "物理攻撃成長 8.5→10。",
+          "en_keywords": [
+            "physical attack",
+            "physical attack growth",
+            "Layla",
+            "buff"
+          ],
+          "hero": "Layla"
+        }
+      ],
+      "date": "2025-11-04",
+      "items": [
+        "Dominance Ice 調整：最大HP 250→0、物理防御 55→40、魔法防御 0→40。新固有パッシブFrost Shield：5範囲内の敵ヒーローごとに物理/魔法防御+8（最大40）。",
+        "Guardian Helmet バフ：最大HP 250→0、物理防御 18→20、魔法防御 0→20。新固有パッシブDefender：500超の単発ダメージの超過分を軽減（数値は出典で途切れ確認できず概要のみ）。戦闘中HP回復は削除。",
+        "Chastise Pauldron 新装備（Twilight Armorと置換）：HP 1200→900、物理防御 15→40。固有パッシブRedemptionのHP回復時間 3秒→2秒、固有パッシブChastise：被ダメージで攻撃者の攻撃速度と上限を通常の75%に低下（2秒）。攻撃速度低下効果はDominance Iceから移行。"
+      ],
+      "modes": [
+        "Chaos Clash：2025年11月21日〜12月16日期間限定。18人（3人×6チーム）ラウンド制淘汰モード、Chaos Fragmentでビルドをカスタマイズ。"
+      ],
+      "nerfs": [
+        {
+          "detail": "パッシブ Pursuitの強化通常攻撃ボーナス 140%総物理攻撃→125%。スキル1 Groundsplitterの総物理攻撃ボーナス 110%→85%。",
+          "en_keywords": [
+            "Pursuit",
+            "Groundsplitter",
+            "Passive",
+            "Skill 1",
+            "enhanced basic attack",
+            "basic attack",
+            "physical attack",
+            "Alucard",
+            "nerf"
+          ],
+          "hero": "Alucard"
+        },
+        {
+          "detail": "スキル1 Tracelessの制御免疫 1秒→0.4秒。ウルト Mountain Shockerのマップ視界 5秒→2秒。",
+          "en_keywords": [
+            "Traceless",
+            "Mountain Shocker",
+            "Skill 1",
+            "Ultimate",
+            "control immunity",
+            "Yi Sun-shin",
+            "nerf"
+          ],
+          "hero": "Yi Sun-shin"
+        },
+        {
+          "detail": "スキル2 Vengeanceの基礎ダメージ 135-335→135-285。",
+          "en_keywords": [
+            "Vengeance",
+            "Skill 2",
+            "base damage",
+            "damage",
+            "Arlott",
+            "nerf"
+          ],
+          "hero": "Arlott"
+        },
+        {
+          "detail": "パッシブ Performer's Delightのスタック減少 1秒に1スタック→0.3秒に1スタック。",
+          "en_keywords": [
+            "Performer's Delight",
+            "Passive",
+            "Cici",
+            "nerf"
+          ],
+          "hero": "Cici"
+        },
+        {
+          "detail": "パッシブ Theory of Everythingの魔力ボーナス 65%→60%、攻撃効果継承 65%→60%、Entanglementの移動速度 7.5%/スタック→5%。スキル1 Superpositionの魔力ボーナス 130%→120%。スキル2 Interference!の魔力ボーナス 65%→60%、起爆 13%→12%。",
+          "en_keywords": [
+            "Theory of Everything",
+            "Entanglement",
+            "Superposition",
+            "Interference",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "magic power",
+            "movement speed",
+            "Natan"
+          ],
+          "hero": "Natan"
+        },
+        {
+          "detail": "ウルト Heavy Crossbowの強化射撃基礎ダメージ 120-200→100-160。",
+          "en_keywords": [
+            "Heavy Crossbow",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Irithel",
+            "nerf"
+          ],
+          "hero": "Irithel"
+        },
+        {
+          "detail": "スキル2 Sea Inkの最大チャージ時魔力ボーナス 250%→200%。",
+          "en_keywords": [
+            "Sea Ink",
+            "Skill 2",
+            "magic power",
+            "Bane",
+            "nerf"
+          ],
+          "hero": "Bane"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [
+        "Freya"
+      ],
+      "search_text": "2.1.30 2025-11-04 Hilda Xavier Minotaur Atlas Benedetta Martis Balmond Harley Faramis Thamuz Layla Alucard Yi Sun-shin Arlott Cici Natan Irithel Bane Freya Chang'e Obsidia Dominance Ice Guardian Helmet Chastise Pauldron Chaos Clash Patch 2.1.30 Freyaをリワーク。Hilda・Xavier・Minotaur・Atlasら11人バフ、7人ナーフ、Chang'e・Obsidia調整。防御装備を再編しChastise Pauldronを新設、Chaos Clashが期間限定開催。出典により日付は11月4日/5日と表記がずれる。 Hilda Blessing of Wilderness Wilderness Mark Combat Ritual Art of Hunting Power of Wildness Passive Skill 1 Skill 2 Ultimate basic attack パッシブ Blessing of Wildernessを再設計：ブッシュ進入で次の通常攻撃を強化（140(+70%総物理攻撃)(+9×レベル)、40%スロウ3秒）、追跡速度 10→13、Wilderness Markの防御低下 4%/スタック→3%。スキル1 Combat Ritualは移動速度+60%と最大HP10-20%のシールド3秒に再設計。スキル2 Art of Huntingの3段目後隙-33%。ウルト Power of Wildnessの追跡範囲を最適化。 Xavier Transcendence Infinite Extension Mystic Field Dawning Light Passive Skill 1 Skill 2 Ultimate movement speed decay パッシブ Transcendenceを常時化：スキル命中で移動速度+50%（1.2秒で減衰）、敵ヒーロー命中でエネルギー獲得、3つで次スキルがTranscendence状態。スキル1 Infinite Extensionの通常時幅 0.6→0.9、マナ 50-75→30-55。スキル2 Mystic Fieldの拘束 1.2秒→0.8秒、幅 通常3.5→4.3/Transcendence5.0→4.3。ウルト Dawning Lightの幅 通常2.2→3.0/Transcendence3.8→3.0。 Minotaur Rage Incarnate Motivation Enraged Motivation Roar Minoan Fury Passive Skill 2 Ultimate damage HP regen 新パッシブ Rage Incarnate：スキル使用後3秒Motivationで敵ヒーローから受けたダメージの5%(+1%×レベル)HP回復、Enraged時は2倍。スキル2 Motivation Roarは自身と最もHPの低い味方を回復、不足HP回復 5%→8%、Enraged時は周囲全味方。ウルト Minoan Furyのスロウ 40%→60%、打ち上げ 1秒→0.8秒。 Atlas Frigid Breath Perfect Match Fatal Links Passive Skill 2 Ultimate magic defense damage stun slow パッシブ Frigid Breathの範囲 2→3、物理/魔法防御ボーナス 16-30→20+追加HP0.5%。スキル2 Perfect Matchの帰還時ダメージ/スタン範囲 2.5→3、スタン 1秒→0.8秒。ウルト Fatal Linksの第1段階スロウ範囲 3.5→3。 Benedetta Elapsed Daytime Sword Intent Swordout Passive basic attack Benedetta buff パッシブ Elapsed DaytimeのSword Intent獲得 30→34、通常攻撃長押しのSwordout検出時間-40%。制御で中断されてもSword Intentを保持。 Martis Asura's Wrath Decimation Sky Piercer Passive Ultimate damage physical attack Martis buff パッシブ Asura's Wrathの最大スタック時追加攻撃 6×レベル→8×レベル。ウルト Decimationのダメージ 800-1000(+100%総物理攻撃)→700-1100(+120%総物理攻撃)。Sky Piercerのダメージが処刑インジケーターに寄与。 Balmond Soul Lock Skill 1 physical defense slow cooldown Balmond buff スキル1 Soul Lockに新効果：敵ヒーロー命中で物理防御-40%（3秒）。スロウ 60%2秒→40%3秒、クールダウン 8-5秒→8-6秒。 Harley Space Escape Deadly Magic Skill 2 Ultimate cooldown movement speed slow decay Harley buff スキル2 Space Escapeのクールダウン 11-8秒→8-6秒、帽子へ戻っても移動速度ボーナスが消えない。ウルト Deadly Magicの炎の輪が敵ヒーローに遮られない、前隙 0.4秒→0.33秒、スロウは1.5秒後に15%まで減衰。 Faramis Ghost Bursters Nether Realm Skill 2 Ultimate Faramis buff スキル2 Ghost Burstersのマナ 75-125→45-70。ウルト Nether Realmの前隙を削除。 Thamuz Cauterant Inferno Ultimate Thamuz buff ウルト Cauterant Infernoの追加最大HP 600→800-1200、追加最大HPボーナス 30-50%追加最大HP→50%追加最大HP。 Layla physical attack physical attack growth Layla buff 物理攻撃成長 8.5→10。 Alucard Pursuit Groundsplitter Passive Skill 1 enhanced basic attack basic attack physical attack Alucard nerf パッシブ Pursuitの強化通常攻撃ボーナス 140%総物理攻撃→125%。スキル1 Groundsplitterの総物理攻撃ボーナス 110%→85%。 Yi Sun-shin Traceless Mountain Shocker Skill 1 Ultimate control immunity Yi Sun-shin nerf スキル1 Tracelessの制御免疫 1秒→0.4秒。ウルト Mountain Shockerのマップ視界 5秒→2秒。 Arlott Vengeance Skill 2 base damage damage Arlott nerf スキル2 Vengeanceの基礎ダメージ 135-335→135-285。 Cici Performer's Delight Passive Cici nerf パッシブ Performer's Delightのスタック減少 1秒に1スタック→0.3秒に1スタック。 Natan Theory of Everything Entanglement Superposition Interference Passive Skill 1 Skill 2 magic power movement speed Natan パッシブ Theory of Everythingの魔力ボーナス 65%→60%、攻撃効果継承 65%→60%、Entanglementの移動速度 7.5%/スタック→5%。スキル1 Superpositionの魔力ボーナス 130%→120%。スキル2 Interference!の魔力ボーナス 65%→60%、起爆 13%→12%。 Irithel Heavy Crossbow Ultimate base damage damage Irithel nerf ウルト Heavy Crossbowの強化射撃基礎ダメージ 120-200→100-160。 Bane Sea Ink Skill 2 magic power Bane nerf スキル2 Sea Inkの最大チャージ時魔力ボーナス 250%→200%。 Freya Power of Einherjar Sacred Orb Valkyrie Shieldbind Valkyrie Slash Valkyrie Descent Valkyrie Passive Skill 1 Skill 2 Ultimate リワーク。パッシブ Power of Einherjar：Sacred Orb最大6、通常攻撃で1獲得・戦闘外で徐々に回復、1消費で次の通常攻撃の攻撃速度+100%。スキル1 Valkyrie Shieldbind：跳躍してシールド獲得・物理ダメージ・打ち上げ。スキル2 Valkyrie Slash：前方突進斬撃、基礎クールダウンなしでOrb2消費。ウルト Valkyrie Descent：対象エリアへ降下しスロウ、着地後Valkyrie状態で通常攻撃強化・HP回復・スプラッシュ。 Chang'e Starmoon Shockwave Crescent Moon Skill 1 Skill 2 cooldown damage physical attack magic power Chang'e adjustment スキル1 Starmoon Shockwaveのクールダウン 7秒固定→7-5秒。スキル2 Crescent Moonのダメージ 20(+35%総物理攻撃)(+35%総魔力)→20(+35%総魔力)。 Obsidia Hunt of Bone Ultimate physical attack physical attack growth attack speed Obsidia adjustment 物理攻撃成長 7.5→5。ウルト Hunt of Bone命中後に攻撃速度+30%。 Dominance Ice 調整：最大HP 250→0、物理防御 55→40、魔法防御 0→40。新固有パッシブFrost Shield：5範囲内の敵ヒーローごとに物理/魔法防御+8（最大40）。 Dominance Ice Frost Shield Guardian Helmet バフ：最大HP 250→0、物理防御 18→20、魔法防御 0→20。新固有パッシブDefender：500超の単発ダメージの超過分を軽減（数値は出典で途切れ確認できず概要のみ）。戦闘中HP回復は削除。 Guardian Helmet Defender Chastise Pauldron 新装備（Twilight Armorと置換）：HP 1200→900、物理防御 15→40。固有パッシブRedemptionのHP回復時間 3秒→2秒、固有パッシブChastise：被ダメージで攻撃者の攻撃速度と上限を通常の75%に低下（2秒）。攻撃速度低下効果はDominance Iceから移行。 Chastise Pauldron Twilight Armor Redemption Chastise WanwanのTiger Pace中、通常攻撃が外れてもダッシュするバグを修正。 Wanwan Tiger Pace レーン選択マッチメイキング：Needed Laneは1レーンのみ選択可能。メイン画面を刷新。 Needed Lane Chaos Clash：2025年11月21日〜12月16日期間限定。18人（3人×6チーム）ラウンド制淘汰モード、Chaos Fragmentでビルドをカスタマイズ。 Chaos Clash Chaos Fragment",
+      "server": "original",
+      "source_url": "https://kazukiofficial.com/patch-notes/2-1-30-original",
+      "summary": "Freyaをリワーク。Hilda・Xavier・Minotaur・Atlasら11人バフ、7人ナーフ、Chang'e・Obsidia調整。防御装備を再編しChastise Pauldronを新設、Chaos Clashが期間限定開催。出典により日付は11月4日/5日と表記がずれる。",
+      "title": "Patch 2.1.30",
+      "version": "2.1.30"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "スキル2 Sea Inkの最大チャージ時魔力ボーナス 250%→200%。出典カードではウルト表記だがスキル2の変更。",
+          "en_keywords": [
+            "Sea Ink",
+            "Skill 2",
+            "Ultimate",
+            "magic power",
+            "Bane",
+            "adjustment"
+          ],
+          "hero": "Bane"
+        }
+      ],
+      "battlefield": [],
+      "buffs": [
+        {
+          "detail": "ウルト Cauterant Infernoの追加最大HP 600→1000-1200、追加最大HPボーナス 30-50%追加最大HP→50%追加最大HP。",
+          "en_keywords": [
+            "Cauterant Inferno",
+            "Ultimate",
+            "Thamuz",
+            "buff"
+          ],
+          "hero": "Thamuz"
+        },
+        {
+          "detail": "中盤以降のダメージをわずかに増加。出典で数値確認できず概要のみ。",
+          "en_keywords": [
+            "damage",
+            "Layla",
+            "buff"
+          ],
+          "hero": "Layla"
+        }
+      ],
+      "date": "2025-10-24",
+      "items": [],
+      "modes": [],
+      "nerfs": [],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "2.1.18b 2025-10-24 Thamuz Layla Bane Patch 2.1.18b 小規模調整。Thamuz・Laylaをバフ、Baneを調整。Thamuz/Layla/Baneの変更は2.1.30のノートにも重複して現れ、Thamuzの追加HP数値が異なる（本パッチ1000-1200、2.1.30では800-1200）ため出典間の食い違いとして注記。 Thamuz Cauterant Inferno Ultimate Thamuz buff ウルト Cauterant Infernoの追加最大HP 600→1000-1200、追加最大HPボーナス 30-50%追加最大HP→50%追加最大HP。 Layla damage Layla buff 中盤以降のダメージをわずかに増加。出典で数値確認できず概要のみ。 Bane Sea Ink Skill 2 Ultimate magic power Bane adjustment スキル2 Sea Inkの最大チャージ時魔力ボーナス 250%→200%。出典カードではウルト表記だがスキル2の変更。",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/2.1.18b",
+      "summary": "小規模調整。Thamuz・Laylaをバフ、Baneを調整。Thamuz/Layla/Baneの変更は2.1.30のノートにも重複して現れ、Thamuzの追加HP数値が異なる（本パッチ1000-1200、2.1.30では800-1200）ため出典間の食い違いとして注記。",
+      "title": "Patch 2.1.18b",
+      "version": "2.1.18b"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [],
+      "buffs": [
+        {
+          "detail": "パッシブ Blood Ancestryに新効果：Blood Banquet発動中は移動速度+8%。スキル1 Flowing Bloodのクールダウン 18-8秒→12-8秒。※スキル名はリワーク後のCrimson Banquet/Crimson Gleam表記の出典もあり。",
+          "en_keywords": [
+            "Blood Ancestry",
+            "Blood Banquet",
+            "Flowing Blood",
+            "Crimson Banquet",
+            "Crimson Gleam",
+            "Passive",
+            "Skill 1",
+            "movement speed",
+            "cooldown",
+            "Alice"
+          ],
+          "hero": "Alice"
+        }
+      ],
+      "date": "2025-09-29",
+      "items": [
+        "Roaming Blessing ナーフ：試合開始2分以内の視界公開EXP 60→30。他レーンの序盤Roaming Boots購入に制限。",
+        "Free Blessing削除時間：試合開始30秒後→15秒後。"
+      ],
+      "modes": [],
+      "nerfs": [],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "2.1.18a 2025-09-29 Alice Roaming Blessing Free Patch 2.1.18a Aliceをバフし、Roaming Blessingの序盤EXPをナーフ。無料Blessingの削除時間を短縮。 Alice Blood Ancestry Blood Banquet Flowing Blood Crimson Banquet Crimson Gleam Passive Skill 1 movement speed cooldown Alice パッシブ Blood Ancestryに新効果：Blood Banquet発動中は移動速度+8%。スキル1 Flowing Bloodのクールダウン 18-8秒→12-8秒。※スキル名はリワーク後のCrimson Banquet/Crimson Gleam表記の出典もあり。 Roaming Blessing ナーフ：試合開始2分以内の視界公開EXP 60→30。他レーンの序盤Roaming Boots購入に制限。 Roaming Blessing Roaming Boots Free Blessing削除時間：試合開始30秒後→15秒後。 Free Blessing",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/2.1.18a",
+      "summary": "Aliceをバフし、Roaming Blessingの序盤EXPをナーフ。無料Blessingの削除時間を短縮。",
+      "title": "Patch 2.1.18a",
+      "version": "2.1.18a"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "新ヒーロー。パッシブ Return to Bone：敵ヒーロー/ミニオン攻撃でBone Shard蓄積し攻撃に追加ダメージ。スキル1 Abyssal Bone Needle、スキル2 Phantom Shadowmeld（短時間移動速度+500%）、ウルト Hunt of Bone：対象に引き寄せられ離れられず、対象の移動スキルを封じ、障害物無視＋強化スキル2。",
+          "en_keywords": [
+            "Return",
+            "Bone",
+            "Bone Shard",
+            "Abyssal Bone Needle",
+            "Phantom Shadowmeld",
+            "Hunt of Bone",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Obsidia"
+        },
+        {
+          "detail": "リワーク。パッシブ Crimson Banquet：スキル命中でスタック、最大で周囲に継続ダメージ＋HP回復。スキル1 Crimson Gleam/Scarlet Shadow：血の球を放ち再発動でテレポート。スキル2 Doom Waltz：範囲ダメージ＋スロウ、Banquet中は追加ダメージ＋回復。ウルト Throne of Ruin：チャージで大幅ダメージ軽減後、降下して範囲魔法ダメージ＋拘束。",
+          "en_keywords": [
+            "Crimson Banquet",
+            "Crimson Gleam",
+            "Scarlet Shadow",
+            "Doom Waltz",
+            "Banquet",
+            "Throne of Ruin",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Alice"
+        },
+        {
+          "detail": "通常攻撃のスプラッシュ範囲/形状を見た目に合わせて最適化。数値変更なし。",
+          "en_keywords": [
+            "basic attack",
+            "Cici",
+            "adjustment"
+          ],
+          "hero": "Cici"
+        }
+      ],
+      "battlefield": [
+        "Annual Map Change：試合ごとにランダムな戦場効果（Broken Walls、Dangerous Grass、Flying Cloud、Expanding Rivers）が開始から終了まで有効。",
+        "Imperial Sanctuaryマップを削除しSanctum Islandに集中。",
+        "ジャングル最適化：開始2分以内、Retribution持ち味方が最近ダメージを与えたバフクリープは、その味方にバフが付与される。",
+        "経済調整：8分以降の定期収入 2秒ごと6ゴールド→8、ミニオンゴールド-12.5%、クリープゴールド-7.5%。",
+        "シーズン37終了・シーズン38開始（2025-09-17）。CC表示、スキル持続タイマー、Medal Points評価、ハイライト/シーズン実績システム等を最適化。",
+        "バグ修正：NanaのMolina SmoochでCamouflage解除、SuppressでFannyスキル2を確実に中断、Ice Queen Wandが複数ヒーローをスロウ可能等。"
+      ],
+      "buffs": [
+        {
+          "detail": "パッシブ Smart Heartにスタック表示追加、ウルトで移動速度ボーナスが発動しないバグ修正。スキル1 Love Wavesのクールダウン 6秒→7秒。スキル2 Puppet-on-a-Stringはミニオン対象不可、範囲/拘束カウント表示追加。ウルト Heartguardの基礎シールド 800-1300(+魔力250%)→600-1000(+魔力150%)、クールダウン 70秒固定→20秒固定、解除時にクールダウン開始、他スキルリセット効果削除、自動対象は低HP味方優先。",
+          "en_keywords": [
+            "Smart Heart",
+            "Love Waves",
+            "Puppet-on-a-String",
+            "Heartguard",
+            "Passive",
+            "Ultimate",
+            "Skill 1",
+            "Skill 2",
+            "movement speed",
+            "cooldown"
+          ],
+          "hero": "Angela"
+        },
+        {
+          "detail": "スキル2 Sea Inkのダメージ 250-450(+魔力180%)→140-340(+魔力130%)、チャージダメージ倍率 150%→250%、チャージ時間 2.5秒→2秒、チャージ保護 2.5秒→3秒。ウルト Deadly Catchの前隙-20%、サメ移動速度 4→4.3、打ち上げ 0.4秒→0.6秒、ダメージ 600-1000(+100%総物理攻撃)(+170%総魔力)→700-1100(+80%総物理攻撃)(+150%総魔力)、ノックバック削除。",
+          "en_keywords": [
+            "Sea Ink",
+            "Deadly Catch",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "magic power",
+            "movement speed",
+            "physical attack",
+            "knockback",
+            "Bane"
+          ],
+          "hero": "Bane"
+        },
+        {
+          "detail": "パッシブ Grand Lord Lava：Lava Energyが出ない通常攻撃でRage蓄積し発動率上昇。Lava Energyの確定ダメージ 45+100%総物理攻撃+5×レベル→60+70%総物理攻撃+8×レベル。スキル1 Molten Scythesの当たり判定/速度最適化、スキル2 Chasm Trampleの操作/演出最適化。ウルト Cauterant Infernoの前隙大幅短縮、変身時Rage全回復、最大HP 500-1500→600、最大HPボーナス 0→30-50%追加最大HP、攻撃速度ボーナス 1.3-1.6倍→60-100%。",
+          "en_keywords": [
+            "Grand Lord Lava",
+            "Lava Energy",
+            "Rage",
+            "Molten Scythes",
+            "Chasm Trample",
+            "Cauterant Inferno",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Thamuz"
+        },
+        {
+          "detail": "スキル2 Spiral Stranglingは高レベルCCでのみ中断可能に。",
+          "en_keywords": [
+            "Spiral Strangling",
+            "Skill 2",
+            "Silvanna",
+            "buff"
+          ],
+          "hero": "Silvanna"
+        },
+        {
+          "detail": "物理防御成長 5.5→6。スキル1 Crash Courseのマークがミニオン/クリープにも付与可能に。",
+          "en_keywords": [
+            "Crash Course",
+            "Skill 1",
+            "physical defense",
+            "physical defense growth",
+            "minion",
+            "creep",
+            "Chip",
+            "buff"
+          ],
+          "hero": "Chip"
+        }
+      ],
+      "date": "2025-09-17",
+      "items": [
+        "Roaming Blessing 調整：Devotionは味方近くで独立してゴールド/EXP獲得＋視界公開報酬（上限あり）、Thrivingは定期収入で8分に強化、Blessing解放は獲得ゴールド1000固定。序盤の単独ミニオン収入ペナルティと購入制限を追加（詳細数値は出典で確認できず概要のみ）。",
+        "Dire Hit バフ：発動条件 制御命中→敵ヒーローにダメージ、対象最大HP割合ダメージ 7-18%→12%。",
+        "Conceal 調整：移動速度ボーナス 24-60%→40%。",
+        "Favor 調整：HP回復 240-600→400。",
+        "Encourage 調整：混成攻撃ボーナス 12-30→20、攻撃速度ボーナス 15%→10%。",
+        "Magic Boots バフ：最大HP+150追加、価格 710→720、素材にHero's Ring追加。",
+        "Arcane Boots バフ：魔力+15追加、価格 690→720、素材にMystery Codex追加。",
+        "Rapid Boots 調整：価格 700→720、戦闘開始時の移動速度低下 25→20。",
+        "Tough Boots ナーフ：価格 700→720。",
+        "Swift Boots ナーフ：価格 710→720。",
+        "Athena's Shield バフ：シールド発動条件を敵ヒーローのスキル/通常攻撃の魔法ダメージに厳格化（発動後は全魔法ダメージ軽減）。",
+        "Blade Armor 調整：物理防御 70→80、固有パッシブBladed Armorの反射式 原ダメージ30%+総物理防御20%→原ダメージの(30+総物理防御2%)%。"
+      ],
+      "modes": [
+        "1VS1モード新設（2025-10-09開始）：各3BAN後に1ピック、先に3キルまたはタワー破壊で勝利、EXP/ゴールド獲得率大幅増加。"
+      ],
+      "nerfs": [
+        {
+          "detail": "パッシブ Dew：Flower of Hope共有をドラッグ方式に変更、シールド 150(+魔力80%)→100(+魔力70%)。スキル2 Sproutのスタン 0.7秒→0.5秒。ウルト BloomはHP60%未満の味方のHP情報を表示。",
+          "en_keywords": [
+            "Dew",
+            "Flower of Hope",
+            "Sprout",
+            "Bloom",
+            "Passive",
+            "Skill 2",
+            "Ultimate",
+            "shield",
+            "magic power",
+            "stun"
+          ],
+          "hero": "Floryn"
+        },
+        {
+          "detail": "通常攻撃ボタンを連打した際の通常攻撃間隔を増加。出典で数値確認できず概要のみ。",
+          "en_keywords": [
+            "basic attack",
+            "Kimmy",
+            "nerf"
+          ],
+          "hero": "Kimmy"
+        }
+      ],
+      "new_hero": [
+        "Obsidia"
+      ],
+      "revamp": [
+        "Alice"
+      ],
+      "search_text": "2.1.18 2025-09-17 Angela Bane Thamuz Silvanna Chip Floryn Kimmy Obsidia Alice Cici Roaming Blessing Dire Hit Conceal Favor Encourage Magic Boots Arcane Boots Rapid Boots Tough Boots Swift Boots Athena's Shield Blade Armor Patch 2.1.18 Project NEXT 2025。新ヒーローObsidia、Aliceリワーク、Angela・Bane・Thamuzら5人バフ、Floryn・Kimmyナーフ。Annual Map ChangeとRoaming装備のゴールド生成を再編、シーズン38開始、1VS1モード追加。Fandomでは同内容をPatch Notes 1.9.91（2025-09-17）と表記。 Angela Smart Heart Love Waves Puppet-on-a-String Heartguard Passive Ultimate Skill 1 Skill 2 movement speed cooldown パッシブ Smart Heartにスタック表示追加、ウルトで移動速度ボーナスが発動しないバグ修正。スキル1 Love Wavesのクールダウン 6秒→7秒。スキル2 Puppet-on-a-Stringはミニオン対象不可、範囲/拘束カウント表示追加。ウルト Heartguardの基礎シールド 800-1300(+魔力250%)→600-1000(+魔力150%)、クールダウン 70秒固定→20秒固定、解除時にクールダウン開始、他スキルリセット効果削除、自動対象は低HP味方優先。 Bane Sea Ink Deadly Catch Skill 2 Ultimate damage magic power movement speed physical attack knockback Bane スキル2 Sea Inkのダメージ 250-450(+魔力180%)→140-340(+魔力130%)、チャージダメージ倍率 150%→250%、チャージ時間 2.5秒→2秒、チャージ保護 2.5秒→3秒。ウルト Deadly Catchの前隙-20%、サメ移動速度 4→4.3、打ち上げ 0.4秒→0.6秒、ダメージ 600-1000(+100%総物理攻撃)(+170%総魔力)→700-1100(+80%総物理攻撃)(+150%総魔力)、ノックバック削除。 Thamuz Grand Lord Lava Lava Energy Rage Molten Scythes Chasm Trample Cauterant Inferno Passive Skill 1 Skill 2 Ultimate パッシブ Grand Lord Lava：Lava Energyが出ない通常攻撃でRage蓄積し発動率上昇。Lava Energyの確定ダメージ 45+100%総物理攻撃+5×レベル→60+70%総物理攻撃+8×レベル。スキル1 Molten Scythesの当たり判定/速度最適化、スキル2 Chasm Trampleの操作/演出最適化。ウルト Cauterant Infernoの前隙大幅短縮、変身時Rage全回復、最大HP 500-1500→600、最大HPボーナス 0→30-50%追加最大HP、攻撃速度ボーナス 1.3-1.6倍→60-100%。 Silvanna Spiral Strangling Skill 2 Silvanna buff スキル2 Spiral Stranglingは高レベルCCでのみ中断可能に。 Chip Crash Course Skill 1 physical defense physical defense growth minion creep Chip buff 物理防御成長 5.5→6。スキル1 Crash Courseのマークがミニオン/クリープにも付与可能に。 Floryn Dew Flower of Hope Sprout Bloom Passive Skill 2 Ultimate shield magic power stun パッシブ Dew：Flower of Hope共有をドラッグ方式に変更、シールド 150(+魔力80%)→100(+魔力70%)。スキル2 Sproutのスタン 0.7秒→0.5秒。ウルト BloomはHP60%未満の味方のHP情報を表示。 Kimmy basic attack Kimmy nerf 通常攻撃ボタンを連打した際の通常攻撃間隔を増加。出典で数値確認できず概要のみ。 Obsidia Return Bone Bone Shard Abyssal Bone Needle Phantom Shadowmeld Hunt of Bone Passive Skill 1 Skill 2 Ultimate 新ヒーロー。パッシブ Return to Bone：敵ヒーロー/ミニオン攻撃でBone Shard蓄積し攻撃に追加ダメージ。スキル1 Abyssal Bone Needle、スキル2 Phantom Shadowmeld（短時間移動速度+500%）、ウルト Hunt of Bone：対象に引き寄せられ離れられず、対象の移動スキルを封じ、障害物無視＋強化スキル2。 Alice Crimson Banquet Crimson Gleam Scarlet Shadow Doom Waltz Banquet Throne of Ruin Passive Skill 1 Skill 2 Ultimate リワーク。パッシブ Crimson Banquet：スキル命中でスタック、最大で周囲に継続ダメージ＋HP回復。スキル1 Crimson Gleam/Scarlet Shadow：血の球を放ち再発動でテレポート。スキル2 Doom Waltz：範囲ダメージ＋スロウ、Banquet中は追加ダメージ＋回復。ウルト Throne of Ruin：チャージで大幅ダメージ軽減後、降下して範囲魔法ダメージ＋拘束。 Cici basic attack Cici adjustment 通常攻撃のスプラッシュ範囲/形状を見た目に合わせて最適化。数値変更なし。 Roaming Blessing 調整：Devotionは味方近くで独立してゴールド/EXP獲得＋視界公開報酬（上限あり）、Thrivingは定期収入で8分に強化、Blessing解放は獲得ゴールド1000固定。序盤の単独ミニオン収入ペナルティと購入制限を追加（詳細数値は出典で確認できず概要のみ）。 Roaming Blessing Devotion Thriving Blessing Dire Hit バフ：発動条件 制御命中→敵ヒーローにダメージ、対象最大HP割合ダメージ 7-18%→12%。 Dire Hit Conceal 調整：移動速度ボーナス 24-60%→40%。 Conceal Favor 調整：HP回復 240-600→400。 Favor Encourage 調整：混成攻撃ボーナス 12-30→20、攻撃速度ボーナス 15%→10%。 Encourage Magic Boots バフ：最大HP+150追加、価格 710→720、素材にHero's Ring追加。 Magic Boots Hero's Ring Arcane Boots バフ：魔力+15追加、価格 690→720、素材にMystery Codex追加。 Arcane Boots Mystery Codex Rapid Boots 調整：価格 700→720、戦闘開始時の移動速度低下 25→20。 Rapid Boots Tough Boots ナーフ：価格 700→720。 Tough Boots Swift Boots ナーフ：価格 710→720。 Swift Boots Athena's Shield バフ：シールド発動条件を敵ヒーローのスキル/通常攻撃の魔法ダメージに厳格化（発動後は全魔法ダメージ軽減）。 Athena's Shield Blade Armor 調整：物理防御 70→80、固有パッシブBladed Armorの反射式 原ダメージ30%+総物理防御20%→原ダメージの(30+総物理防御2%)%。 Blade Armor Bladed Armor Annual Map Change：試合ごとにランダムな戦場効果（Broken Walls、Dangerous Grass、Flying Cloud、Expanding Rivers）が開始から終了まで有効。 Annual Map Change Broken Walls Dangerous Grass Flying Cloud Expanding Rivers Imperial Sanctuaryマップを削除しSanctum Islandに集中。 Imperial Sanctuary Sanctum Island ジャングル最適化：開始2分以内、Retribution持ち味方が最近ダメージを与えたバフクリープは、その味方にバフが付与される。 Retribution 経済調整：8分以降の定期収入 2秒ごと6ゴールド→8、ミニオンゴールド-12.5%、クリープゴールド-7.5%。 シーズン37終了・シーズン38開始（2025-09-17）。CC表示、スキル持続タイマー、Medal Points評価、ハイライト/シーズン実績システム等を最適化。 Medal Points バグ修正：NanaのMolina SmoochでCamouflage解除、SuppressでFannyスキル2を確実に中断、Ice Queen Wandが複数ヒーローをスロウ可能等。 Nana Molina Smooch Camouflage Suppress Fanny Ice Queen Wand 1VS1モード新設（2025-10-09開始）：各3BAN後に1ピック、先に3キルまたはタワー破壊で勝利、EXP/ゴールド獲得率大幅増加。 BAN",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/2.1.18",
+      "summary": "Project NEXT 2025。新ヒーローObsidia、Aliceリワーク、Angela・Bane・Thamuzら5人バフ、Floryn・Kimmyナーフ。Annual Map ChangeとRoaming装備のゴールド生成を再編、シーズン38開始、1VS1モード追加。Fandomでは同内容をPatch Notes 1.9.91（2025-09-17）と表記。",
+      "title": "Patch 2.1.18",
+      "version": "2.1.18"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [],
+      "buffs": [
+        {
+          "detail": "パッシブ Bastion of Stoneのシールド 最大HP10%→14%、追加物理防御 (30+4×レベル)%→(30+6×レベル)%。",
+          "en_keywords": [
+            "Bastion of Stone",
+            "Passive",
+            "shield",
+            "physical defense",
+            "Grock",
+            "buff"
+          ],
+          "hero": "Grock"
+        },
+        {
+          "detail": "パッシブ Super Magicの獲得量（通常攻撃/スキル1・2命中）1/4→1/3、強化魔力ボーナス 120%→90%。スキル1 Energy Waveのスロウ 50%→25%。",
+          "en_keywords": [
+            "Super Magic",
+            "Energy Wave",
+            "Passive",
+            "Skill 1",
+            "basic attack",
+            "magic power",
+            "slow",
+            "Guinevere",
+            "buff"
+          ],
+          "hero": "Guinevere"
+        },
+        {
+          "detail": "スキル2 Cursed Blastのマナ 80-120→60-90、周囲の視界獲得を削除。ウルト Eternal Guardのダメージ 500-700→480-720、マナ 200-400→120-200、召喚後隙-50%、打ち上げ 0.6秒→0.8秒、Eternal Guardの通常攻撃 225-275→200-300、追加魔力 0→80-120、追加物理防御 60-80→40-60、追加魔法防御 40-50→40-60、移動速度 180→240。",
+          "en_keywords": [
+            "Cursed Blast",
+            "Eternal Guard",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "basic attack",
+            "magic power",
+            "physical defense",
+            "magic defense",
+            "movement speed"
+          ],
+          "hero": "Vexana"
+        },
+        {
+          "detail": "スキル1 Void Blastの魔力ボーナス 120%→150%。スキル2 Void Crystalの持続ダメージ 50-125→75-125。ウルト Real World Manipulationのスワイプダメージ 65-125→85-125、範囲内の対象の位置を表示する新効果。",
+          "en_keywords": [
+            "Void Blast",
+            "Void Crystal",
+            "Real World Manipulation",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "magic power",
+            "damage",
+            "Yve",
+            "buff"
+          ],
+          "hero": "Yve"
+        },
+        {
+          "detail": "スキル2 Shadow Energyのスペルヴァンプ比率 50%→100%。",
+          "en_keywords": [
+            "Shadow Energy",
+            "Skill 2",
+            "spell vamp",
+            "Lylia",
+            "buff"
+          ],
+          "hero": "Lylia"
+        }
+      ],
+      "date": "2025-08-26",
+      "items": [],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "スキル2 Thorned Roseの追加物理攻撃ボーナス 130%→120%。ウルト Phantom Executionの総物理攻撃ボーナス 170-200%→全レベル170%。",
+          "en_keywords": [
+            "Thorned Rose",
+            "Phantom Execution",
+            "Skill 2",
+            "Ultimate",
+            "physical attack",
+            "Lancelot",
+            "nerf"
+          ],
+          "hero": "Lancelot"
+        },
+        {
+          "detail": "基礎HP 2570→2320、HP成長 132.5→150。ウルト Mountain Shockerのダメージ 160-320(+65%総物理攻撃)→160-240(+50%総物理攻撃)。",
+          "en_keywords": [
+            "Mountain Shocker",
+            "Ultimate",
+            "base HP",
+            "HP growth",
+            "damage",
+            "physical attack",
+            "Yi Sun-shin",
+            "nerf"
+          ],
+          "hero": "Yi Sun-shin"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "1.9.99a 2025-08-26 Grock Guinevere Vexana Yve Lylia Lancelot Yi Sun-shin Patch 1.9.99a Grock・Guinevere・Vexana・Yve・Lyliaをバフ、Lancelot・Yi Sun-shinをナーフする小規模調整。 Grock Bastion of Stone Passive shield physical defense Grock buff パッシブ Bastion of Stoneのシールド 最大HP10%→14%、追加物理防御 (30+4×レベル)%→(30+6×レベル)%。 Guinevere Super Magic Energy Wave Passive Skill 1 basic attack magic power slow Guinevere buff パッシブ Super Magicの獲得量（通常攻撃/スキル1・2命中）1/4→1/3、強化魔力ボーナス 120%→90%。スキル1 Energy Waveのスロウ 50%→25%。 Vexana Cursed Blast Eternal Guard Skill 2 Ultimate damage basic attack magic power physical defense magic defense movement speed スキル2 Cursed Blastのマナ 80-120→60-90、周囲の視界獲得を削除。ウルト Eternal Guardのダメージ 500-700→480-720、マナ 200-400→120-200、召喚後隙-50%、打ち上げ 0.6秒→0.8秒、Eternal Guardの通常攻撃 225-275→200-300、追加魔力 0→80-120、追加物理防御 60-80→40-60、追加魔法防御 40-50→40-60、移動速度 180→240。 Yve Void Blast Void Crystal Real World Manipulation Skill 1 Skill 2 Ultimate magic power damage Yve buff スキル1 Void Blastの魔力ボーナス 120%→150%。スキル2 Void Crystalの持続ダメージ 50-125→75-125。ウルト Real World Manipulationのスワイプダメージ 65-125→85-125、範囲内の対象の位置を表示する新効果。 Lylia Shadow Energy Skill 2 spell vamp Lylia buff スキル2 Shadow Energyのスペルヴァンプ比率 50%→100%。 Lancelot Thorned Rose Phantom Execution Skill 2 Ultimate physical attack Lancelot nerf スキル2 Thorned Roseの追加物理攻撃ボーナス 130%→120%。ウルト Phantom Executionの総物理攻撃ボーナス 170-200%→全レベル170%。 Yi Sun-shin Mountain Shocker Ultimate base HP HP growth damage physical attack Yi Sun-shin nerf 基礎HP 2570→2320、HP成長 132.5→150。ウルト Mountain Shockerのダメージ 160-320(+65%総物理攻撃)→160-240(+50%総物理攻撃)。",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.99a",
+      "summary": "Grock・Guinevere・Vexana・Yve・Lyliaをバフ、Lancelot・Yi Sun-shinをナーフする小規模調整。",
+      "title": "Patch 1.9.99a",
+      "version": "1.9.99a"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "リワーク。体格が物理防御で拡大。旧Power of Natureはパッシブ発動化し、スキル使用時に制御免疫。パッシブ Bastion of Stone/スキル1 Mighty Swing：扇形ダメージ＋ノックバック、地形命中で追加ダメージ＋打ち上げ。スキル2 Earthen Rampart/ウルト Tectonic Charge：突進し地形命中で停止・大爆発し範囲内を打ち上げ＋大ダメージ。",
+          "en_keywords": [
+            "Power of Nature",
+            "Bastion of Stone",
+            "Mighty Swing",
+            "Earthen Rampart",
+            "Tectonic Charge",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "physical defense"
+          ],
+          "hero": "Grock"
+        }
+      ],
+      "battlefield": [
+        "Ixiaの通常攻撃射程異常を修正。",
+        "Roaming Blessing - Dire Hitのダメージが説明より大幅に低い問題を修正。",
+        "VexanaのEternal GuardがGlowing Wand/Genius Wandを発動できない問題を修正。斬撃は通常攻撃扱いで攻撃効果を発動。",
+        "MLBB Rising OpenのBreakout/Knockout段階で相互招待可能に。"
+      ],
+      "buffs": [
+        {
+          "detail": "パッシブ Vampire Pactの同一ヒーローへのクールダウン 5秒→3秒、1対1でもスタック可能。スキル1 Crimson Flowerの花の数 2→3、回転速度は常時高速、ダメージ 100-200(+魔力50%)→65-130(+魔力30%)、スロウ 10%→6%（上限50%→30%）、HP回復 75-150(+魔力35%)→45-90(+魔力21%)。スキル2 Bloodbathの移動速度減衰が遅くなり2.5秒後から減衰開始。",
+          "en_keywords": [
+            "Vampire Pact",
+            "Crimson Flower",
+            "Bloodbath",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "cooldown",
+            "damage",
+            "magic power",
+            "slow"
+          ],
+          "hero": "Carmilla"
+        },
+        {
+          "detail": "パッシブ Galactic Power：スキルで敵ヒーローにダメージを与えるとシールドスタック（最大3、3秒）。スキル1 Void Blastのクールダウン 5-2.5秒→3-1.5秒、マナ 65-90→40-65、ダメージ 350-600(+魔力150%)→290-540(+魔力120%)。スキル2 Void Crystalの第2段階ダメージ 105-180(+魔力20%)→50-125(+魔力10%)、マナ 100-150→80-130。ウルト Real World Manipulationの発動時シールド削除、攻撃回数 15→20、スワイプスロウ 50%→60%、カメラ高度上昇を追加。",
+          "en_keywords": [
+            "Galactic Power",
+            "Void Blast",
+            "Void Crystal",
+            "Real World Manipulation",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "shield"
+          ],
+          "hero": "Yve"
+        }
+      ],
+      "date": "2025-08-05",
+      "items": [],
+      "modes": [],
+      "nerfs": [],
+      "new_hero": [],
+      "revamp": [
+        "Grock"
+      ],
+      "search_text": "1.9.99 2025-08-05 Carmilla Yve Grock Patch 1.9.99 Grockをリワークし、Carmilla・Yveをバフ。バグ修正3件。Fandomでは同内容をPatch Notes 1.9.91（2025-08-05）と表記し、mlbbhubの1.9.99とバージョン表記がずれる。 Carmilla Vampire Pact Crimson Flower Bloodbath Passive Skill 1 Skill 2 cooldown damage magic power slow パッシブ Vampire Pactの同一ヒーローへのクールダウン 5秒→3秒、1対1でもスタック可能。スキル1 Crimson Flowerの花の数 2→3、回転速度は常時高速、ダメージ 100-200(+魔力50%)→65-130(+魔力30%)、スロウ 10%→6%（上限50%→30%）、HP回復 75-150(+魔力35%)→45-90(+魔力21%)。スキル2 Bloodbathの移動速度減衰が遅くなり2.5秒後から減衰開始。 Yve Galactic Power Void Blast Void Crystal Real World Manipulation Passive Skill 1 Skill 2 Ultimate damage shield パッシブ Galactic Power：スキルで敵ヒーローにダメージを与えるとシールドスタック（最大3、3秒）。スキル1 Void Blastのクールダウン 5-2.5秒→3-1.5秒、マナ 65-90→40-65、ダメージ 350-600(+魔力150%)→290-540(+魔力120%)。スキル2 Void Crystalの第2段階ダメージ 105-180(+魔力20%)→50-125(+魔力10%)、マナ 100-150→80-130。ウルト Real World Manipulationの発動時シールド削除、攻撃回数 15→20、スワイプスロウ 50%→60%、カメラ高度上昇を追加。 Grock Power of Nature Bastion of Stone Mighty Swing Earthen Rampart Tectonic Charge Passive Skill 1 Skill 2 Ultimate physical defense リワーク。体格が物理防御で拡大。旧Power of Natureはパッシブ発動化し、スキル使用時に制御免疫。パッシブ Bastion of Stone/スキル1 Mighty Swing：扇形ダメージ＋ノックバック、地形命中で追加ダメージ＋打ち上げ。スキル2 Earthen Rampart/ウルト Tectonic Charge：突進し地形命中で停止・大爆発し範囲内を打ち上げ＋大ダメージ。 Ixiaの通常攻撃射程異常を修正。 Ixia Roaming Blessing - Dire Hitのダメージが説明より大幅に低い問題を修正。 Roaming Blessing Dire Hit VexanaのEternal GuardがGlowing Wand/Genius Wandを発動できない問題を修正。斬撃は通常攻撃扱いで攻撃効果を発動。 Vexana Eternal Guard Glowing Wand Genius Wand MLBB Rising OpenのBreakout/Knockout段階で相互招待可能に。 MLBB Rising Open Breakout Knockout",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.99",
+      "summary": "Grockをリワークし、Carmilla・Yveをバフ。バグ修正3件。Fandomでは同内容をPatch Notes 1.9.91（2025-08-05）と表記し、mlbbhubの1.9.99とバージョン表記がずれる。",
+      "title": "Patch 1.9.99",
+      "version": "1.9.99"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "パッシブ Firaga Armorの新効果：過熱状態の敵へ全スキルが確定ダメージ（従来はスキル1のみ）。ウルト Last Insanityの炎噴射回数 14→12。",
+          "en_keywords": [
+            "Firaga Armor",
+            "Last Insanity",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "damage",
+            "X.Borg",
+            "adjustment"
+          ],
+          "hero": "X.Borg"
+        }
+      ],
+      "battlefield": [
+        "ミシック戦場のインナータワーHP 6200→6700（高ランクの試合速度を緩和）。"
+      ],
+      "buffs": [],
+      "date": "2025-07-02",
+      "items": [],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "ウルト Traction Pulseのスロウ 75%→50%、基礎移動速度 255→245。",
+          "en_keywords": [
+            "Traction Pulse",
+            "Ultimate",
+            "slow",
+            "base movement speed",
+            "movement speed",
+            "Kimmy",
+            "nerf"
+          ],
+          "hero": "Kimmy"
+        },
+        {
+          "detail": "パッシブ Surge of LifeのHP回復 120+総HP10%+総魔力60%→40+総HP10%+総魔力60%。",
+          "en_keywords": [
+            "Surge of Life",
+            "Passive",
+            "HP regen",
+            "healing",
+            "magic power",
+            "Kalea",
+            "nerf"
+          ],
+          "hero": "Kalea"
+        },
+        {
+          "detail": "パッシブ Baxia Markの最終ダメージ軽減 全レベル25→15+(レベル×1)。",
+          "en_keywords": [
+            "Baxia Mark",
+            "Passive",
+            "damage",
+            "damage reduction",
+            "Baxia",
+            "nerf"
+          ],
+          "hero": "Baxia"
+        },
+        {
+          "detail": "スキル2の魔力ボーナス 55%→40%。",
+          "en_keywords": [
+            "Skill 2",
+            "magic power",
+            "Joy",
+            "nerf"
+          ],
+          "hero": "Joy"
+        },
+        {
+          "detail": "スキル1 Rhapsodyの物理攻撃ボーナス 50%→45%、発射中の移動速度ボーナス 15%→10%。",
+          "en_keywords": [
+            "Rhapsody",
+            "Skill 1",
+            "physical attack",
+            "movement speed",
+            "Granger",
+            "nerf"
+          ],
+          "hero": "Granger"
+        },
+        {
+          "detail": "スキル1 Ionic EdgeのRadianceスタック追加ダメージ 8-16→6-14。",
+          "en_keywords": [
+            "Ionic Edge",
+            "Radiance",
+            "Skill 1",
+            "extra damage",
+            "damage",
+            "Uranus",
+            "nerf"
+          ],
+          "hero": "Uranus"
+        },
+        {
+          "detail": "スキル2 Storm Swordの命中時ダメージ軽減 30%+追加ヒーローごと8%→20%+追加ヒーローごと8%。",
+          "en_keywords": [
+            "Storm Sword",
+            "Skill 2",
+            "damage",
+            "damage reduction",
+            "Lapu-Lapu",
+            "nerf"
+          ],
+          "hero": "Lapu-Lapu"
+        },
+        {
+          "detail": "物理攻撃成長 9→7。",
+          "en_keywords": [
+            "physical attack",
+            "physical attack growth",
+            "Wanwan",
+            "nerf"
+          ],
+          "hero": "Wanwan"
+        },
+        {
+          "detail": "スキル2のクールダウン 9秒→11秒。",
+          "en_keywords": [
+            "Skill 2",
+            "cooldown",
+            "Badang",
+            "nerf"
+          ],
+          "hero": "Badang"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "1.9.91 2025-07-02 Kimmy Kalea Baxia Joy Granger Uranus Lapu-Lapu Wanwan Badang X.Borg Patch 1.9.91 9ヒーローをナーフ、X.Borgを調整。ミシック戦場のインナータワーHPを増加。 Kimmy Traction Pulse Ultimate slow base movement speed movement speed Kimmy nerf ウルト Traction Pulseのスロウ 75%→50%、基礎移動速度 255→245。 Kalea Surge of Life Passive HP regen healing magic power Kalea nerf パッシブ Surge of LifeのHP回復 120+総HP10%+総魔力60%→40+総HP10%+総魔力60%。 Baxia Baxia Mark Passive damage damage reduction Baxia nerf パッシブ Baxia Markの最終ダメージ軽減 全レベル25→15+(レベル×1)。 Joy Skill 2 magic power Joy nerf スキル2の魔力ボーナス 55%→40%。 Granger Rhapsody Skill 1 physical attack movement speed Granger nerf スキル1 Rhapsodyの物理攻撃ボーナス 50%→45%、発射中の移動速度ボーナス 15%→10%。 Uranus Ionic Edge Radiance Skill 1 extra damage damage Uranus nerf スキル1 Ionic EdgeのRadianceスタック追加ダメージ 8-16→6-14。 Lapu-Lapu Storm Sword Skill 2 damage damage reduction Lapu-Lapu nerf スキル2 Storm Swordの命中時ダメージ軽減 30%+追加ヒーローごと8%→20%+追加ヒーローごと8%。 Wanwan physical attack physical attack growth Wanwan nerf 物理攻撃成長 9→7。 Badang Skill 2 cooldown Badang nerf スキル2のクールダウン 9秒→11秒。 X.Borg Firaga Armor Last Insanity Passive Skill 1 Ultimate damage X.Borg adjustment パッシブ Firaga Armorの新効果：過熱状態の敵へ全スキルが確定ダメージ（従来はスキル1のみ）。ウルト Last Insanityの炎噴射回数 14→12。 ミシック戦場のインナータワーHP 6200→6700（高ランクの試合速度を緩和）。",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.91",
+      "summary": "9ヒーローをナーフ、X.Borgを調整。ミシック戦場のインナータワーHPを増加。",
+      "title": "Patch 1.9.91",
+      "version": "1.9.91"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "新ヒーロー。パッシブ Celestial Armament：スキル命中で追加スペルヴァンプ、Phoenix Spiritが周期的にノックバック＋スタン＋シールドで保護。スキル1 Phoenix Strike：最大3波、3波目は広範囲＋引き寄せ。スキル2 Phoenix Descent：Phoenix Spirit召喚で魔法ダメージ＋スロウ＋魔法防御低下、移動可。ウルト Fury of the Phoenix：味方全員移動速度上昇、敵全員に魔法ダメージ＋スタン、全マップで敵位置表示。",
+          "en_keywords": [
+            "Celestial Armament",
+            "Phoenix Spirit",
+            "Phoenix Strike",
+            "Phoenix Descent",
+            "Fury",
+            "Phoenix",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Zetian"
+        },
+        {
+          "detail": "パッシブリワーク。新パッシブ Divine Resurrection：周期的に特殊スキルで倒れた味方を短い遅延後に復活させ、ベース帰還＋移動速度上昇。スキル1 Light of RetributionのCD 4秒→5-3秒、基礎ダメージ 225-500→225-400。",
+          "en_keywords": [
+            "Divine Resurrection",
+            "Light of Retribution",
+            "Passive",
+            "Skill 1",
+            "movement speed",
+            "base damage",
+            "damage",
+            "Rafaela",
+            "adjustment"
+          ],
+          "hero": "Rafaela"
+        },
+        {
+          "detail": "ウルト Cosmic Fission：Chaos形態中でもOrder形態のスキル1でChaosを解除して形態切替可能（Chaos強化は中断）。",
+          "en_keywords": [
+            "Cosmic Fission",
+            "Chaos",
+            "Order",
+            "Ultimate",
+            "Skill 1",
+            "Lunox",
+            "adjustment"
+          ],
+          "hero": "Lunox"
+        },
+        {
+          "detail": "スキル1 Tornado Strike・ウルト Cut Throatのエネルギー消費削減、スキル2 Steel Cableのエネルギー消費増加（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Tornado Strike",
+            "Cut Throat",
+            "Steel Cable",
+            "Skill 1",
+            "Ultimate",
+            "Skill 2",
+            "Fanny",
+            "adjustment"
+          ],
+          "hero": "Fanny"
+        },
+        {
+          "detail": "スキル1 Moonlight Immersionに接続味方への追加ハイブリッド防御。ウルト Blessing of Moon Goddessの回復削減（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Moonlight Immersion",
+            "Blessing of Moon Goddess",
+            "Skill 1",
+            "Ultimate",
+            "healing",
+            "Estes",
+            "adjustment"
+          ],
+          "hero": "Estes"
+        },
+        {
+          "detail": "ウルト Bloomが回復低下効果を除去しなくなり、対象味方の被回復量+12%の新効果。",
+          "en_keywords": [
+            "Bloom",
+            "Ultimate",
+            "healing",
+            "Floryn",
+            "adjustment"
+          ],
+          "hero": "Floryn"
+        },
+        {
+          "detail": "パッシブ Big GuyのスタックごとResilience増加を削除し最大スタック時20%Resilience、ハイブリッド防御増加。",
+          "en_keywords": [
+            "Big Guy",
+            "Resilience",
+            "Passive",
+            "Barats",
+            "adjustment"
+          ],
+          "hero": "Barats"
+        }
+      ],
+      "battlefield": [
+        "Resilienceが打ち上げ（Airborne）時間の短縮にも影響するよう強化（Kaleaを除く）。"
+      ],
+      "buffs": [
+        {
+          "detail": "パッシブ Invisible Armorの移動速度ボーナス 60%→80%、迷彩後の初回強化通常攻撃で全スキルCD-1秒。スキル1 Soul ShardsのCD 7秒→7-5.5秒、迷彩中の装甲チャージ間隔 1秒→0.5秒。スキル2 Slayer ShardsのCD 13-11秒→12.5-10秒。ウルト Endless ShardsのCD 55-45秒→50-40秒。",
+          "en_keywords": [
+            "Invisible Armor",
+            "Soul Shards",
+            "Slayer Shards",
+            "Endless Shards",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "movement speed",
+            "enhanced basic attack"
+          ],
+          "hero": "Aamon"
+        },
+        {
+          "detail": "スキル2 VengeanceのHP回復に基礎回復＋攻撃スケーリング、マーク命中で短時間移動速度上昇。ウルト Final SlashはレベルごとにパッシブCD-1秒、妨害は制圧のみ。",
+          "en_keywords": [
+            "Vengeance",
+            "Final Slash",
+            "Skill 2",
+            "Ultimate",
+            "Passive",
+            "HP regen",
+            "healing",
+            "movement speed",
+            "Arlott",
+            "buff"
+          ],
+          "hero": "Arlott"
+        },
+        {
+          "detail": "パッシブ Lethal Shotの物理貫通→クリティカルダメージ変換 0.5%→1%/点、%貫通も1:1変換。スキル1 Master of Camouflageは迷彩後0.5秒ダメージで解除されない。ウルト Ultimate Snipeの追加クリティカル率 5-15%→10-20%。",
+          "en_keywords": [
+            "Lethal Shot",
+            "Master of Camouflage",
+            "Ultimate Snipe",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "penetration",
+            "critical",
+            "damage",
+            "Lesley"
+          ],
+          "hero": "Lesley"
+        },
+        {
+          "detail": "通常攻撃射程 5→4.8。パッシブ Siphon Starliumに25%スロウ1秒追加、非ヒーローからのHP回復増加。スキル1のヒーロー命中後移動速度 40%→50%、スロウはパッシブへ移行。ウルト Full BarrageのCD 54-42秒→42-30秒。",
+          "en_keywords": [
+            "Siphon Starlium",
+            "Full Barrage",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "basic attack",
+            "range",
+            "slow",
+            "HP regen",
+            "healing"
+          ],
+          "hero": "Ixia"
+        },
+        {
+          "detail": "パッシブ Mecha Legsのスタックごとクリティカル率 2%→2.5%、最大スタック 10→8。スキル1 Volley Shotのマナ 75-125→50-100。",
+          "en_keywords": [
+            "Mecha Legs",
+            "Volley Shot",
+            "Passive",
+            "Skill 1",
+            "critical",
+            "Bruno",
+            "buff"
+          ],
+          "hero": "Bruno"
+        },
+        {
+          "detail": "スキル1 SuperpositionのCD 8-6秒→8-5秒。",
+          "en_keywords": [
+            "Superposition",
+            "Skill 1",
+            "Natan",
+            "buff"
+          ],
+          "hero": "Natan"
+        },
+        {
+          "detail": "スキル2 Shadow EnergyのCD 9.8-5秒→全レベル6秒、マナ削減・ダメージ増加、Gloomが敵ヒーロー命中で再チャージ20%回復（数値一部出典で確認できず概要のみ）。",
+          "en_keywords": [
+            "Shadow Energy",
+            "Gloom",
+            "Skill 2",
+            "damage",
+            "healing",
+            "Lylia",
+            "buff"
+          ],
+          "hero": "Lylia"
+        },
+        {
+          "detail": "移動速度 240→255。スキル1 Ocean Odeは突進速度低下・マナ削減。スキル2 Breath of the Oceanの打ち上げ遅延 1.1秒→0.8秒。ウルト Rough Wavesは制圧のみ妨害可、前隙 0.7秒→0.5秒。",
+          "en_keywords": [
+            "Ocean Ode",
+            "Breath",
+            "Ocean",
+            "Rough Waves",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "movement speed",
+            "Kadita",
+            "buff"
+          ],
+          "hero": "Kadita"
+        },
+        {
+          "detail": "パッシブ Seimei Umbrella Openのシールド 280+魔力50%→450+魔力80%。スキル2 Rasho Umbrella Fleeで傘保持中にデバフ解除すると短時間制御免疫。",
+          "en_keywords": [
+            "Seimei Umbrella Open",
+            "Rasho Umbrella Flee",
+            "Passive",
+            "Skill 2",
+            "shield",
+            "magic power",
+            "control immunity",
+            "Kagura",
+            "buff"
+          ],
+          "hero": "Kagura"
+        },
+        {
+          "detail": "スキル1 Avian Authority・ウルト Swan Songのマナ削減、スキル2 Blue Novaの前隙短縮・後隙削除（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Avian Authority",
+            "Swan Song",
+            "Blue Nova",
+            "Skill 1",
+            "Ultimate",
+            "Skill 2",
+            "Odette",
+            "buff"
+          ],
+          "hero": "Odette"
+        },
+        {
+          "detail": "スキル1 Open Fireの人間形態の前後隙短縮。ウルト Wolf TransformationのCD 9-4.5秒→7.5-4.5秒、人間形態通常攻撃の後隙削除。",
+          "en_keywords": [
+            "Open Fire",
+            "Wolf Transformation",
+            "Skill 1",
+            "Ultimate",
+            "basic attack",
+            "Roger",
+            "buff"
+          ],
+          "hero": "Roger"
+        },
+        {
+          "detail": "攻撃成長 11.05→8。スキル1 Shadow Transitionに恐怖対象の位置表示。スキル2 Deadly Stingerの追加物理攻撃ボーナス 42%→50%。ウルト Dark Night Fallsの発動後遅延削除。",
+          "en_keywords": [
+            "Shadow Transition",
+            "Deadly Stinger",
+            "Dark Night Falls",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "physical attack",
+            "Helcurt",
+            "buff"
+          ],
+          "hero": "Helcurt"
+        },
+        {
+          "detail": "スキル1 Punctureのマーク持続 5秒→3秒、基礎ダメージ 100-250→150-275。スキル2 Shadowblade SlaughterのCD 11-9秒→全レベル9秒。ウルト IncandescenceのCD 28-20秒→24-16秒、2回目突進の射程・速度上昇。",
+          "en_keywords": [
+            "Puncture",
+            "Shadowblade Slaughter",
+            "Incandescence",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "range",
+            "Gusion"
+          ],
+          "hero": "Gusion"
+        },
+        {
+          "detail": "パッシブ Dimensional Riftのエネルギー回復 15→20、基礎ダメージ 220→240。",
+          "en_keywords": [
+            "Dimensional Rift",
+            "Passive",
+            "healing",
+            "base damage",
+            "damage",
+            "Nolan",
+            "buff"
+          ],
+          "hero": "Nolan"
+        },
+        {
+          "detail": "パッシブ Cursing TouchのHP回復効率上昇。ウルト Black Dragon Formの追加HP 600-1000→1000-2000。",
+          "en_keywords": [
+            "Cursing Touch",
+            "Black Dragon Form",
+            "Passive",
+            "Ultimate",
+            "HP regen",
+            "healing",
+            "Yu Zhong",
+            "buff"
+          ],
+          "hero": "Yu Zhong"
+        },
+        {
+          "detail": "パッシブ Mark of the Kingの基礎ダメージ 300→400、基礎回復 300→400。スキル2 Shield AssaultのCD 7-5秒→全レベル4秒。",
+          "en_keywords": [
+            "Mark",
+            "King",
+            "Shield Assault",
+            "Passive",
+            "Skill 2",
+            "base damage",
+            "damage",
+            "healing",
+            "Minsitthar",
+            "buff"
+          ],
+          "hero": "Minsitthar"
+        },
+        {
+          "detail": "ウルト Last Insanityの回転数 7→14、ウルト中はFiraga Suppliesを吸収せず終了後に全吸収。",
+          "en_keywords": [
+            "Last Insanity",
+            "Firaga Supplies",
+            "Ultimate",
+            "X.Borg",
+            "buff"
+          ],
+          "hero": "X.Borg"
+        },
+        {
+          "detail": "パッシブ Radiance/スキル1 Ionic Edge：通常攻撃とスキル1がスタックに応じた追加魔法ダメージ。",
+          "en_keywords": [
+            "Radiance",
+            "Ionic Edge",
+            "Passive",
+            "Skill 1",
+            "basic attack",
+            "damage",
+            "Uranus",
+            "buff"
+          ],
+          "hero": "Uranus"
+        },
+        {
+          "detail": "スキル2 Storm Sword：大剣形態で敵ヒーロー1人命中時30%ダメージ軽減＋追加ヒーローごと8%。",
+          "en_keywords": [
+            "Storm Sword",
+            "Skill 2",
+            "damage",
+            "damage reduction",
+            "Lapu-Lapu",
+            "buff"
+          ],
+          "hero": "Lapu-Lapu"
+        },
+        {
+          "detail": "スキル1 Revenge StrikeのCD 9秒→8.5秒。スキル2 Execution Strikeのミニオンへのダメージ 70-100%→80-100%。",
+          "en_keywords": [
+            "Revenge Strike",
+            "Execution Strike",
+            "Skill 1",
+            "Skill 2",
+            "minion",
+            "damage",
+            "Terizla",
+            "buff"
+          ],
+          "hero": "Terizla"
+        },
+        {
+          "detail": "スキル2 JabのCD 8.5-6.5秒→8-6秒。ウルト Knockout StrikeのCD 18-15秒→17-13秒。",
+          "en_keywords": [
+            "Jab",
+            "Knockout Strike",
+            "Skill 2",
+            "Ultimate",
+            "Paquito",
+            "buff"
+          ],
+          "hero": "Paquito"
+        },
+        {
+          "detail": "パッシブ Let's Dance!の基礎スペルヴァンプ 5%→6-20%（レベル比例）。",
+          "en_keywords": [
+            "Let's Dance",
+            "Passive",
+            "spell vamp",
+            "Ruby",
+            "buff"
+          ],
+          "hero": "Ruby"
+        },
+        {
+          "detail": "スキル1 Contract: Soul Stealのマナ 60-85→45-60。",
+          "en_keywords": [
+            "Contract",
+            "Soul Steal",
+            "Skill 1",
+            "Aldous",
+            "buff"
+          ],
+          "hero": "Aldous"
+        },
+        {
+          "detail": "ウルト Falling Starmoonのマナ 150→100、CD 32-24秒→30-20秒。",
+          "en_keywords": [
+            "Falling Starmoon",
+            "Ultimate",
+            "Esmeralda",
+            "buff"
+          ],
+          "hero": "Esmeralda"
+        },
+        {
+          "detail": "ウルト Tempest of Bladesに40%スロウ1.5秒追加（Resilience変更の補償）。",
+          "en_keywords": [
+            "Tempest of Blades",
+            "Resilience",
+            "Ultimate",
+            "slow",
+            "Ling",
+            "buff"
+          ],
+          "hero": "Ling"
+        },
+        {
+          "detail": "スキル1 Tyrant's Revengeの敵ヒーロー命中時後隙短縮。ウルト Tyrant's Rageは制圧のみ妨害可。",
+          "en_keywords": [
+            "Tyrant's Revenge",
+            "Tyrant's Rage",
+            "Skill 1",
+            "Ultimate",
+            "Khufra",
+            "buff"
+          ],
+          "hero": "Khufra"
+        },
+        {
+          "detail": "基礎防御・防御成長を増加（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Minotaur",
+            "buff"
+          ],
+          "hero": "Minotaur"
+        },
+        {
+          "detail": "パッシブ Frigid Breathの凍結までの時間 3秒→2秒。",
+          "en_keywords": [
+            "Frigid Breath",
+            "Passive",
+            "Atlas",
+            "buff"
+          ],
+          "hero": "Atlas"
+        },
+        {
+          "detail": "スキル2 Violet Requiemの打ち上げ時間 0.8秒→1秒。",
+          "en_keywords": [
+            "Violet Requiem",
+            "Skill 2",
+            "Guinevere",
+            "buff"
+          ],
+          "hero": "Guinevere"
+        },
+        {
+          "detail": "スキル2 Windblowの打ち上げ時間 0.6秒→0.8秒。",
+          "en_keywords": [
+            "Windblow",
+            "Skill 2",
+            "Vale",
+            "buff"
+          ],
+          "hero": "Vale"
+        },
+        {
+          "detail": "パッシブ Pursuit：クリープへの全ダメージ+10%。",
+          "en_keywords": [
+            "Pursuit",
+            "Passive",
+            "creep",
+            "damage",
+            "Alucard",
+            "buff"
+          ],
+          "hero": "Alucard"
+        },
+        {
+          "detail": "パッシブ Simian God：自身と分身の通常攻撃がクリープへ追加50ダメージ。",
+          "en_keywords": [
+            "Simian God",
+            "Passive",
+            "basic attack",
+            "creep",
+            "damage",
+            "Sun",
+            "buff"
+          ],
+          "hero": "Sun"
+        },
+        {
+          "detail": "スキル1 Orbiting Swordsのクリープへのダメージ50%制限を削除。",
+          "en_keywords": [
+            "Orbiting Swords",
+            "Skill 1",
+            "creep",
+            "damage",
+            "Saber",
+            "buff"
+          ],
+          "hero": "Saber"
+        }
+      ],
+      "date": "2025-06-18",
+      "items": [
+        "Endless Battle バフ：移動速度の代わりに回復効果（出典で数値確認できず概要のみ）。",
+        "Brute Force Breastplate バフ：HP・Resilience追加、素材にAres Belt（出典で数値確認できず概要のみ）。",
+        "Twilight Armor バフ：HP30%未満で自動回復（出典で数値確認できず概要のみ）。",
+        "Guardian Helmet バフ：HP+250、価格上昇（出典で数値確認できず概要のみ）。",
+        "Rapid Boots バフ：HP回復追加、価格低下（出典で数値確認できず概要のみ）。",
+        "Starlium Scythe ナーフ（出典で数値確認できず概要のみ）。",
+        "Glowing Wand ナーフ：回復低下が40%に（Sea Halberd/Dominance Iceと共通）。",
+        "Sea Halberd ナーフ：回復低下が40%に。",
+        "Dominance Ice ナーフ：回復低下が40%に。",
+        "Thunder Belt ナーフ（出典で数値確認できず概要のみ）。",
+        "Tough Boots ナーフ（出典で数値確認できず概要のみ）。",
+        "Ares Belt 調整（出典で数値確認できず概要のみ）。",
+        "Queen's Wings 調整（出典で数値確認できず概要のみ）。",
+        "Cursed Helmet 調整（出典で数値確認できず概要のみ）。"
+      ],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "パッシブ Surge of Lifeの1回目強化通常攻撃のノックバック削除、2回目の基礎ダメージ削減。スキル1 Wavebreakerの基礎ダメージ削減。スキル2 Tidal Strikeの障害物衝突後の跳躍距離短縮。ウルト Tsunami Slamの叩きつけ距離短縮（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Surge of Life",
+            "Wavebreaker",
+            "Tidal Strike",
+            "Tsunami Slam",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "enhanced basic attack",
+            "basic attack"
+          ],
+          "hero": "Kalea"
+        },
+        {
+          "detail": "パッシブ Transcendenceの毎秒Resolve獲得 1→0.5、聖獣形態で死亡時にResolveを保持しない。スキル1 Flash Comboの基礎ダメージ 270-570→220-520、コンボボーナス 50%→45%総物理攻撃。スキル2 Flash StepのCD 12-8秒→14-8秒。ウルト Unleash the Beastの追加Resolve 0.5-1.5→1-2。",
+          "en_keywords": [
+            "Transcendence",
+            "Resolve",
+            "Flash Combo",
+            "Flash Step",
+            "Unleash",
+            "Beast",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Lukas"
+        },
+        {
+          "detail": "パッシブ Ninjutsu: Trace of ShadowのShadow Markは1回に1スタックのみ。ウルト Ougi: Shadow Killの基礎ダメージ 140+追加物理攻撃50%→140+32%、追加ダメージ 70-140→90-150、追加ダメージボーナス 40%→40-60%追加物理攻撃。",
+          "en_keywords": [
+            "Ninjutsu",
+            "Trace of Shadow",
+            "Shadow Mark",
+            "Ougi",
+            "Shadow Kill",
+            "Passive",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "physical attack"
+          ],
+          "hero": "Hayabusa"
+        },
+        {
+          "detail": "ウルト Traction PulseのCD 40-30秒→50-40秒、射程-10%、爆発中心が初回命中対象に近づくよう衝突判定最適化。",
+          "en_keywords": [
+            "Traction Pulse",
+            "Ultimate",
+            "range",
+            "Kimmy",
+            "nerf"
+          ],
+          "hero": "Kimmy"
+        },
+        {
+          "detail": "ウルト Primal DarknessのCD 5.5-4秒→全レベル5.5秒、魔力5-20獲得の新効果。",
+          "en_keywords": [
+            "Primal Darkness",
+            "Ultimate",
+            "magic power",
+            "Selena",
+            "nerf"
+          ],
+          "hero": "Selena"
+        },
+        {
+          "detail": "スキル2 Lantern Flareがブッシュ全体を表示しなくなり、影響を受けた対象のみ表示。",
+          "en_keywords": [
+            "Lantern Flare",
+            "Skill 2",
+            "Zhuxin",
+            "nerf"
+          ],
+          "hero": "Zhuxin"
+        },
+        {
+          "detail": "ウルト Diversion発動中に自身の位置が表示される。",
+          "en_keywords": [
+            "Diversion",
+            "Ultimate",
+            "Luo Yi",
+            "nerf"
+          ],
+          "hero": "Luo Yi"
+        },
+        {
+          "detail": "ウルト Shortcutに遅延追加、発動時に自身の位置が表示される。",
+          "en_keywords": [
+            "Shortcut",
+            "Ultimate",
+            "Chip",
+            "nerf"
+          ],
+          "hero": "Chip"
+        },
+        {
+          "detail": "スキル2 Circling Eagleの自身と味方へのシールド削減（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Circling Eagle",
+            "Skill 2",
+            "shield",
+            "Mathilda",
+            "nerf"
+          ],
+          "hero": "Mathilda"
+        },
+        {
+          "detail": "ウルト Heartguardのシールド削減（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Heartguard",
+            "Ultimate",
+            "shield",
+            "Angela",
+            "nerf"
+          ],
+          "hero": "Angela"
+        },
+        {
+          "detail": "パッシブ Baxia Markの対象のシールド・HP回復低下 50%→40%。",
+          "en_keywords": [
+            "Baxia Mark",
+            "Passive",
+            "shield",
+            "HP regen",
+            "healing",
+            "Baxia",
+            "nerf"
+          ],
+          "hero": "Baxia"
+        },
+        {
+          "detail": "スキル1 Ninjutsu: Demon FeastのCD 25-15秒→30-20秒、大型目標/ヒーロー消費時のCD短縮 50%→60%。",
+          "en_keywords": [
+            "Ninjutsu",
+            "Demon Feast",
+            "Skill 1",
+            "Hanzo",
+            "nerf"
+          ],
+          "hero": "Hanzo"
+        },
+        {
+          "detail": "パッシブ Power of Einherjar：通常攻撃のクリープへのダメージ75%。",
+          "en_keywords": [
+            "Power of Einherjar",
+            "Passive",
+            "basic attack",
+            "creep",
+            "damage",
+            "Freya",
+            "nerf"
+          ],
+          "hero": "Freya"
+        },
+        {
+          "detail": "パッシブ Beta, Advance!：スキルのクリープへのダメージ75%。",
+          "en_keywords": [
+            "Beta",
+            "Advance",
+            "Passive",
+            "creep",
+            "damage",
+            "Alpha",
+            "nerf"
+          ],
+          "hero": "Alpha"
+        },
+        {
+          "detail": "パッシブ Mecha Suppressionのクリープへの効果上限50%。",
+          "en_keywords": [
+            "Mecha Suppression",
+            "Passive",
+            "creep",
+            "Jawhead",
+            "nerf"
+          ],
+          "hero": "Jawhead"
+        },
+        {
+          "detail": "パッシブ Smith's Legacy：強化通常攻撃のクリープへのダメージ75%。",
+          "en_keywords": [
+            "Smith's Legacy",
+            "Passive",
+            "enhanced basic attack",
+            "basic attack",
+            "creep",
+            "damage",
+            "Julian",
+            "nerf"
+          ],
+          "hero": "Julian"
+        }
+      ],
+      "new_hero": [
+        "Zetian"
+      ],
+      "revamp": [
+        "Rafaela"
+      ],
+      "search_text": "1.9.90 2025-06-18 Aamon Arlott Lesley Ixia Bruno Natan Lylia Kadita Kagura Odette Roger Helcurt Gusion Nolan Yu Zhong Minsitthar X.Borg Uranus Lapu-Lapu Terizla Paquito Ruby Aldous Esmeralda Ling Khufra Minotaur Atlas Guinevere Vale Alucard Sun Saber Kalea Lukas Hayabusa Kimmy Selena Zhuxin Luo Yi Chip Mathilda Angela Baxia Hanzo Freya Alpha Jawhead Julian Zetian Rafaela Lunox Fanny Estes Floryn Barats Endless Battle Brute Force Breastplate Twilight Armor Guardian Helmet Rapid Boots Starlium Scythe Glowing Wand Sea Halberd Dominance Ice Thunder Belt Tough Boots Ares Belt Queen's Wings Cursed Helmet Patch 1.9.90 新ヒーローZetian追加、Rafaelaパッシブリワーク。EXPレーン強化・回復低下装備弱体化・Resilienceが打ち上げ時間にも影響する変更と補償・ジャングラーのクリープ処理速度平準化を含む大型調整。Fandomでは同内容をPatch Notes 1.9.91（2025-06-15）と表記し、mlbbhubの1.9.90（2025-06-18）とバージョン・日付がずれる。件数は出典で異なり、mlbbhubは31バフ16ナーフ9調整、mlbbanalyticsは33バフ20ナーフ4調整1リワーク（スキル行単位）。 Aamon Invisible Armor Soul Shards Slayer Shards Endless Shards Passive Skill 1 Skill 2 Ultimate movement speed enhanced basic attack パッシブ Invisible Armorの移動速度ボーナス 60%→80%、迷彩後の初回強化通常攻撃で全スキルCD-1秒。スキル1 Soul ShardsのCD 7秒→7-5.5秒、迷彩中の装甲チャージ間隔 1秒→0.5秒。スキル2 Slayer ShardsのCD 13-11秒→12.5-10秒。ウルト Endless ShardsのCD 55-45秒→50-40秒。 Arlott Vengeance Final Slash Skill 2 Ultimate Passive HP regen healing movement speed Arlott buff スキル2 VengeanceのHP回復に基礎回復＋攻撃スケーリング、マーク命中で短時間移動速度上昇。ウルト Final SlashはレベルごとにパッシブCD-1秒、妨害は制圧のみ。 Lesley Lethal Shot Master of Camouflage Ultimate Snipe Passive Skill 1 Ultimate penetration critical damage Lesley パッシブ Lethal Shotの物理貫通→クリティカルダメージ変換 0.5%→1%/点、%貫通も1:1変換。スキル1 Master of Camouflageは迷彩後0.5秒ダメージで解除されない。ウルト Ultimate Snipeの追加クリティカル率 5-15%→10-20%。 Ixia Siphon Starlium Full Barrage Passive Skill 1 Ultimate basic attack range slow HP regen healing 通常攻撃射程 5→4.8。パッシブ Siphon Starliumに25%スロウ1秒追加、非ヒーローからのHP回復増加。スキル1のヒーロー命中後移動速度 40%→50%、スロウはパッシブへ移行。ウルト Full BarrageのCD 54-42秒→42-30秒。 Bruno Mecha Legs Volley Shot Passive Skill 1 critical Bruno buff パッシブ Mecha Legsのスタックごとクリティカル率 2%→2.5%、最大スタック 10→8。スキル1 Volley Shotのマナ 75-125→50-100。 Natan Superposition Skill 1 Natan buff スキル1 SuperpositionのCD 8-6秒→8-5秒。 Lylia Shadow Energy Gloom Skill 2 damage healing Lylia buff スキル2 Shadow EnergyのCD 9.8-5秒→全レベル6秒、マナ削減・ダメージ増加、Gloomが敵ヒーロー命中で再チャージ20%回復（数値一部出典で確認できず概要のみ）。 Kadita Ocean Ode Breath Ocean Rough Waves Skill 1 Skill 2 Ultimate movement speed Kadita buff 移動速度 240→255。スキル1 Ocean Odeは突進速度低下・マナ削減。スキル2 Breath of the Oceanの打ち上げ遅延 1.1秒→0.8秒。ウルト Rough Wavesは制圧のみ妨害可、前隙 0.7秒→0.5秒。 Kagura Seimei Umbrella Open Rasho Umbrella Flee Passive Skill 2 shield magic power control immunity Kagura buff パッシブ Seimei Umbrella Openのシールド 280+魔力50%→450+魔力80%。スキル2 Rasho Umbrella Fleeで傘保持中にデバフ解除すると短時間制御免疫。 Odette Avian Authority Swan Song Blue Nova Skill 1 Ultimate Skill 2 Odette buff スキル1 Avian Authority・ウルト Swan Songのマナ削減、スキル2 Blue Novaの前隙短縮・後隙削除（出典で数値確認できず概要のみ）。 Roger Open Fire Wolf Transformation Skill 1 Ultimate basic attack Roger buff スキル1 Open Fireの人間形態の前後隙短縮。ウルト Wolf TransformationのCD 9-4.5秒→7.5-4.5秒、人間形態通常攻撃の後隙削除。 Helcurt Shadow Transition Deadly Stinger Dark Night Falls Skill 1 Skill 2 Ultimate physical attack Helcurt buff 攻撃成長 11.05→8。スキル1 Shadow Transitionに恐怖対象の位置表示。スキル2 Deadly Stingerの追加物理攻撃ボーナス 42%→50%。ウルト Dark Night Fallsの発動後遅延削除。 Gusion Puncture Shadowblade Slaughter Incandescence Skill 1 Skill 2 Ultimate base damage damage range Gusion スキル1 Punctureのマーク持続 5秒→3秒、基礎ダメージ 100-250→150-275。スキル2 Shadowblade SlaughterのCD 11-9秒→全レベル9秒。ウルト IncandescenceのCD 28-20秒→24-16秒、2回目突進の射程・速度上昇。 Nolan Dimensional Rift Passive healing base damage damage Nolan buff パッシブ Dimensional Riftのエネルギー回復 15→20、基礎ダメージ 220→240。 Yu Zhong Cursing Touch Black Dragon Form Passive Ultimate HP regen healing Yu Zhong buff パッシブ Cursing TouchのHP回復効率上昇。ウルト Black Dragon Formの追加HP 600-1000→1000-2000。 Minsitthar Mark King Shield Assault Passive Skill 2 base damage damage healing Minsitthar buff パッシブ Mark of the Kingの基礎ダメージ 300→400、基礎回復 300→400。スキル2 Shield AssaultのCD 7-5秒→全レベル4秒。 X.Borg Last Insanity Firaga Supplies Ultimate X.Borg buff ウルト Last Insanityの回転数 7→14、ウルト中はFiraga Suppliesを吸収せず終了後に全吸収。 Uranus Radiance Ionic Edge Passive Skill 1 basic attack damage Uranus buff パッシブ Radiance/スキル1 Ionic Edge：通常攻撃とスキル1がスタックに応じた追加魔法ダメージ。 Lapu-Lapu Storm Sword Skill 2 damage damage reduction Lapu-Lapu buff スキル2 Storm Sword：大剣形態で敵ヒーロー1人命中時30%ダメージ軽減＋追加ヒーローごと8%。 Terizla Revenge Strike Execution Strike Skill 1 Skill 2 minion damage Terizla buff スキル1 Revenge StrikeのCD 9秒→8.5秒。スキル2 Execution Strikeのミニオンへのダメージ 70-100%→80-100%。 Paquito Jab Knockout Strike Skill 2 Ultimate Paquito buff スキル2 JabのCD 8.5-6.5秒→8-6秒。ウルト Knockout StrikeのCD 18-15秒→17-13秒。 Ruby Let's Dance Passive spell vamp Ruby buff パッシブ Let's Dance!の基礎スペルヴァンプ 5%→6-20%（レベル比例）。 Aldous Contract Soul Steal Skill 1 Aldous buff スキル1 Contract: Soul Stealのマナ 60-85→45-60。 Esmeralda Falling Starmoon Ultimate Esmeralda buff ウルト Falling Starmoonのマナ 150→100、CD 32-24秒→30-20秒。 Ling Tempest of Blades Resilience Ultimate slow Ling buff ウルト Tempest of Bladesに40%スロウ1.5秒追加（Resilience変更の補償）。 Khufra Tyrant's Revenge Tyrant's Rage Skill 1 Ultimate Khufra buff スキル1 Tyrant's Revengeの敵ヒーロー命中時後隙短縮。ウルト Tyrant's Rageは制圧のみ妨害可。 Minotaur Minotaur buff 基礎防御・防御成長を増加（出典で数値確認できず概要のみ）。 Atlas Frigid Breath Passive Atlas buff パッシブ Frigid Breathの凍結までの時間 3秒→2秒。 Guinevere Violet Requiem Skill 2 Guinevere buff スキル2 Violet Requiemの打ち上げ時間 0.8秒→1秒。 Vale Windblow Skill 2 Vale buff スキル2 Windblowの打ち上げ時間 0.6秒→0.8秒。 Alucard Pursuit Passive creep damage Alucard buff パッシブ Pursuit：クリープへの全ダメージ+10%。 Sun Simian God Passive basic attack creep damage Sun buff パッシブ Simian God：自身と分身の通常攻撃がクリープへ追加50ダメージ。 Saber Orbiting Swords Skill 1 creep damage Saber buff スキル1 Orbiting Swordsのクリープへのダメージ50%制限を削除。 Kalea Surge of Life Wavebreaker Tidal Strike Tsunami Slam Passive Skill 1 Skill 2 Ultimate enhanced basic attack basic attack パッシブ Surge of Lifeの1回目強化通常攻撃のノックバック削除、2回目の基礎ダメージ削減。スキル1 Wavebreakerの基礎ダメージ削減。スキル2 Tidal Strikeの障害物衝突後の跳躍距離短縮。ウルト Tsunami Slamの叩きつけ距離短縮（出典で数値確認できず概要のみ）。 Lukas Transcendence Resolve Flash Combo Flash Step Unleash Beast Passive Skill 1 Skill 2 Ultimate パッシブ Transcendenceの毎秒Resolve獲得 1→0.5、聖獣形態で死亡時にResolveを保持しない。スキル1 Flash Comboの基礎ダメージ 270-570→220-520、コンボボーナス 50%→45%総物理攻撃。スキル2 Flash StepのCD 12-8秒→14-8秒。ウルト Unleash the Beastの追加Resolve 0.5-1.5→1-2。 Hayabusa Ninjutsu Trace of Shadow Shadow Mark Ougi Shadow Kill Passive Ultimate base damage damage physical attack パッシブ Ninjutsu: Trace of ShadowのShadow Markは1回に1スタックのみ。ウルト Ougi: Shadow Killの基礎ダメージ 140+追加物理攻撃50%→140+32%、追加ダメージ 70-140→90-150、追加ダメージボーナス 40%→40-60%追加物理攻撃。 Kimmy Traction Pulse Ultimate range Kimmy nerf ウルト Traction PulseのCD 40-30秒→50-40秒、射程-10%、爆発中心が初回命中対象に近づくよう衝突判定最適化。 Selena Primal Darkness Ultimate magic power Selena nerf ウルト Primal DarknessのCD 5.5-4秒→全レベル5.5秒、魔力5-20獲得の新効果。 Zhuxin Lantern Flare Skill 2 Zhuxin nerf スキル2 Lantern Flareがブッシュ全体を表示しなくなり、影響を受けた対象のみ表示。 Luo Yi Diversion Ultimate Luo Yi nerf ウルト Diversion発動中に自身の位置が表示される。 Chip Shortcut Ultimate Chip nerf ウルト Shortcutに遅延追加、発動時に自身の位置が表示される。 Mathilda Circling Eagle Skill 2 shield Mathilda nerf スキル2 Circling Eagleの自身と味方へのシールド削減（出典で数値確認できず概要のみ）。 Angela Heartguard Ultimate shield Angela nerf ウルト Heartguardのシールド削減（出典で数値確認できず概要のみ）。 Baxia Baxia Mark Passive shield HP regen healing Baxia nerf パッシブ Baxia Markの対象のシールド・HP回復低下 50%→40%。 Hanzo Ninjutsu Demon Feast Skill 1 Hanzo nerf スキル1 Ninjutsu: Demon FeastのCD 25-15秒→30-20秒、大型目標/ヒーロー消費時のCD短縮 50%→60%。 Freya Power of Einherjar Passive basic attack creep damage Freya nerf パッシブ Power of Einherjar：通常攻撃のクリープへのダメージ75%。 Alpha Beta Advance Passive creep damage Alpha nerf パッシブ Beta, Advance!：スキルのクリープへのダメージ75%。 Jawhead Mecha Suppression Passive creep Jawhead nerf パッシブ Mecha Suppressionのクリープへの効果上限50%。 Julian Smith's Legacy Passive enhanced basic attack basic attack creep damage Julian nerf パッシブ Smith's Legacy：強化通常攻撃のクリープへのダメージ75%。 Zetian Celestial Armament Phoenix Spirit Phoenix Strike Phoenix Descent Fury Phoenix Passive Skill 1 Skill 2 Ultimate 新ヒーロー。パッシブ Celestial Armament：スキル命中で追加スペルヴァンプ、Phoenix Spiritが周期的にノックバック＋スタン＋シールドで保護。スキル1 Phoenix Strike：最大3波、3波目は広範囲＋引き寄せ。スキル2 Phoenix Descent：Phoenix Spirit召喚で魔法ダメージ＋スロウ＋魔法防御低下、移動可。ウルト Fury of the Phoenix：味方全員移動速度上昇、敵全員に魔法ダメージ＋スタン、全マップで敵位置表示。 Rafaela Divine Resurrection Light of Retribution Passive Skill 1 movement speed base damage damage Rafaela adjustment パッシブリワーク。新パッシブ Divine Resurrection：周期的に特殊スキルで倒れた味方を短い遅延後に復活させ、ベース帰還＋移動速度上昇。スキル1 Light of RetributionのCD 4秒→5-3秒、基礎ダメージ 225-500→225-400。 Lunox Cosmic Fission Chaos Order Ultimate Skill 1 Lunox adjustment ウルト Cosmic Fission：Chaos形態中でもOrder形態のスキル1でChaosを解除して形態切替可能（Chaos強化は中断）。 Fanny Tornado Strike Cut Throat Steel Cable Skill 1 Ultimate Skill 2 Fanny adjustment スキル1 Tornado Strike・ウルト Cut Throatのエネルギー消費削減、スキル2 Steel Cableのエネルギー消費増加（出典で数値確認できず概要のみ）。 Estes Moonlight Immersion Blessing of Moon Goddess Skill 1 Ultimate healing Estes adjustment スキル1 Moonlight Immersionに接続味方への追加ハイブリッド防御。ウルト Blessing of Moon Goddessの回復削減（出典で数値確認できず概要のみ）。 Floryn Bloom Ultimate healing Floryn adjustment ウルト Bloomが回復低下効果を除去しなくなり、対象味方の被回復量+12%の新効果。 Barats Big Guy Resilience Passive Barats adjustment パッシブ Big GuyのスタックごとResilience増加を削除し最大スタック時20%Resilience、ハイブリッド防御増加。 Endless Battle バフ：移動速度の代わりに回復効果（出典で数値確認できず概要のみ）。 Endless Battle Brute Force Breastplate バフ：HP・Resilience追加、素材にAres Belt（出典で数値確認できず概要のみ）。 Brute Force Breastplate Resilience Ares Belt Twilight Armor バフ：HP30%未満で自動回復（出典で数値確認できず概要のみ）。 Twilight Armor Guardian Helmet バフ：HP+250、価格上昇（出典で数値確認できず概要のみ）。 Guardian Helmet Rapid Boots バフ：HP回復追加、価格低下（出典で数値確認できず概要のみ）。 Rapid Boots Starlium Scythe ナーフ（出典で数値確認できず概要のみ）。 Starlium Scythe Glowing Wand ナーフ：回復低下が40%に（Sea Halberd/Dominance Iceと共通）。 Glowing Wand Sea Halberd Dominance Ice Sea Halberd ナーフ：回復低下が40%に。 Dominance Ice ナーフ：回復低下が40%に。 Thunder Belt ナーフ（出典で数値確認できず概要のみ）。 Thunder Belt Tough Boots ナーフ（出典で数値確認できず概要のみ）。 Tough Boots Ares Belt 調整（出典で数値確認できず概要のみ）。 Queen's Wings 調整（出典で数値確認できず概要のみ）。 Queen's Wings Cursed Helmet 調整（出典で数値確認できず概要のみ）。 Cursed Helmet Resilienceが打ち上げ（Airborne）時間の短縮にも影響するよう強化（Kaleaを除く）。 Airborne",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.90",
+      "summary": "新ヒーローZetian追加、Rafaelaパッシブリワーク。EXPレーン強化・回復低下装備弱体化・Resilienceが打ち上げ時間にも影響する変更と補償・ジャングラーのクリープ処理速度平準化を含む大型調整。Fandomでは同内容をPatch Notes 1.9.91（2025-06-15）と表記し、mlbbhubの1.9.90（2025-06-18）とバージョン・日付がずれる。件数は出典で異なり、mlbbhubは31バフ16ナーフ9調整、mlbbanalyticsは33バフ20ナーフ4調整1リワーク（スキル行単位）。",
+      "title": "Patch 1.9.90",
+      "version": "1.9.90"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "ウルト Traction Pulseの第2段階75%スロウが効いていなかった問題を修正、ウルトダメージ-25%。",
+          "en_keywords": [
+            "Traction Pulse",
+            "Ultimate",
+            "slow",
+            "damage",
+            "Kimmy",
+            "adjustment"
+          ],
+          "hero": "Kimmy"
+        },
+        {
+          "detail": "ウルト Meteor Showerのクールダウン 36-30秒→24-20秒、魔力ボーナス 33%→21%。",
+          "en_keywords": [
+            "Meteor Shower",
+            "Ultimate",
+            "cooldown",
+            "magic power",
+            "Chang'e",
+            "adjustment"
+          ],
+          "hero": "Chang'e"
+        }
+      ],
+      "battlefield": [],
+      "buffs": [
+        {
+          "detail": "スキル1 Mystic Projectileの近距離発動遅延短縮、飛行速度 12.5→14。",
+          "en_keywords": [
+            "Mystic Projectile",
+            "Skill 1",
+            "Gord",
+            "buff"
+          ],
+          "hero": "Gord"
+        },
+        {
+          "detail": "ウルト Mountain Shockerのクールダウン 72-60秒→全レベル60秒、持続 10秒→15秒。",
+          "en_keywords": [
+            "Mountain Shocker",
+            "Ultimate",
+            "cooldown",
+            "Yi Sun-shin",
+            "buff"
+          ],
+          "hero": "Yi Sun-shin"
+        },
+        {
+          "detail": "スキル1 Auto Alarm Bombの前隙-20%、後隙削除。スキル2 Reverse Timeの前隙-20%、後隙-50%。",
+          "en_keywords": [
+            "Auto Alarm Bomb",
+            "Reverse Time",
+            "Skill 1",
+            "Skill 2",
+            "Diggie",
+            "buff"
+          ],
+          "hero": "Diggie"
+        }
+      ],
+      "date": "2025-05-14",
+      "items": [],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "パッシブ Humph, Joy's Angry!の魔力ボーナス 100%→80%。",
+          "en_keywords": [
+            "Humph",
+            "Joy's Angry",
+            "Passive",
+            "magic power",
+            "Joy",
+            "nerf"
+          ],
+          "hero": "Joy"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "1.9.64c 2025-05-14 Gord Yi Sun-shin Diggie Joy Kimmy Chang'e Patch 1.9.64c Gord・Yi Sun-shin・Diggieをバフ、Joyをナーフ、Kimmy・Chang'eを調整する小規模パッチ。 Gord Mystic Projectile Skill 1 Gord buff スキル1 Mystic Projectileの近距離発動遅延短縮、飛行速度 12.5→14。 Yi Sun-shin Mountain Shocker Ultimate cooldown Yi Sun-shin buff ウルト Mountain Shockerのクールダウン 72-60秒→全レベル60秒、持続 10秒→15秒。 Diggie Auto Alarm Bomb Reverse Time Skill 1 Skill 2 Diggie buff スキル1 Auto Alarm Bombの前隙-20%、後隙削除。スキル2 Reverse Timeの前隙-20%、後隙-50%。 Joy Humph Joy's Angry Passive magic power Joy nerf パッシブ Humph, Joy's Angry!の魔力ボーナス 100%→80%。 Kimmy Traction Pulse Ultimate slow damage Kimmy adjustment ウルト Traction Pulseの第2段階75%スロウが効いていなかった問題を修正、ウルトダメージ-25%。 Chang'e Meteor Shower Ultimate cooldown magic power Chang'e adjustment ウルト Meteor Showerのクールダウン 36-30秒→24-20秒、魔力ボーナス 33%→21%。",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.64c",
+      "summary": "Gord・Yi Sun-shin・Diggieをバフ、Joyをナーフ、Kimmy・Chang'eを調整する小規模パッチ。",
+      "title": "Patch 1.9.64c",
+      "version": "1.9.64c"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "リワーク。パッシブ Aerial Dominance：移動しながら照準方向へ魔法ダメージのSpray Gun、敵ヒーロー命中でStarlium回復、最大で強化・貫通。スキル1 Anti-Grav Thruster：飛行して地形通過＋移動速度、近くの敵へChemical Boltsで魔法ダメージ＋スロウ。スキル2 Starlium Beam：魔法ダメージ＋拘束。ウルト Traction Pulse：爆発で魔法ダメージ＋スロウ力場、遅延後に中心へ引き寄せ。",
+          "en_keywords": [
+            "Aerial Dominance",
+            "Spray Gun",
+            "Starlium",
+            "Anti-Grav Thruster",
+            "Chemical Bolts",
+            "Starlium Beam",
+            "Traction Pulse",
+            "Passive",
+            "Skill 1",
+            "Skill 2"
+          ],
+          "hero": "Kimmy"
+        },
+        {
+          "detail": "リワーク。パッシブ Stick, Stick：スキル命中でStickyスタック（移動速度低下、Glooへのダメージ低下）。スキル1 Slam, Slam：叩きつけ＋Goo設置、爆発で拘束、触れると早期爆発＋クールダウンリセット、命中でHP回復。スキル2 Pass, Pass：扇形拘束後に分裂して接触ダメージ、Goo命中で突進し敵を引きずる。ウルト Grab, Grab：最大Stickyの敵に付着し大回復、通常攻撃が宿主への魔法ダメージ化、被ダメージの一部を宿主へ転送。",
+          "en_keywords": [
+            "Stick",
+            "Sticky",
+            "Gloo",
+            "Slam",
+            "Goo",
+            "Pass",
+            "Grab",
+            "Passive",
+            "Skill 1",
+            "Skill 2"
+          ],
+          "hero": "Gloo"
+        }
+      ],
+      "battlefield": [
+        "Brodyの通常攻撃が拘束効果で中断される問題を修正。"
+      ],
+      "buffs": [
+        {
+          "detail": "パッシブ Heavenly Vowに強化通常攻撃インジケーター追加、Weapon Masteryの2回目強化通常攻撃の後隙短縮、ベースでの亀甲船取得を削除。スキル1 Tracelessのスロウ免疫不具合修正。スキル2 Blood Floodsの矢ダメージ減衰削除、構え中の自己スロウ 20%→5%、後隙大幅短縮。ウルト Mountain Shockerを再設計：亀甲船召喚で全マップ視界＋移動速度、再発動で対象地点へ突進しスタン＋3波の砲撃（物理ダメージ＋スロウ）、発動直後にWeapon Mastery発動、ウルト強化による強化通常攻撃ダメージ増加を削除。",
+          "en_keywords": [
+            "Heavenly Vow",
+            "Weapon Mastery",
+            "Traceless",
+            "Blood Floods",
+            "Mountain Shocker",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "enhanced basic attack"
+          ],
+          "hero": "Yi Sun-shin"
+        },
+        {
+          "detail": "パッシブ AshingのAblaze持続 4秒→3秒、毎秒持続ダメージ 対象最大HP0.6%→(1+魔力0.2%)%最大HP、起爆ダメージ 最大HP6%→(5+魔力1%)%最大HP。スキル1 Burst Fireballの飛行速度 11→12、クールダウン短縮の影響を受けるように。スキル2 Searing Torrentの防火壁ダメージ 80-120+魔力24%→100-150+魔力30%。ウルト Vengeance Flameのスキル1・2基礎ダメージ増加効果を削除。",
+          "en_keywords": [
+            "Ashing",
+            "Ablaze",
+            "Burst Fireball",
+            "Searing Torrent",
+            "Vengeance Flame",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "damage"
+          ],
+          "hero": "Valir"
+        },
+        {
+          "detail": "ウルト Phantom Steedのハイブリッド防御増加 30-90→30-110、Barbielの移動速度 6→9、移動速度 60→70、クールダウン 35-25秒→30-20秒、加速ブースト 30%→50%、持続 15秒→10秒、基礎ダメージ 350-550(+総物理攻撃100%)→100-300(+総物理攻撃40%)。",
+          "en_keywords": [
+            "Phantom Steed",
+            "Barbiel",
+            "Ultimate",
+            "movement speed",
+            "cooldown",
+            "base damage",
+            "damage",
+            "physical attack",
+            "Leomord",
+            "buff"
+          ],
+          "hero": "Leomord"
+        },
+        {
+          "detail": "パッシブ Mystic Favorを通常攻撃でスタック・発動できなくした。スキル1 Mystic Projectileに照準時のカメラ移動と軌道・最大射程インジケーター。スキル2 Mystic Injunctionの回数 13→16、間隔 0.3秒→0.25秒、基礎ダメージ 55-105(+総魔力16%)→30-80(+総魔力14%)。ウルト Mystic Gushの幅 0.6→0.8、照準カメラ移動、自動発動時はスキル1・2命中ヒーローを優先。",
+          "en_keywords": [
+            "Mystic Favor",
+            "Mystic Projectile",
+            "Mystic Injunction",
+            "Mystic Gush",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "basic attack",
+            "range"
+          ],
+          "hero": "Gord"
+        },
+        {
+          "detail": "パッシブ Theory of Everything：通常攻撃命中でEntanglement持続を更新、基礎持続 5秒→2.5秒。スキル1 Superposition・スキル2 Interference!の後隙削除。",
+          "en_keywords": [
+            "Theory of Everything",
+            "Entanglement",
+            "Superposition",
+            "Interference",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "basic attack",
+            "Natan",
+            "buff"
+          ],
+          "hero": "Natan"
+        },
+        {
+          "detail": "パッシブ Double Shotの強化通常攻撃ダメージ 50+総物理攻撃120%→150+総物理攻撃100%。ウルト Grenade Bombardmentのクールダウン 全レベル2秒→2-1秒、再チャージ 12-10秒→10-6秒、最大チャージ 5→3、スロウ 25%1.2秒→50%0.5秒。",
+          "en_keywords": [
+            "Double Shot",
+            "Grenade Bombardment",
+            "Passive",
+            "Ultimate",
+            "enhanced basic attack",
+            "basic attack",
+            "damage",
+            "physical attack",
+            "cooldown",
+            "slow"
+          ],
+          "hero": "Clint"
+        },
+        {
+          "detail": "スキル1 Piercing Strikeのクリープへの追加ダメージ 50%→100%。スキル3 Energy Eruptionのクールダウン 8-6秒→8-5秒。",
+          "en_keywords": [
+            "Piercing Strike",
+            "Energy Eruption",
+            "Skill 1",
+            "Skill 3",
+            "creep",
+            "extra damage",
+            "damage",
+            "cooldown",
+            "Fredrinn",
+            "buff"
+          ],
+          "hero": "Fredrinn"
+        },
+        {
+          "detail": "スキル1 Smart Missilesのクールダウン 全レベル5秒→5-3.5秒。",
+          "en_keywords": [
+            "Smart Missiles",
+            "Skill 1",
+            "cooldown",
+            "Jawhead",
+            "buff"
+          ],
+          "hero": "Jawhead"
+        },
+        {
+          "detail": "スキル2 Astral Recallの魔力ボーナス 45%→70%。ウルト Astral Echoのクールダウン 56-48秒→48-40秒。",
+          "en_keywords": [
+            "Astral Recall",
+            "Astral Echo",
+            "Skill 2",
+            "Ultimate",
+            "magic power",
+            "cooldown",
+            "Novaria",
+            "buff"
+          ],
+          "hero": "Novaria"
+        },
+        {
+          "detail": "パッシブ Wrath Sanctionの最大スタック 8→6、スタックごとダメージ軽減 3%→2.5%。スキル1 Ring of Orderのクールダウン 9-7秒→全レベル5.5秒。",
+          "en_keywords": [
+            "Wrath Sanction",
+            "Ring of Order",
+            "Passive",
+            "Skill 1",
+            "damage",
+            "damage reduction",
+            "cooldown",
+            "Kaja",
+            "buff"
+          ],
+          "hero": "Kaja"
+        },
+        {
+          "detail": "パッシブ Firaga Armorの最大HPからの初期装甲 120%→160%、追加HPからの装甲 110%→100%。スキル2 Fire Stakeのクールダウン 12-9秒→全レベル9秒。",
+          "en_keywords": [
+            "Firaga Armor",
+            "Fire Stake",
+            "Passive",
+            "Skill 2",
+            "cooldown",
+            "X.Borg",
+            "buff"
+          ],
+          "hero": "X.Borg"
+        },
+        {
+          "detail": "スキル2 Cyclone Sweepのダメージ 25-100+総物理攻撃25%→25-60+総物理攻撃25%+追加HP2%。",
+          "en_keywords": [
+            "Cyclone Sweep",
+            "Skill 2",
+            "damage",
+            "physical attack",
+            "Balmond",
+            "buff"
+          ],
+          "hero": "Balmond"
+        }
+      ],
+      "date": "2025-04-22",
+      "items": [
+        "Lightning Truncheon 調整：パッシブResonateのダメージ 魔力120%→170+魔力85%、最大3対象制限を削除、移動速度ボーナスを削除。",
+        "Mana装備調整：500マナ→250HP、400マナ→250HP、価格 880→780（出典抽出で装備名確認できず）。"
+      ],
+      "modes": [
+        "Ninja Battlefield：2025-05-02〜06-15の期間限定NARUTOテーママップ（地形・タワー・ベース・ミニオン・Lordを再設計）。",
+        "MAYHEM：2025-05-02〜06-15に復活。"
+      ],
+      "nerfs": [
+        {
+          "detail": "スキル1 Tornado Strikeの基礎ダメージ 300-540→275-525、総物理攻撃ボーナス 83%→85%。ウルト Cut Throatの基礎ダメージ 500-750→400-650。",
+          "en_keywords": [
+            "Tornado Strike",
+            "Cut Throat",
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "physical attack",
+            "Fanny",
+            "nerf"
+          ],
+          "hero": "Fanny"
+        },
+        {
+          "detail": "スキル1 Synchro Fissionの弾速上昇、基礎ダメージ 200-340+魔力80%→165-290+魔力60%、爆発ダメージ 500-860+魔力200%→495-870+魔力180%。スキル2 Chrono Dashのシールド魔力ボーナス 130%→100%。",
+          "en_keywords": [
+            "Synchro Fission",
+            "Chrono Dash",
+            "Skill 1",
+            "Skill 2",
+            "base damage",
+            "damage",
+            "magic power",
+            "shield",
+            "Harith",
+            "nerf"
+          ],
+          "hero": "Harith"
+        },
+        {
+          "detail": "パッシブ Transient Immortalのダメージ軽減が物理ダメージ軽減に変更（魔法ダメージを軽減しない）。",
+          "en_keywords": [
+            "Transient Immortal",
+            "Passive",
+            "damage",
+            "damage reduction",
+            "Suyou",
+            "nerf"
+          ],
+          "hero": "Suyou"
+        },
+        {
+          "detail": "スキル2 Capriccioのダッシュ距離 3→2.5。ウルト Death Sonataのダメージ 150-250+総物理攻撃100%→150-250+総物理攻撃110%、ダッシュ距離 2→1.7、射程 11.5→10、視界表示効果を削除。",
+          "en_keywords": [
+            "Capriccio",
+            "Death Sonata",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "range",
+            "Granger",
+            "nerf"
+          ],
+          "hero": "Granger"
+        },
+        {
+          "detail": "スキル1 Bat Impactの基礎ダメージ 85-235→85-170、着弾地点ダメージ 170-470→170-340。",
+          "en_keywords": [
+            "Bat Impact",
+            "Skill 1",
+            "base damage",
+            "damage",
+            "Cecilion",
+            "nerf"
+          ],
+          "hero": "Cecilion"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [
+        "Kimmy",
+        "Gloo"
+      ],
+      "search_text": "1.9.64b 2025-04-22 Yi Sun-shin Valir Leomord Gord Natan Clint Fredrinn Jawhead Novaria Kaja X.Borg Balmond Fanny Harith Suyou Granger Cecilion Kimmy Gloo Lightning Truncheon Ninja Battlefield MAYHEM Patch 1.9.64b Kimmy・Glooをリワーク。12ヒーローをバフ、5ヒーローをナーフ。装備3件調整、期間限定Ninja BattlefieldマップとMAYHEMモード復活。Fandomでは同内容をPatch Notes 1.9.68（2025-04-22）と表記し、mlbbhubの1.9.64bとバージョン表記がずれる。 Yi Sun-shin Heavenly Vow Weapon Mastery Traceless Blood Floods Mountain Shocker Passive Skill 1 Skill 2 Ultimate enhanced basic attack パッシブ Heavenly Vowに強化通常攻撃インジケーター追加、Weapon Masteryの2回目強化通常攻撃の後隙短縮、ベースでの亀甲船取得を削除。スキル1 Tracelessのスロウ免疫不具合修正。スキル2 Blood Floodsの矢ダメージ減衰削除、構え中の自己スロウ 20%→5%、後隙大幅短縮。ウルト Mountain Shockerを再設計：亀甲船召喚で全マップ視界＋移動速度、再発動で対象地点へ突進しスタン＋3波の砲撃（物理ダメージ＋スロウ）、発動直後にWeapon Mastery発動、ウルト強化による強化通常攻撃ダメージ増加を削除。 Valir Ashing Ablaze Burst Fireball Searing Torrent Vengeance Flame Passive Skill 1 Skill 2 Ultimate damage パッシブ AshingのAblaze持続 4秒→3秒、毎秒持続ダメージ 対象最大HP0.6%→(1+魔力0.2%)%最大HP、起爆ダメージ 最大HP6%→(5+魔力1%)%最大HP。スキル1 Burst Fireballの飛行速度 11→12、クールダウン短縮の影響を受けるように。スキル2 Searing Torrentの防火壁ダメージ 80-120+魔力24%→100-150+魔力30%。ウルト Vengeance Flameのスキル1・2基礎ダメージ増加効果を削除。 Leomord Phantom Steed Barbiel Ultimate movement speed cooldown base damage damage physical attack Leomord buff ウルト Phantom Steedのハイブリッド防御増加 30-90→30-110、Barbielの移動速度 6→9、移動速度 60→70、クールダウン 35-25秒→30-20秒、加速ブースト 30%→50%、持続 15秒→10秒、基礎ダメージ 350-550(+総物理攻撃100%)→100-300(+総物理攻撃40%)。 Gord Mystic Favor Mystic Projectile Mystic Injunction Mystic Gush Passive Skill 1 Skill 2 Ultimate basic attack range パッシブ Mystic Favorを通常攻撃でスタック・発動できなくした。スキル1 Mystic Projectileに照準時のカメラ移動と軌道・最大射程インジケーター。スキル2 Mystic Injunctionの回数 13→16、間隔 0.3秒→0.25秒、基礎ダメージ 55-105(+総魔力16%)→30-80(+総魔力14%)。ウルト Mystic Gushの幅 0.6→0.8、照準カメラ移動、自動発動時はスキル1・2命中ヒーローを優先。 Natan Theory of Everything Entanglement Superposition Interference Passive Skill 1 Skill 2 basic attack Natan buff パッシブ Theory of Everything：通常攻撃命中でEntanglement持続を更新、基礎持続 5秒→2.5秒。スキル1 Superposition・スキル2 Interference!の後隙削除。 Clint Double Shot Grenade Bombardment Passive Ultimate enhanced basic attack basic attack damage physical attack cooldown slow パッシブ Double Shotの強化通常攻撃ダメージ 50+総物理攻撃120%→150+総物理攻撃100%。ウルト Grenade Bombardmentのクールダウン 全レベル2秒→2-1秒、再チャージ 12-10秒→10-6秒、最大チャージ 5→3、スロウ 25%1.2秒→50%0.5秒。 Fredrinn Piercing Strike Energy Eruption Skill 1 Skill 3 creep extra damage damage cooldown Fredrinn buff スキル1 Piercing Strikeのクリープへの追加ダメージ 50%→100%。スキル3 Energy Eruptionのクールダウン 8-6秒→8-5秒。 Jawhead Smart Missiles Skill 1 cooldown Jawhead buff スキル1 Smart Missilesのクールダウン 全レベル5秒→5-3.5秒。 Novaria Astral Recall Astral Echo Skill 2 Ultimate magic power cooldown Novaria buff スキル2 Astral Recallの魔力ボーナス 45%→70%。ウルト Astral Echoのクールダウン 56-48秒→48-40秒。 Kaja Wrath Sanction Ring of Order Passive Skill 1 damage damage reduction cooldown Kaja buff パッシブ Wrath Sanctionの最大スタック 8→6、スタックごとダメージ軽減 3%→2.5%。スキル1 Ring of Orderのクールダウン 9-7秒→全レベル5.5秒。 X.Borg Firaga Armor Fire Stake Passive Skill 2 cooldown X.Borg buff パッシブ Firaga Armorの最大HPからの初期装甲 120%→160%、追加HPからの装甲 110%→100%。スキル2 Fire Stakeのクールダウン 12-9秒→全レベル9秒。 Balmond Cyclone Sweep Skill 2 damage physical attack Balmond buff スキル2 Cyclone Sweepのダメージ 25-100+総物理攻撃25%→25-60+総物理攻撃25%+追加HP2%。 Fanny Tornado Strike Cut Throat Skill 1 Ultimate base damage damage physical attack Fanny nerf スキル1 Tornado Strikeの基礎ダメージ 300-540→275-525、総物理攻撃ボーナス 83%→85%。ウルト Cut Throatの基礎ダメージ 500-750→400-650。 Harith Synchro Fission Chrono Dash Skill 1 Skill 2 base damage damage magic power shield Harith nerf スキル1 Synchro Fissionの弾速上昇、基礎ダメージ 200-340+魔力80%→165-290+魔力60%、爆発ダメージ 500-860+魔力200%→495-870+魔力180%。スキル2 Chrono Dashのシールド魔力ボーナス 130%→100%。 Suyou Transient Immortal Passive damage damage reduction Suyou nerf パッシブ Transient Immortalのダメージ軽減が物理ダメージ軽減に変更（魔法ダメージを軽減しない）。 Granger Capriccio Death Sonata Skill 2 Ultimate damage physical attack range Granger nerf スキル2 Capriccioのダッシュ距離 3→2.5。ウルト Death Sonataのダメージ 150-250+総物理攻撃100%→150-250+総物理攻撃110%、ダッシュ距離 2→1.7、射程 11.5→10、視界表示効果を削除。 Cecilion Bat Impact Skill 1 base damage damage Cecilion nerf スキル1 Bat Impactの基礎ダメージ 85-235→85-170、着弾地点ダメージ 170-470→170-340。 Kimmy Aerial Dominance Spray Gun Starlium Anti-Grav Thruster Chemical Bolts Starlium Beam Traction Pulse Passive Skill 1 Skill 2 リワーク。パッシブ Aerial Dominance：移動しながら照準方向へ魔法ダメージのSpray Gun、敵ヒーロー命中でStarlium回復、最大で強化・貫通。スキル1 Anti-Grav Thruster：飛行して地形通過＋移動速度、近くの敵へChemical Boltsで魔法ダメージ＋スロウ。スキル2 Starlium Beam：魔法ダメージ＋拘束。ウルト Traction Pulse：爆発で魔法ダメージ＋スロウ力場、遅延後に中心へ引き寄せ。 Gloo Stick Sticky Gloo Slam Goo Pass Grab Passive Skill 1 Skill 2 リワーク。パッシブ Stick, Stick：スキル命中でStickyスタック（移動速度低下、Glooへのダメージ低下）。スキル1 Slam, Slam：叩きつけ＋Goo設置、爆発で拘束、触れると早期爆発＋クールダウンリセット、命中でHP回復。スキル2 Pass, Pass：扇形拘束後に分裂して接触ダメージ、Goo命中で突進し敵を引きずる。ウルト Grab, Grab：最大Stickyの敵に付着し大回復、通常攻撃が宿主への魔法ダメージ化、被ダメージの一部を宿主へ転送。 Lightning Truncheon 調整：パッシブResonateのダメージ 魔力120%→170+魔力85%、最大3対象制限を削除、移動速度ボーナスを削除。 Lightning Truncheon Resonate Mana装備調整：500マナ→250HP、400マナ→250HP、価格 880→780（出典抽出で装備名確認できず）。 Mana Brodyの通常攻撃が拘束効果で中断される問題を修正。 Brody Ninja Battlefield：2025-05-02〜06-15の期間限定NARUTOテーママップ（地形・タワー・ベース・ミニオン・Lordを再設計）。 Ninja Battlefield NARUTO Lord MAYHEM：2025-05-02〜06-15に復活。 MAYHEM",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.64b",
+      "summary": "Kimmy・Glooをリワーク。12ヒーローをバフ、5ヒーローをナーフ。装備3件調整、期間限定Ninja BattlefieldマップとMAYHEMモード復活。Fandomでは同内容をPatch Notes 1.9.68（2025-04-22）と表記し、mlbbhubの1.9.64bとバージョン表記がずれる。",
+      "title": "Patch 1.9.64b",
+      "version": "1.9.64b"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "新ヒーロー。パッシブ Surge of Life：スキル後にWater Zone生成、Zone内でスキルを使うと吸収して次の通常攻撃3回を強化し自身と最低HPの味方を回復。スキル1 Wavebreaker：地面を叩き波で物理ダメージ＋スロウ。スキル2 Tidal Strike：突進して最初の敵ヒーローを打ち上げ、障害物/Water Zone端で跳躍し再発動で叩きつけ＋打ち上げ。ウルト Tsunami Slam：敵を掴んで指定方向へ叩きつけ、制御免疫、着地で範囲物理ダメージ。",
+          "en_keywords": [
+            "Surge of Life",
+            "Water Zone",
+            "Zone",
+            "Wavebreaker",
+            "Tidal Strike",
+            "Tsunami Slam",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate"
+          ],
+          "hero": "Kalea"
+        },
+        {
+          "detail": "ウルト Unleash the BeastのShockwave Blast爆発が範囲内全敵にダメージ（従来は初回命中のみ）、余震ダメージ削除、爆発ダメージ 250-750+総物理攻撃100%→450-1100+総物理攻撃155%（出典表記は1556で誤記の可能性）。",
+          "en_keywords": [
+            "Unleash",
+            "Beast",
+            "Shockwave Blast",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "Lukas",
+            "adjustment"
+          ],
+          "hero": "Lukas"
+        },
+        {
+          "detail": "パッシブ Crimson Butterfliesの最大スタック 20→15、スタックごとマナ回復 4%→5%。スキル2 Lantern Flareのマナ 90-120→120-150、追加ダメージ 270-645+魔力150%→300-800+魔力150%。",
+          "en_keywords": [
+            "Crimson Butterflies",
+            "Lantern Flare",
+            "Passive",
+            "Skill 2",
+            "healing",
+            "extra damage",
+            "damage",
+            "magic power",
+            "Zhuxin",
+            "adjustment"
+          ],
+          "hero": "Zhuxin"
+        },
+        {
+          "detail": "ロールをアサシン寄りに調整（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Julian",
+            "adjustment"
+          ],
+          "hero": "Julian"
+        }
+      ],
+      "battlefield": [
+        "Lord（中立）の18分以降のリスポーン間隔 3分→2.5分。",
+        "召喚Lordの進化は18分のみに変更（12分進化を削除）。8分出現Lordはタワーへ突進しタワー最大HP30%の確定ダメージ、18分進化後は従来通り。召喚LordのHP成長・物理防御成長を微増。ベースタワーのHoly DefenseはLord最大HP65%のダメージ（正式サーバーではLordに当たらない旨の注記あり）。進化Lordの味方近接時ダメージ軽減（0-5人）0-25%→15-35%。",
+        "ベースタワーのHoly Defense発動時に前方の敵ミニオン（敵Lord除く）とヒーローをノックバック。",
+        "Scavenger Crabのゴールド報酬-20%。ゴールドレーン攻城ミニオン最初の10波の追加ゴールド 35%→30%。",
+        "Sanctum Islandをデフォルトマップに設定。",
+        "ランクシーズン35は2025-03-18 21:59:59終了、36は2025-03-19開始。以降ランクシーズンはパッチ日に終了。"
+      ],
+      "buffs": [
+        {
+          "detail": "スキル1 Curse of Crowにマーク敵の位置表示。ウルト Feathered Air Strikeの新パッシブ：レベルアップごとにSpiritual Unityの間隔-1秒。",
+          "en_keywords": [
+            "Curse of Crow",
+            "Feathered Air Strike",
+            "Spiritual Unity",
+            "Skill 1",
+            "Ultimate",
+            "Passive",
+            "Pharsa",
+            "buff"
+          ],
+          "hero": "Pharsa"
+        },
+        {
+          "detail": "スキル1 Abyss Impactの後隙-40%。スキル2 Corrosive Strikeの後隙-20%。",
+          "en_keywords": [
+            "Abyss Impact",
+            "Corrosive Strike",
+            "Skill 1",
+            "Skill 2",
+            "Brody",
+            "buff"
+          ],
+          "hero": "Brody"
+        },
+        {
+          "detail": "スキル2 Electromagnetic Wavesの基礎ダメージ 80-180→120-220、クリープへの60%追加ダメージと命中ごと15%ダメージ増加を削除、命中ごとに魔法防御-10%（最大3スタック2秒）と移動速度-10%（最大3スタック2秒、従来は20%スロウ0.5秒）。",
+          "en_keywords": [
+            "Electromagnetic Waves",
+            "Skill 2",
+            "base damage",
+            "damage",
+            "creep",
+            "extra damage",
+            "magic defense",
+            "movement speed",
+            "slow",
+            "Johnson"
+          ],
+          "hero": "Johnson"
+        },
+        {
+          "detail": "ウルト Heavy Spinのクールダウン 全レベル55秒→55-45秒、ダメージ 200-450+追加物理攻撃100%（2回目以降50%）→100-200+総物理攻撃50%（2回目以降も全ダメージ）。",
+          "en_keywords": [
+            "Heavy Spin",
+            "Ultimate",
+            "cooldown",
+            "damage",
+            "physical attack",
+            "Akai",
+            "buff"
+          ],
+          "hero": "Akai"
+        },
+        {
+          "detail": "スキル1 Claw Dashのクールダウン 10-8秒→10-6秒。ウルト The Huntの再チャージ 30-24秒→30-18秒。",
+          "en_keywords": [
+            "Claw Dash",
+            "The Hunt",
+            "Skill 1",
+            "Ultimate",
+            "cooldown",
+            "Natalia",
+            "buff"
+          ],
+          "hero": "Natalia"
+        },
+        {
+          "detail": "スキル1 Despair Stompのダッシュ距離 3→4。",
+          "en_keywords": [
+            "Despair Stomp",
+            "Skill 1",
+            "Minotaur",
+            "buff"
+          ],
+          "hero": "Minotaur"
+        },
+        {
+          "detail": "ウルト Eternal Evilの回復：ヒーローへのダメージ変換→与えた全ダメージを効果終了後にHP変換。",
+          "en_keywords": [
+            "Eternal Evil",
+            "Ultimate",
+            "healing",
+            "damage",
+            "Argus",
+            "buff"
+          ],
+          "hero": "Argus"
+        },
+        {
+          "detail": "ウルト Wesker's Elation（Wesker形態）のクールダウン 32-24秒→20-12秒。",
+          "en_keywords": [
+            "Wesker's Elation",
+            "Wesker",
+            "Ultimate",
+            "cooldown",
+            "Beatrix",
+            "buff"
+          ],
+          "hero": "Beatrix"
+        },
+        {
+          "detail": "スキル1 Forked Lightningのマナ 65-90→50-70。スキル2 Ball Lightningのマナ 90-140→70-95。",
+          "en_keywords": [
+            "Forked Lightning",
+            "Ball Lightning",
+            "Skill 1",
+            "Skill 2",
+            "Eudora",
+            "buff"
+          ],
+          "hero": "Eudora"
+        }
+      ],
+      "date": "2025-03-18",
+      "items": [
+        "Roaming Blessing - Dire Hit 調整：敵ヒーローへ制御効果を与えると3秒マーク、味方が攻撃するとマーク消費で追加ダメージ、クールダウン30秒。",
+        "Wind of Nature ナーフ：パッシブWind Chantのクールダウン 70秒→90秒。",
+        "Rose Gold Meteor ナーフ：価格 1820→2030。",
+        "Assassin Emblem - Killing Spree 調整：発動条件が敵ヒーローキル時→HP30%未満のヒーローへダメージ時、キルでクールダウンリセット。",
+        "Common Emblem - Temporal Reign 調整：クールダウン30秒追加、キル/アシストで持続+2秒。",
+        "Support Emblem - Focusing Mark バフ：味方の与ダメージ+6%に加え自身の移動速度+10%。",
+        "Mage Emblem - Inspire 調整：クールダウン短縮 15%→初期12%、キル/アシストごと+1%（最大8スタック）。",
+        "Tank Emblem - Tenacity 調整：HP50%未満で物理・魔法防御+15→5%ダメージ軽減。",
+        "Fighter Emblem - Firmness バフ：物理・魔法防御 6→8。",
+        "Support Emblem - Pull Yourself Together バフ：マナ回復+2（出典抽出で名称との対応は推定）。",
+        "Fleeting Time / Endless Battle / Queen's Wings の合成順序を最適化。"
+      ],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "スキル1 Ninjutsu: Demon Feastのタートル/Lordへのダメージが敵ヒーローと同等に、対象がタートル/Lord/ヒーローならクールダウン-50%＋最大HP10-20%回復、Hanekage形態で最大スタック対象使用時のHP回復 30%→20%。スキル2 Forbidden Ninjutsu: Black Mistにヒーロー命中でエネルギー20回復。ウルト Kinjutsu: Pinnacle Ninjaの移動速度 35%→初期50%から2秒で15%へ減衰、毎秒エネルギー消費 12.5→17、クールダウン 24-18秒→24-12秒。",
+          "en_keywords": [
+            "Ninjutsu",
+            "Demon Feast",
+            "Lord",
+            "Hanekage",
+            "Forbidden Ninjutsu",
+            "Black Mist",
+            "Kinjutsu",
+            "Pinnacle Ninja",
+            "Skill 1",
+            "Skill 2"
+          ],
+          "hero": "Hanzo"
+        },
+        {
+          "detail": "移動速度 248→240。スキル2 Eyes on You!のダメージ転送率 60-80%→全レベル60%、クールダウン 9-7秒→9-6秒。",
+          "en_keywords": [
+            "Eyes on You",
+            "Skill 2",
+            "movement speed",
+            "damage",
+            "damage transfer",
+            "cooldown",
+            "Melissa",
+            "nerf"
+          ],
+          "hero": "Melissa"
+        },
+        {
+          "detail": "ウルト Ougi: Shadow Killの斬撃ダメージボーナス 追加物理攻撃60%→50%、追加ダメージ 45-85+総物理攻撃20%→70-140+追加物理攻撃40%。",
+          "en_keywords": [
+            "Ougi",
+            "Shadow Kill",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "extra damage",
+            "Hayabusa",
+            "nerf"
+          ],
+          "hero": "Hayabusa"
+        },
+        {
+          "detail": "スキル1 Fist Windの射程 6.5→5.5。スキル2 Fist Breakのクールダウン 9-7秒→全レベル9秒、ダッシュ距離 4.5→4、ダッシュ速度 9→10。",
+          "en_keywords": [
+            "Fist Wind",
+            "Fist Break",
+            "Skill 1",
+            "Skill 2",
+            "range",
+            "cooldown",
+            "Badang",
+            "nerf"
+          ],
+          "hero": "Badang"
+        },
+        {
+          "detail": "パッシブ Moon BlessingのMoonlight Shadow通常攻撃の総物理ボーナス 30%→20%。",
+          "en_keywords": [
+            "Moon Blessing",
+            "Moonlight Shadow",
+            "Passive",
+            "basic attack",
+            "Miya",
+            "nerf"
+          ],
+          "hero": "Miya"
+        }
+      ],
+      "new_hero": [
+        "Kalea"
+      ],
+      "revamp": [],
+      "search_text": "1.9.64 2025-03-18 Pharsa Brody Johnson Akai Natalia Minotaur Argus Beatrix Eudora Hanzo Melissa Hayabusa Badang Miya Kalea Lukas Zhuxin Julian Roaming Blessing - Dire Hit Wind of Nature Rose Gold Meteor Assassin Emblem - Killing Spree Common Emblem - Temporal Reign Support Emblem - Focusing Mark Mage Emblem - Inspire Tank Emblem - Tenacity Fighter Emblem - Firmness Support Emblem - Pull Yourself Together Fleeting Time / Endless Battle / Queen's Wings Patch 1.9.64 新ヒーローKalea追加。9ヒーローをバフ、5ヒーローをナーフ、Lukas・Zhuxin・Julianを調整。装備3件・エンブレム7件、Lord・ベースタワー・ゴールドレーン経済を調整。シーズン35終了・36開始（2025-03-19）。 Pharsa Curse of Crow Feathered Air Strike Spiritual Unity Skill 1 Ultimate Passive Pharsa buff スキル1 Curse of Crowにマーク敵の位置表示。ウルト Feathered Air Strikeの新パッシブ：レベルアップごとにSpiritual Unityの間隔-1秒。 Brody Abyss Impact Corrosive Strike Skill 1 Skill 2 Brody buff スキル1 Abyss Impactの後隙-40%。スキル2 Corrosive Strikeの後隙-20%。 Johnson Electromagnetic Waves Skill 2 base damage damage creep extra damage magic defense movement speed slow Johnson スキル2 Electromagnetic Wavesの基礎ダメージ 80-180→120-220、クリープへの60%追加ダメージと命中ごと15%ダメージ増加を削除、命中ごとに魔法防御-10%（最大3スタック2秒）と移動速度-10%（最大3スタック2秒、従来は20%スロウ0.5秒）。 Akai Heavy Spin Ultimate cooldown damage physical attack Akai buff ウルト Heavy Spinのクールダウン 全レベル55秒→55-45秒、ダメージ 200-450+追加物理攻撃100%（2回目以降50%）→100-200+総物理攻撃50%（2回目以降も全ダメージ）。 Natalia Claw Dash The Hunt Skill 1 Ultimate cooldown Natalia buff スキル1 Claw Dashのクールダウン 10-8秒→10-6秒。ウルト The Huntの再チャージ 30-24秒→30-18秒。 Minotaur Despair Stomp Skill 1 Minotaur buff スキル1 Despair Stompのダッシュ距離 3→4。 Argus Eternal Evil Ultimate healing damage Argus buff ウルト Eternal Evilの回復：ヒーローへのダメージ変換→与えた全ダメージを効果終了後にHP変換。 Beatrix Wesker's Elation Wesker Ultimate cooldown Beatrix buff ウルト Wesker's Elation（Wesker形態）のクールダウン 32-24秒→20-12秒。 Eudora Forked Lightning Ball Lightning Skill 1 Skill 2 Eudora buff スキル1 Forked Lightningのマナ 65-90→50-70。スキル2 Ball Lightningのマナ 90-140→70-95。 Hanzo Ninjutsu Demon Feast Lord Hanekage Forbidden Ninjutsu Black Mist Kinjutsu Pinnacle Ninja Skill 1 Skill 2 スキル1 Ninjutsu: Demon Feastのタートル/Lordへのダメージが敵ヒーローと同等に、対象がタートル/Lord/ヒーローならクールダウン-50%＋最大HP10-20%回復、Hanekage形態で最大スタック対象使用時のHP回復 30%→20%。スキル2 Forbidden Ninjutsu: Black Mistにヒーロー命中でエネルギー20回復。ウルト Kinjutsu: Pinnacle Ninjaの移動速度 35%→初期50%から2秒で15%へ減衰、毎秒エネルギー消費 12.5→17、クールダウン 24-18秒→24-12秒。 Melissa Eyes on You Skill 2 movement speed damage damage transfer cooldown Melissa nerf 移動速度 248→240。スキル2 Eyes on You!のダメージ転送率 60-80%→全レベル60%、クールダウン 9-7秒→9-6秒。 Hayabusa Ougi Shadow Kill Ultimate damage physical attack extra damage Hayabusa nerf ウルト Ougi: Shadow Killの斬撃ダメージボーナス 追加物理攻撃60%→50%、追加ダメージ 45-85+総物理攻撃20%→70-140+追加物理攻撃40%。 Badang Fist Wind Fist Break Skill 1 Skill 2 range cooldown Badang nerf スキル1 Fist Windの射程 6.5→5.5。スキル2 Fist Breakのクールダウン 9-7秒→全レベル9秒、ダッシュ距離 4.5→4、ダッシュ速度 9→10。 Miya Moon Blessing Moonlight Shadow Passive basic attack Miya nerf パッシブ Moon BlessingのMoonlight Shadow通常攻撃の総物理ボーナス 30%→20%。 Kalea Surge of Life Water Zone Zone Wavebreaker Tidal Strike Tsunami Slam Passive Skill 1 Skill 2 Ultimate 新ヒーロー。パッシブ Surge of Life：スキル後にWater Zone生成、Zone内でスキルを使うと吸収して次の通常攻撃3回を強化し自身と最低HPの味方を回復。スキル1 Wavebreaker：地面を叩き波で物理ダメージ＋スロウ。スキル2 Tidal Strike：突進して最初の敵ヒーローを打ち上げ、障害物/Water Zone端で跳躍し再発動で叩きつけ＋打ち上げ。ウルト Tsunami Slam：敵を掴んで指定方向へ叩きつけ、制御免疫、着地で範囲物理ダメージ。 Lukas Unleash Beast Shockwave Blast Ultimate damage physical attack Lukas adjustment ウルト Unleash the BeastのShockwave Blast爆発が範囲内全敵にダメージ（従来は初回命中のみ）、余震ダメージ削除、爆発ダメージ 250-750+総物理攻撃100%→450-1100+総物理攻撃155%（出典表記は1556で誤記の可能性）。 Zhuxin Crimson Butterflies Lantern Flare Passive Skill 2 healing extra damage damage magic power Zhuxin adjustment パッシブ Crimson Butterfliesの最大スタック 20→15、スタックごとマナ回復 4%→5%。スキル2 Lantern Flareのマナ 90-120→120-150、追加ダメージ 270-645+魔力150%→300-800+魔力150%。 Julian Julian adjustment ロールをアサシン寄りに調整（出典で数値確認できず概要のみ）。 Roaming Blessing - Dire Hit 調整：敵ヒーローへ制御効果を与えると3秒マーク、味方が攻撃するとマーク消費で追加ダメージ、クールダウン30秒。 Roaming Blessing Dire Hit Wind of Nature ナーフ：パッシブWind Chantのクールダウン 70秒→90秒。 Wind of Nature Wind Chant Rose Gold Meteor ナーフ：価格 1820→2030。 Rose Gold Meteor Assassin Emblem - Killing Spree 調整：発動条件が敵ヒーローキル時→HP30%未満のヒーローへダメージ時、キルでクールダウンリセット。 Assassin Emblem Killing Spree Common Emblem - Temporal Reign 調整：クールダウン30秒追加、キル/アシストで持続+2秒。 Common Emblem Temporal Reign Support Emblem - Focusing Mark バフ：味方の与ダメージ+6%に加え自身の移動速度+10%。 Support Emblem Focusing Mark Mage Emblem - Inspire 調整：クールダウン短縮 15%→初期12%、キル/アシストごと+1%（最大8スタック）。 Mage Emblem Inspire Tank Emblem - Tenacity 調整：HP50%未満で物理・魔法防御+15→5%ダメージ軽減。 Tank Emblem Tenacity Fighter Emblem - Firmness バフ：物理・魔法防御 6→8。 Fighter Emblem Firmness Support Emblem - Pull Yourself Together バフ：マナ回復+2（出典抽出で名称との対応は推定）。 Pull Yourself Together Fleeting Time / Endless Battle / Queen's Wings の合成順序を最適化。 Fleeting Time Endless Battle Queen's Wings Lord（中立）の18分以降のリスポーン間隔 3分→2.5分。 Lord 召喚Lordの進化は18分のみに変更（12分進化を削除）。8分出現Lordはタワーへ突進しタワー最大HP30%の確定ダメージ、18分進化後は従来通り。召喚LordのHP成長・物理防御成長を微増。ベースタワーのHoly DefenseはLord最大HP65%のダメージ（正式サーバーではLordに当たらない旨の注記あり）。進化Lordの味方近接時ダメージ軽減（0-5人）0-25%→15-35%。 Holy Defense ベースタワーのHoly Defense発動時に前方の敵ミニオン（敵Lord除く）とヒーローをノックバック。 Scavenger Crabのゴールド報酬-20%。ゴールドレーン攻城ミニオン最初の10波の追加ゴールド 35%→30%。 Scavenger Crab Sanctum Islandをデフォルトマップに設定。 Sanctum Island ランクシーズン35は2025-03-18 21:59:59終了、36は2025-03-19開始。以降ランクシーズンはパッチ日に終了。",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.64",
+      "summary": "新ヒーローKalea追加。9ヒーローをバフ、5ヒーローをナーフ、Lukas・Zhuxin・Julianを調整。装備3件・エンブレム7件、Lord・ベースタワー・ゴールドレーン経済を調整。シーズン35終了・36開始（2025-03-19）。",
+      "title": "Patch 1.9.64",
+      "version": "1.9.64"
+    },
+    {
+      "adjustments": [
+        {
+          "detail": "リワーク。パッシブ Ame no Habakiri：通常攻撃/スキルでDark Ninjutsuを最大5スタック、スタックごとにスキル1ダメージ増加。スキル1 Ninjutsu: Demon Feast：最大スタック対象のみ使用可、通常クリープは即捕食してHP回復、ヒーローへ物理ダメージ、タートル/Lordへ確定ダメージ。スキル2 Ninjutsu: Soul Reap：突進しDark Mistを残して物理ダメージ＋スロウ、Mist内で移動速度上昇。ウルト Kinjutsu: Pinnacle Ninja：本体（無敵）を残してHanekageで戦闘、毎秒エネルギー消費、再発動/Hanekage死亡で帰還（対象不可＋小回復）、Hanekage死亡時は移動速度-50%と6秒位置表示。Demon Blood蓄積なしで発動可。",
+          "en_keywords": [
+            "Ame",
+            "Habakiri",
+            "Dark Ninjutsu",
+            "Ninjutsu",
+            "Demon Feast",
+            "Lord",
+            "Soul Reap",
+            "Dark Mist",
+            "Mist",
+            "Kinjutsu"
+          ],
+          "hero": "Hanzo"
+        },
+        {
+          "detail": "パッシブ Ninjutsu: Equinoxの跳弾ダメージ 初回40%・以降前回85%→全跳弾が初回30%。スキル2 Ninjutsu: Soul Scrollの基礎ダメージ 450-600→350-600。",
+          "en_keywords": [
+            "Ninjutsu",
+            "Equinox",
+            "Soul Scroll",
+            "Passive",
+            "Skill 2",
+            "damage",
+            "base damage",
+            "Hanabi",
+            "adjustment"
+          ],
+          "hero": "Hanabi"
+        }
+      ],
+      "battlefield": [
+        "味方Jawheadに投げられた際のThrow Forbidden購入リマインダーの発動条件を調整（各試合初回のみ表示）。",
+        "BeatrixがBennett使用時の通常攻撃速度が距離で変わる問題を修正。"
+      ],
+      "buffs": [
+        {
+          "detail": "パッシブ Symbiosisのマークダメージ クリープへ200%→クリープとミニオンへ250%。スキル1・2の操作性改善、エルフ形態スキル2の最大スタン時間短縮と弾速・移動速度ボーナス改善（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Symbiosis",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "damage",
+            "creep",
+            "minion",
+            "stun",
+            "movement speed",
+            "Selena"
+          ],
+          "hero": "Selena"
+        },
+        {
+          "detail": "パッシブ Performer's Delightのスタック消失 全スタック即時→毎秒1スタック減少。",
+          "en_keywords": [
+            "Performer's Delight",
+            "Passive",
+            "Cici",
+            "buff"
+          ],
+          "hero": "Cici"
+        },
+        {
+          "detail": "スキル1 Spinning Light Wheelの後隙を大幅短縮。",
+          "en_keywords": [
+            "Spinning Light Wheel",
+            "Skill 1",
+            "Karrie",
+            "buff"
+          ],
+          "hero": "Karrie"
+        },
+        {
+          "detail": "スキル2 Astral Recallのクールダウン 8秒→7秒、マナ 120-270→100-200。",
+          "en_keywords": [
+            "Astral Recall",
+            "Skill 2",
+            "cooldown",
+            "Novaria",
+            "buff"
+          ],
+          "hero": "Novaria"
+        },
+        {
+          "detail": "スキル1 Frostmoon Shieldの基礎シールド 400-700→400-900。",
+          "en_keywords": [
+            "Frostmoon Shield",
+            "Skill 1",
+            "shield",
+            "Esmeralda",
+            "buff"
+          ],
+          "hero": "Esmeralda"
+        },
+        {
+          "detail": "ウルト Consecrationの移動速度60%が2秒後に10%へ減衰→20%へ減衰。",
+          "en_keywords": [
+            "Consecration",
+            "Ultimate",
+            "movement speed",
+            "decay",
+            "Uranus",
+            "buff"
+          ],
+          "hero": "Uranus"
+        },
+        {
+          "detail": "スキル2 Shield of Spiritのクールダウン 10-5秒→7-5秒。",
+          "en_keywords": [
+            "Shield of Spirit",
+            "Skill 2",
+            "cooldown",
+            "Baxia",
+            "buff"
+          ],
+          "hero": "Baxia"
+        },
+        {
+          "detail": "スキル1 So-Called Teamworkの起爆ダメージ総物理攻撃ボーナス 160%→180%。",
+          "en_keywords": [
+            "So-Called Teamwork",
+            "Skill 1",
+            "damage",
+            "physical attack",
+            "Barats",
+            "buff"
+          ],
+          "hero": "Barats"
+        }
+      ],
+      "date": "2025-02-13",
+      "items": [
+        "Cursed Helmet バフ：パッシブCurseにBurning Soulごと対象のハイブリッド防御-3（3秒、最大3スタック）追加、価格 1760→1910。",
+        "Wishing Lantern 調整：パッシブButterfly Goddessの現在HP割合ダメージ 10%→8%、最低50魔法ダメージ（軽減前）を追加。",
+        "Radiant Armor バフ：パッシブHoly Blessingのスタッククールダウン 0.6秒→0.4秒。",
+        "Brute Force Breastplate 調整：物理防御 23→20、パッシブBrute Forceのスタックごと適応攻撃 6→8。",
+        "Ice Queen Wand の合成経路を最適化。"
+      ],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "Malefic Gunとの相性で好調なため、長射程の特徴を保ちつつ終盤ダメージを微減（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Malefic Gun",
+            "range",
+            "damage",
+            "Layla",
+            "nerf"
+          ],
+          "hero": "Layla"
+        },
+        {
+          "detail": "スキル1 Rhapsodyのクリープ・ミニオンへの弾ごと追加ダメージ 70→35。ウルト Death Sonataのダメージ 250-400+総物理攻撃80%→150-250+総物理攻撃100%。",
+          "en_keywords": [
+            "Rhapsody",
+            "Death Sonata",
+            "Skill 1",
+            "Ultimate",
+            "creep",
+            "minion",
+            "extra damage",
+            "damage",
+            "physical attack",
+            "Granger"
+          ],
+          "hero": "Granger"
+        },
+        {
+          "detail": "中盤〜終盤の戦闘能力を微減（出典で数値確認できず概要のみ）。",
+          "en_keywords": [
+            "Sun",
+            "nerf"
+          ],
+          "hero": "Sun"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [
+        "Hanzo"
+      ],
+      "search_text": "1.9.42e 2025-02-13 Selena Cici Karrie Novaria Esmeralda Uranus Baxia Barats Layla Granger Sun Hanzo Hanabi Cursed Helmet Wishing Lantern Radiant Armor Brute Force Breastplate Ice Queen Wand Patch 1.9.42e Hanzoをリワーク。8ヒーローをバフ、Layla・Granger・Sunをナーフ、Hanabiを調整。装備5件調整。 Selena Symbiosis Passive Skill 1 Skill 2 damage creep minion stun movement speed Selena パッシブ Symbiosisのマークダメージ クリープへ200%→クリープとミニオンへ250%。スキル1・2の操作性改善、エルフ形態スキル2の最大スタン時間短縮と弾速・移動速度ボーナス改善（出典で数値確認できず概要のみ）。 Cici Performer's Delight Passive Cici buff パッシブ Performer's Delightのスタック消失 全スタック即時→毎秒1スタック減少。 Karrie Spinning Light Wheel Skill 1 Karrie buff スキル1 Spinning Light Wheelの後隙を大幅短縮。 Novaria Astral Recall Skill 2 cooldown Novaria buff スキル2 Astral Recallのクールダウン 8秒→7秒、マナ 120-270→100-200。 Esmeralda Frostmoon Shield Skill 1 shield Esmeralda buff スキル1 Frostmoon Shieldの基礎シールド 400-700→400-900。 Uranus Consecration Ultimate movement speed decay Uranus buff ウルト Consecrationの移動速度60%が2秒後に10%へ減衰→20%へ減衰。 Baxia Shield of Spirit Skill 2 cooldown Baxia buff スキル2 Shield of Spiritのクールダウン 10-5秒→7-5秒。 Barats So-Called Teamwork Skill 1 damage physical attack Barats buff スキル1 So-Called Teamworkの起爆ダメージ総物理攻撃ボーナス 160%→180%。 Layla Malefic Gun range damage Layla nerf Malefic Gunとの相性で好調なため、長射程の特徴を保ちつつ終盤ダメージを微減（出典で数値確認できず概要のみ）。 Granger Rhapsody Death Sonata Skill 1 Ultimate creep minion extra damage damage physical attack Granger スキル1 Rhapsodyのクリープ・ミニオンへの弾ごと追加ダメージ 70→35。ウルト Death Sonataのダメージ 250-400+総物理攻撃80%→150-250+総物理攻撃100%。 Sun Sun nerf 中盤〜終盤の戦闘能力を微減（出典で数値確認できず概要のみ）。 Hanzo Ame Habakiri Dark Ninjutsu Ninjutsu Demon Feast Lord Soul Reap Dark Mist Mist Kinjutsu リワーク。パッシブ Ame no Habakiri：通常攻撃/スキルでDark Ninjutsuを最大5スタック、スタックごとにスキル1ダメージ増加。スキル1 Ninjutsu: Demon Feast：最大スタック対象のみ使用可、通常クリープは即捕食してHP回復、ヒーローへ物理ダメージ、タートル/Lordへ確定ダメージ。スキル2 Ninjutsu: Soul Reap：突進しDark Mistを残して物理ダメージ＋スロウ、Mist内で移動速度上昇。ウルト Kinjutsu: Pinnacle Ninja：本体（無敵）を残してHanekageで戦闘、毎秒エネルギー消費、再発動/Hanekage死亡で帰還（対象不可＋小回復）、Hanekage死亡時は移動速度-50%と6秒位置表示。Demon Blood蓄積なしで発動可。 Hanabi Ninjutsu Equinox Soul Scroll Passive Skill 2 damage base damage Hanabi adjustment パッシブ Ninjutsu: Equinoxの跳弾ダメージ 初回40%・以降前回85%→全跳弾が初回30%。スキル2 Ninjutsu: Soul Scrollの基礎ダメージ 450-600→350-600。 Cursed Helmet バフ：パッシブCurseにBurning Soulごと対象のハイブリッド防御-3（3秒、最大3スタック）追加、価格 1760→1910。 Cursed Helmet Curse Burning Soul Wishing Lantern 調整：パッシブButterfly Goddessの現在HP割合ダメージ 10%→8%、最低50魔法ダメージ（軽減前）を追加。 Wishing Lantern Butterfly Goddess Radiant Armor バフ：パッシブHoly Blessingのスタッククールダウン 0.6秒→0.4秒。 Radiant Armor Holy Blessing Brute Force Breastplate 調整：物理防御 23→20、パッシブBrute Forceのスタックごと適応攻撃 6→8。 Brute Force Breastplate Brute Force Ice Queen Wand の合成経路を最適化。 Ice Queen Wand 味方Jawheadに投げられた際のThrow Forbidden購入リマインダーの発動条件を調整（各試合初回のみ表示）。 Jawhead Throw Forbidden BeatrixがBennett使用時の通常攻撃速度が距離で変わる問題を修正。 Beatrix Bennett",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.42e",
+      "summary": "Hanzoをリワーク。8ヒーローをバフ、Layla・Granger・Sunをナーフ、Hanabiを調整。装備5件調整。",
+      "title": "Patch 1.9.42e",
+      "version": "1.9.42e"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [
+        "2月StarLight限定スキンの命名ミスを修正（Irithel \"Rosy Knight\" / \"Neon Knight\"）。"
+      ],
+      "buffs": [],
+      "date": "2025-02-07",
+      "items": [],
+      "modes": [],
+      "nerfs": [],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "1.9.42d 2025-02-07 Patch 1.9.42d ヒーロー・装備・戦場のバランス変更なし。2月StarLight限定スキンの命名ミス修正のみ。 2月StarLight限定スキンの命名ミスを修正（Irithel \"Rosy Knight\" / \"Neon Knight\"）。 StarLight Irithel Rosy Knight Neon Knight",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.42d",
+      "summary": "ヒーロー・装備・戦場のバランス変更なし。2月StarLight限定スキンの命名ミス修正のみ。",
+      "title": "Patch 1.9.42d",
+      "version": "1.9.42d"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [],
+      "buffs": [],
+      "date": "2025-02-01",
+      "items": [],
+      "modes": [
+        "Battlefield Draft：2025-02-07〜03-13に再開催。新戦場効果Element Eye（90秒ごとにジャングルへ4個出現、取得で滑空＋特殊バフ）、Healing Turret/Lord's Aura/Everlasting Turtleも復活。Competing StageではMLBB Rising OpenとEpic以上のランク戦で戦場効果が有効。"
+      ],
+      "nerfs": [],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "1.9.42c 2025-02-01 Battlefield Draft Patch 1.9.42c ヒーロー・装備のバランス変更なし。Battlefield Draftイベントの再開催告知のみ。 Battlefield Draft：2025-02-07〜03-13に再開催。新戦場効果Element Eye（90秒ごとにジャングルへ4個出現、取得で滑空＋特殊バフ）、Healing Turret/Lord's Aura/Everlasting Turtleも復活。Competing StageではMLBB Rising OpenとEpic以上のランク戦で戦場効果が有効。 Battlefield Draft Element Eye Healing Turret Lord's Aura Everlasting Turtle Competing Stage MLBB Rising Open Epic",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.42c",
+      "summary": "ヒーロー・装備のバランス変更なし。Battlefield Draftイベントの再開催告知のみ。",
+      "title": "Patch 1.9.42c",
+      "version": "1.9.42c"
+    },
+    {
+      "adjustments": [],
+      "battlefield": [
+        "Clintのウルト再チャージ時間がスキルレベルで短縮されない問題を修正。"
+      ],
+      "buffs": [
+        {
+          "detail": "スキル1 Spinning Light Wheelの球体速度 7→9。",
+          "en_keywords": [
+            "Spinning Light Wheel",
+            "Skill 1",
+            "Karrie",
+            "buff"
+          ],
+          "hero": "Karrie"
+        },
+        {
+          "detail": "ウルト Curtain Callの減衰率 20-30%→25-45%（単体拘束時のダメージ増加）。",
+          "en_keywords": [
+            "Curtain Call",
+            "Ultimate",
+            "decay",
+            "immobilize",
+            "damage",
+            "Cici",
+            "buff"
+          ],
+          "hero": "Cici"
+        }
+      ],
+      "date": "2025-01-01",
+      "items": [],
+      "modes": [],
+      "nerfs": [
+        {
+          "detail": "スキル2 Chrono Dashの強化通常攻撃ダメージ 225-350+総物理攻撃100%+総魔力100%→200-315+総物理攻撃90%+総魔力90%。",
+          "en_keywords": [
+            "Chrono Dash",
+            "Skill 2",
+            "enhanced basic attack",
+            "basic attack",
+            "damage",
+            "physical attack",
+            "magic power",
+            "Harith",
+            "nerf"
+          ],
+          "hero": "Harith"
+        },
+        {
+          "detail": "スキル2 Art of Huntingのクールダウン 6-4.5秒→7-5.5秒。",
+          "en_keywords": [
+            "Art of Hunting",
+            "Skill 2",
+            "cooldown",
+            "Hilda",
+            "nerf"
+          ],
+          "hero": "Hilda"
+        }
+      ],
+      "new_hero": [],
+      "revamp": [],
+      "search_text": "1.9.42b 2025-01-01 Karrie Cici Harith Hilda Patch 1.9.42b Karrie・Ciciをバフ、Harith・Hildaをナーフ。バグ修正1件。 Karrie Spinning Light Wheel Skill 1 Karrie buff スキル1 Spinning Light Wheelの球体速度 7→9。 Cici Curtain Call Ultimate decay immobilize damage Cici buff ウルト Curtain Callの減衰率 20-30%→25-45%（単体拘束時のダメージ増加）。 Harith Chrono Dash Skill 2 enhanced basic attack basic attack damage physical attack magic power Harith nerf スキル2 Chrono Dashの強化通常攻撃ダメージ 225-350+総物理攻撃100%+総魔力100%→200-315+総物理攻撃90%+総魔力90%。 Hilda Art of Hunting Skill 2 cooldown Hilda nerf スキル2 Art of Huntingのクールダウン 6-4.5秒→7-5.5秒。 Clintのウルト再チャージ時間がスキルレベルで短縮されない問題を修正。 Clint",
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/1.9.42b",
+      "summary": "Karrie・Ciciをバフ、Harith・Hildaをナーフ。バグ修正1件。",
+      "title": "Patch 1.9.42b",
+      "version": "1.9.42b"
     }
   ],
-  "source_note": "正式サーバー（Original Server）のみ。アドバンスサーバーは含まない。2026年分の正式サーバーパッチを網羅。出典は各パッチのsource_url参照。ソース間でヒーロー数の数え方が食い違う場合がある（スキル行単位かヒーロー単位か）。数値は出典で確認できたもののみを記載し、確認できない数値は作っていない。",
-  "updated_at": "2026-12-10"
+  "source_note": "正式サーバー（Original Server）のみ。アドバンスサーバーは含まない。2025〜2026年分の正式サーバーパッチを収録（2024年以前は未収録、今後1年ずつ追加予定）。出典は各パッチのsource_url参照。ソース間でヒーロー数の数え方（スキル行単位かヒーロー単位か）やバージョン表記・日付が食い違う場合があり、食い違いは各パッチのsummary/detailに注記した。数値は出典で確認できたもののみを記載し、確認できない数値は作っていない。",
+  "updated_at": "2026-12-15"
 }
