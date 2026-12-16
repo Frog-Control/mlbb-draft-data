@@ -3,6 +3,592 @@
     {
       "adjustments": [
         {
+          "detail": "スキル2基礎ダメージ 150/180/210/240/270/300→130/155/185/220/260/305。ウルト基礎ダメージ 300/425/550→300/425/600、強化通常攻撃ダメージ 100/150/200(+物理攻撃70%)→100/150/240(+物理攻撃60%)。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "enhanced basic attack",
+            "basic attack",
+            "physical attack",
+            "Freya",
+            "adjustment"
+          ],
+          "hero": "Freya"
+        },
+        {
+          "detail": "パッシブ強化通常攻撃 Circle Strikeダメージ 物理攻撃152-180%→100(+レベル×25)(+物理攻撃75%)、ヒーロー命中時HP回復 最大HP7.2-10%→5-12%（レベル比例）。スキル1の後隙を少し短縮し、強化スキル1の弾速を少し増加。スキル1ダメージ 240/296/352/408/464/520(+物理攻撃60%)→200/270/315/365/420/480(+物理攻撃70%)。",
+          "en_keywords": [
+            "Circle Strike",
+            "Passive",
+            "Skill 1",
+            "enhanced basic attack",
+            "basic attack",
+            "damage",
+            "physical attack",
+            "HP regen",
+            "healing",
+            "Dyrroth"
+          ],
+          "hero": "Dyrroth"
+        },
+        {
+          "detail": "スキル1・2基礎ダメージ 280/320/360/400/440/480→280/320/370/430/500/580。分身（Doppelganger）が受けるダメージ 150%→180%。※正式版パッチノートに基礎HP・基礎物理攻撃力の変更記載はない（ゲーム内ではLv1 HP2600・物理攻撃121を確認済みで、アドバンス値と一致）。",
+          "en_keywords": [
+            "Doppelganger",
+            "Skill 1",
+            "base damage",
+            "damage",
+            "base HP",
+            "physical attack",
+            "Sun",
+            "adjustment"
+          ],
+          "hero": "Sun"
+        },
+        {
+          "detail": "ロール表記 Fighter / Tank→Tank / Fighter。数値変更の記載なし。",
+          "en_keywords": [
+            "Fighter",
+            "Tank",
+            "Fredrinn",
+            "adjustment"
+          ],
+          "hero": "Fredrinn"
+        },
+        {
+          "detail": "ウルトで味方に付着した際のミニマップ表示を改善。付着するとAngelaの肖像は消え、味方の肖像に付着マーカーが表示される。数値変更の記載なし。",
+          "en_keywords": [
+            "Angela",
+            "Ultimate",
+            "adjustment"
+          ],
+          "hero": "Angela"
+        },
+        {
+          "detail": "強化通常攻撃がダメージを与えた後ではなく使用した時点で即座に消費されるよう変更。数値変更の記載なし。",
+          "en_keywords": [
+            "enhanced basic attack",
+            "basic attack",
+            "damage",
+            "Khufra",
+            "adjustment"
+          ],
+          "hero": "Khufra"
+        }
+      ],
+      "battlefield": [
+        "EXPレーン攻城ミニオン：2-5分のEXPを大幅に増加。",
+        "バトルスペル Retribution調整：能動ダメージ 750(+レベル×150)→1000(+試合時間×200、分の切り捨て)。5分後のクリープ報酬+60%を削除。Blessingは、クリープ撃破・ヒーローキル・アシスト合計15回で物理攻撃10・魔力10・最大HP100→1回ごとに適応攻撃2（マークスマン/メイジ/ファイター/アサシン）または最大HP25（タンク/サポート）、最大40スタックに変更。",
+        "ジャングルエリア：試合開始2分間→5分間、敵ジャングル内の味方ヒーローが受けるダメージ+20%。",
+        "タートル調整：シールド中のステータスボーナス 物理攻撃(20+レベル×2)・魔力(25+レベル×4)→適応攻撃(25+レベル×3)。",
+        "バウンティ計算を調整し、小さなゴールド差がバウンティで急に消えにくく、大きく負けている側が逆転しやすくした。序盤18分の復活時間をわずかに短縮。6個の上位装備購入後にポーション推奨を表示。",
+        "Mythical Honor戦場：Melissaを除外。Ixiaスキル2クールダウン 11-9秒→9-7秒。",
+        "スキル説明文の改善：Bruno・Alpha・Yi Sun-shin・Argus・Pharsa・Gusion・Belerickら70体の説明を整理。",
+        "戦場効果 Golden Turret調整：内側・基地タレットの追加HPを削除し、全タレットの複合防御を大幅に増加（20分頃に0まで逓減）。Healing Turtle調整：タートル随伴者1体あたりのタレットへの真ダメージ 1000→1500。",
+        "操作最適化：方向照準インジケーター、固定カメラオフセット、Gatotkacaウルト中のカメラ挙動を改善。スキル視界効果のバグ修正・説明整理（Yu Zhong・Barats・Ixia・Beatrix・Cici・Gloo・Xavier）。",
+        "ランク戦：S42は12月15日21:59:59終了、S43は12月16日00:00:00開始（サーバー時間）。S43シーズンスキンはKhufra「Count of Curses」。準備画面を刷新し、Needed LaneをBounty Laneに置き換え、ヒーローネームカードとレーン絞り込みを追加。",
+        "連続スキル使用時に方向・着地点がインジケーターとずれるバグを修正（Yi Sun-shin・Suyou・Gatotkaca・Kimmy・Barats・Esmeralda・Alpha・Luo Yi）。"
+      ],
+      "buffs": [
+        {
+          "detail": "スキル1 Scytheダメージ 280/320/360/400/440/480(+物理攻撃110%)→250/290/340/400/470/550(+物理攻撃120%)、Shockwaveダメージ 140/160/180/200/220/240(+物理攻撃55%)→125/145/170/200/235/275(+物理攻撃60%)。スキル2の1ヒットダメージ 60-185(+物理攻撃55%)→85-185(+物理攻撃35%)。ウルト基礎ダメージ 600/900/1200→600/825/1200、クールダウン 40-30秒→36-24秒。",
+          "en_keywords": [
+            "Scythe",
+            "Shockwave",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "base damage",
+            "cooldown",
+            "Ruby"
+          ],
+          "hero": "Ruby"
+        },
+        {
+          "detail": "スキル2ダメージ 120/132/144/156/168/180(+物理攻撃100%)→130/150/175/205/240/280(+物理攻撃80%)。ウルト基礎ダメージ 300/450/600→300/450/700。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "base damage",
+            "Argus",
+            "buff"
+          ],
+          "hero": "Argus"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 155/175/195/215/235/255→140/165/195/230/270/315、魔力ボーナス 30%→60%。ウルト基礎HP回復 200/300/400→200/350/600。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "magic power",
+            "base HP",
+            "HP regen",
+            "healing",
+            "Uranus",
+            "buff"
+          ],
+          "hero": "Uranus"
+        },
+        {
+          "detail": "スキル1 Pulverizeダメージ 400/480/560/640/720/800→500/540/590/650/720/800。スキル2強化状態の持続時間が誤っていたバグを修正。",
+          "en_keywords": [
+            "Pulverize",
+            "Skill 1",
+            "Skill 2",
+            "damage",
+            "duration",
+            "Lukas",
+            "buff"
+          ],
+          "hero": "Lukas"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 200/250/300/350/400/450→200/250/310/380/460/550。",
+          "en_keywords": [
+            "Skill 1",
+            "base damage",
+            "damage",
+            "Aldous",
+            "buff"
+          ],
+          "hero": "Aldous"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 25/40/55/70/85/100→60/75/95/120/150/185、物理攻撃ボーナス 60%→40%。ウルトの炎ダメージ（1ヒット） 90/100/110(+追加物理攻撃60%)(+魔力45%)→40/55/80(+物理攻撃40%)(+魔力40%)、爆発の基礎真ダメージ 300/500/700→300/500/800。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "physical attack",
+            "magic power",
+            "true damage",
+            "X.Borg",
+            "buff"
+          ],
+          "hero": "X.Borg"
+        },
+        {
+          "detail": "スキル2基礎ダメージ 165/183/201/219/237/255→150/170/195/225/260/300。ウルト基礎ダメージ 350/500/650→350/500/700。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Silvanna",
+            "buff"
+          ],
+          "hero": "Silvanna"
+        },
+        {
+          "detail": "スキル1内円基礎ダメージ 220/280/340/400→200/260/340/440。ウルト基礎最大HP増加 1000/1500/2000→1000/1500/2250。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Yu Zhong",
+            "buff"
+          ],
+          "hero": "Yu Zhong"
+        },
+        {
+          "detail": "パッシブ強化通常攻撃の追加ダメージ 対象最大HPの約4-6%→約4-8%（レベル比例）、シールド 自身最大HPの約8-12%→約8-16%（レベル比例）。スキル1基礎ダメージ 200/260/320/380/440/500→200/240/290/350/420/500、Phantom Seer基礎ダメージ 100/130/160/190/220/250→100/120/145/175/210/250。ウルト基礎ダメージ 250/375/500→250/325/525、対象最大HP比例ダメージ 5%/7.5%/10%→5%/7%/10%、基礎HP回復 50/50/50→50/70/100。",
+          "en_keywords": [
+            "Phantom Seer",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "enhanced basic attack",
+            "basic attack",
+            "extra damage",
+            "damage",
+            "shield",
+            "base damage"
+          ],
+          "hero": "Phoveus"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 225/270/315/360/405/450→210/255/308/369/438/515。ウルト通常攻撃ダメージ 35/50/65(+物理攻撃75%)(+魔力25%)→130/160/210(+魔力25%)、基礎シールド 350/500/650→350/500/750。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "basic attack",
+            "physical attack",
+            "magic power",
+            "shield",
+            "Edith",
+            "buff"
+          ],
+          "hero": "Edith"
+        },
+        {
+          "detail": "スキル2基礎ダメージ 135/165/195/225/255/285→135/160/190/225/265/310、基礎HP回復 70/110/150/190/230/270→70/100/135/175/220/270。ウルトダメージ 400/600/800(+物理攻撃80%)→325/475/725(+物理攻撃100%)。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "base HP",
+            "HP regen",
+            "healing",
+            "physical attack",
+            "Arlott",
+            "buff"
+          ],
+          "hero": "Arlott"
+        },
+        {
+          "detail": "スキル1 Strike基礎ダメージ 140/156/172/188/204/220→130/150/175/205/240/280、Lunge基礎ダメージ 240/280/320/360/400/440→220/260/308/364/428/500。ウルト Thunder形態への上昇時1ヒット基礎ダメージ 140/170/200→120/165/240、Strikeダメージ（1ヒット） 60/80/100(+物理攻撃40%)→88/121/176(+物理攻撃30%)。Torrent形態への上昇時1ヒット基礎ダメージ 250/350/450→250/350/500、Strikeダメージ（1ヒット） 100/125/150(+総HP6%)→120/165/240(+総HP5%)。",
+          "en_keywords": [
+            "Strike",
+            "Lunge",
+            "Thunder",
+            "Torrent",
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "physical attack",
+            "Sora"
+          ],
+          "hero": "Sora"
+        },
+        {
+          "detail": "スキル2基礎ダメージ 350/390/430/470/510/550→300/350/410/480/560/650。ウルト基礎ダメージ 500/600/700→475/650/950、追加HP比例ダメージ 20%→15%。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Alice",
+            "buff"
+          ],
+          "hero": "Alice"
+        },
+        {
+          "detail": "パッシブ通常攻撃ダメージ 100(+物理攻撃80%)→100(+レベル×7)(+物理攻撃60%)、強化通常攻撃ダメージ（1ヒット） 80(+物理攻撃30%)→70(+レベル×5)(+物理攻撃20%)、強化通常攻撃HP回復（1ヒット） 50(+物理攻撃20%)→50(+レベル×3)(+物理攻撃15%)。スキル1物理攻撃ボーナス 80%→60%。スキル2ダメージ 250/290/330/370/410/450(+物理攻撃60%)→250/290/340/400/470/550(+物理攻撃80%)。ウルト攻撃速度ボーナス 35%/45%/55%→35%/50%/75%。",
+          "en_keywords": [
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "basic attack",
+            "damage",
+            "physical attack",
+            "enhanced basic attack",
+            "HP regen",
+            "healing"
+          ],
+          "hero": "Zilong"
+        },
+        {
+          "detail": "パッシブ強化通常攻撃ダメージ 物理攻撃180%→100(+レベル×16+物理攻撃120%)。スキル1基礎ダメージ（1ヒット） 180/200/220/240/260/280→165/190/220/255/295/340。ウルト Roundhouse Kickダメージ 400/500/600(+追加物理攻撃200%)→175/240/350(+物理攻撃160%)、Chaseダメージ 480/580/680(+追加物理攻撃240%)→215/280/390(+物理攻撃200%)。",
+          "en_keywords": [
+            "Roundhouse Kick",
+            "Chase",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "enhanced basic attack",
+            "basic attack",
+            "damage",
+            "physical attack",
+            "base damage"
+          ],
+          "hero": "Chou"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 140/165/190/215/240/265→130/155/185/220/260/305、強化スキル1基礎ダメージ 250/280/310/340/370/400→230/280/330/380/430/480。ウルト Leaping Slash基礎ダメージ 300/400/500→300/420/600、Heavy Sword Slashダメージ（1-2ヒット目） 345/445/545→340/470/680、（3ヒット目） 440/580/720→440/605/880。",
+          "en_keywords": [
+            "Leaping Slash",
+            "Heavy Sword Slash",
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Lapu-Lapu",
+            "buff"
+          ],
+          "hero": "Lapu-Lapu"
+        },
+        {
+          "detail": "スキル1ダメージ（1ヒット） 135/160/185/210/235/260(+物理攻撃30%)→115/135/160/190/225/265(+物理攻撃50%)。ウルト基礎ダメージ 350/475/600→350/480/700。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "base damage",
+            "Jawhead",
+            "buff"
+          ],
+          "hero": "Jawhead"
+        },
+        {
+          "detail": "パッシブ Lavaダメージ 55(+レベル×8)(+物理攻撃60%)→60(+レベル×10)(+物理攻撃50%)。スキル1投擲基礎ダメージ 120/150/180/210/240/270→120/140/165/195/230/270、持続基礎ダメージ 45/52/59/66/73/80→40/48/58/70/84/100。ウルト爆発基礎ダメージ 300/390/480→300/425/600、持続基礎ダメージ 30/45/60→30/42/60、最大HP増加 800/1000/1200→800/1100/1600、攻撃速度ボーナス 60%/80%/100%→50%/70%/100%。",
+          "en_keywords": [
+            "Lava",
+            "Passive",
+            "Skill 1",
+            "Ultimate",
+            "damage",
+            "physical attack",
+            "base damage",
+            "attack speed",
+            "Thamuz",
+            "buff"
+          ],
+          "hero": "Thamuz"
+        },
+        {
+          "detail": "パッシブ起爆ダメージ 400(+自身最大HP6%)→300(+レベル×20)(+自身最大HP6%)。スキル2と強化通常攻撃の基礎ダメージ 100/120/140/160/180/200→100/120/145/175/210/250。",
+          "en_keywords": [
+            "Passive",
+            "Skill 2",
+            "damage",
+            "enhanced basic attack",
+            "basic attack",
+            "base damage",
+            "Minsitthar",
+            "buff"
+          ],
+          "hero": "Minsitthar"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 300/345/390/435/480/525→280/325/380/445/520/605。ウルト合計基礎ダメージ 880/1100/1320→880/1210/1760。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Guinevere",
+            "buff"
+          ],
+          "hero": "Guinevere"
+        },
+        {
+          "detail": "スキル2基礎物理ダメージ 240/280/320/360/400/440→220/255/300/355/420/495、基礎魔法ダメージ 300/350/400/450/500/550→280/325/380/445/520/605。ウルト基礎物理・魔法ダメージ 350/500/650→350/500/750。",
+          "en_keywords": [
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "Esmeralda",
+            "buff"
+          ],
+          "hero": "Esmeralda"
+        },
+        {
+          "detail": "スキル2第3撃基礎ダメージ 225/270/315/360/405/450→225/270/320/375/435/500。ウルト Ground Slam基礎ダメージ 300/450/600→300/450/700、Pull基礎ダメージ 150/200/250→150/200/300。",
+          "en_keywords": [
+            "Ground Slam",
+            "Pull",
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Terizla",
+            "buff"
+          ],
+          "hero": "Terizla"
+        },
+        {
+          "detail": "スキル1 Shadowダメージ 200/240/280/320/360/400→200/240/290/350/420/500、Slashダメージ 75/100/125/150/175/200→75/90/110/135/165/200。ウルト基礎ダメージ 1560/1820/2080→1560/1885/2405。",
+          "en_keywords": [
+            "Shadow",
+            "Slash",
+            "Skill 1",
+            "Ultimate",
+            "damage",
+            "base damage",
+            "Benedetta",
+            "buff"
+          ],
+          "hero": "Benedetta"
+        },
+        {
+          "detail": "パッシブの効果範囲を全ダメージ増加からスキル・通常攻撃ダメージのみに変更。スキル1クールダウン 14-10秒→10-8秒。スキル2基礎ダメージ 220-370→220-420。ウルトクールダウン 36-28秒→27-21秒、基礎ダメージ 350-500→300-500。",
+          "en_keywords": [
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "damage",
+            "basic attack",
+            "cooldown",
+            "base damage",
+            "Lancelot",
+            "buff"
+          ],
+          "hero": "Lancelot"
+        },
+        {
+          "detail": "Mythical Honor限定だったボーナスを全ランクへ拡張。スキル1クールダウン 5-3.5秒→4-2.5秒。スキル2クールダウン 9-6秒→7.5-6秒。",
+          "en_keywords": [
+            "Mythical Honor",
+            "Skill 1",
+            "Skill 2",
+            "cooldown",
+            "Melissa",
+            "buff"
+          ],
+          "hero": "Melissa"
+        },
+        {
+          "detail": "パッシブの弱点露出時の追加ダメージ 67+レベル×3→63+レベル×7。",
+          "en_keywords": [
+            "Passive",
+            "extra damage",
+            "damage",
+            "Wanwan",
+            "buff"
+          ],
+          "hero": "Wanwan"
+        },
+        {
+          "detail": "スキルが敵ヒーローまたは召喚ユニットに当たるとEntanglementを2スタック獲得するよう変更。パッシブのEntanglement1スタックあたり攻撃速度 全レベル7.5%→4.5%+レベル×0.2%、移動速度 全レベル5%→3.5%+レベル×0.1%。",
+          "en_keywords": [
+            "Entanglement",
+            "Passive",
+            "attack speed",
+            "movement speed",
+            "Natan",
+            "buff"
+          ],
+          "hero": "Natan"
+        }
+      ],
+      "date": "2026-12-16",
+      "items": [],
+      "modes": [
+        "新モード Bang Bang Mode：12月24日開始予定。週替わりルールの高速5v5で、初週はBang Bang: Overdrive。",
+        "Brawl：ヒーローごとの与ダメージ・被ダメージ補正を調整（Sun・Yu Zhong・Edith・Cici・Lapu-Lapu・Julian・Sora・Paquito・Nana・Bruno・Kalea・Roger・Eudora・Hilda・Pharsa・Lunox・Cecilion・Luo Yi・Brody・Natan・Gloo・Obsidia）。"
+      ],
+      "nerfs": [
+        {
+          "detail": "パッシブ：クリープへのダメージではFeralを獲得しなくなる。スキルで対象のWoundを破壊できるようになり、ミニオンへのスキルダメージでもWoundを付与。Wound破壊後の強化通常攻撃回数 3→2、強化通常攻撃ダメージ 対象最大HPの(2+レベル×0.2+追加物理攻撃0.5%)%→(3.5+レベル×0.1+追加物理攻撃1%)%、HP回復 自身最大HPの(3+レベル×0.2)%→100+レベル×100（非ヒーローには50%）。Feral中のResilience獲得を削除、移動速度ボーナス 15%(+レベル×1%)→全レベル15%、攻撃速度ボーナス 15%+(レベル×1%)→全レベル60%。スキル1ダメージ 250/290/330/370/410/450(+物理攻撃55%)→200/230/270/320/380/450(+物理攻撃80%)、ミニオンへの追加ダメージを削除。スキル2：HPバーを失ってもクールダウンがリセットされなくなり、スロウ 50%・1秒→30%・1.5秒、ダメージ 60-240(+追加物理攻撃40%)→100-175(+物理攻撃25%)。ウルトダメージ 300/450/600(+追加HP50%)→200/350/600(+物理攻撃120%)、スタン持続時間 1秒→0.5秒。",
+          "en_keywords": [
+            "Feral",
+            "Wound",
+            "Resilience",
+            "Passive",
+            "Skill 1",
+            "Skill 2",
+            "Ultimate",
+            "creep",
+            "damage",
+            "minion"
+          ],
+          "hero": "Masha"
+        },
+        {
+          "detail": "スキル1 Oil基礎ダメージ 60/80/100/120/140/160→60/75/92/112/135/160、Detonationダメージ 120/160/200/240/280/320(+物理攻撃180%)→120/150/185/225/270/320(+物理攻撃150%)。ウルト Impact基礎ダメージ 120/160/200→120/160/240、Explosion基礎ダメージ 180/240/300→180/240/360。",
+          "en_keywords": [
+            "Oil",
+            "Detonation",
+            "Impact",
+            "Explosion",
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "physical attack",
+            "Barats"
+          ],
+          "hero": "Barats"
+        },
+        {
+          "detail": "スキル2 Jab基礎ダメージ 200/250/300/350/400/450→300/330/360/390/420/450、物理攻撃ボーナス 165%→80%/95%/113%/134%/158%/185%。強化Jab基礎ダメージ 300/400/500/600/700/800→450/520/590/660/730/800、物理攻撃ボーナス 210%→100%/120%/144%/172%/204%/240%。ウルトクールダウン 15-12秒→18-12秒。",
+          "en_keywords": [
+            "Jab",
+            "Skill 2",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "physical attack",
+            "cooldown",
+            "Paquito",
+            "nerf"
+          ],
+          "hero": "Paquito"
+        },
+        {
+          "detail": "スキル1基礎ダメージ 65/70/75/80/85/90→65/70/76/83/91/100、対象最大HP比例ダメージ 3.5%/3.8%/4.1%/4.4%/4.7%/5%→3%/3.3%/3.7%/4.2%/4.8%/5.5%。ウルト第2撃ダメージ比率（単体） 25%/35%/45%→25%/32.5%/45%。",
+          "en_keywords": [
+            "Skill 1",
+            "Ultimate",
+            "base damage",
+            "damage",
+            "Cici",
+            "nerf"
+          ],
+          "hero": "Cici"
+        },
+        {
+          "detail": "パッシブ Rift起爆ダメージ 240(+追加物理攻撃140%)→210(+追加物理攻撃125%)。スキル1基礎ダメージ 230-480→230-430。",
+          "en_keywords": [
+            "Rift",
+            "Passive",
+            "Skill 1",
+            "damage",
+            "physical attack",
+            "base damage",
+            "Nolan",
+            "nerf"
+          ],
+          "hero": "Nolan"
+        },
+        {
+          "detail": "基礎物理攻撃力 120→112。スキル1ダメージ 325-500(+物理攻撃80%)→275-450(+物理攻撃70%)。",
+          "en_keywords": [
+            "Skill 1",
+            "physical attack",
+            "damage",
+            "Obsidia",
+            "nerf"
+          ],
+          "hero": "Obsidia"
+        },
+        {
+          "detail": "パッシブ第3撃強化通常攻撃基礎ダメージ 120→100、HP回復 最大HP12%→(9+レベル×0.2)%。スキル1基礎ダメージ 200-450→150-400。",
+          "en_keywords": [
+            "Passive",
+            "Skill 1",
+            "enhanced basic attack",
+            "basic attack",
+            "base damage",
+            "damage",
+            "HP regen",
+            "healing",
+            "Kalea",
+            "nerf"
+          ],
+          "hero": "Kalea"
+        }
+      ],
+      "new_hero": [
+        "Dori"
+      ],
+      "revamp": [],
+      "server": "original",
+      "source_url": "https://mlbbhub.com/patch-notes/original/2.2.38",
+      "summary": "シーズン43「Whimsical Tour」開始パッチ。新ヒーローDori（ミッドレーンのメイジ、ウルトなしで3スキルをLv1から取得可能）を追加し、27体をバフ、7体をナーフ、6体を調整した（EXPレーン調整に伴いスキルレベル上昇の恩恵を増やす変更が中心）。戦場ではRetribution・タートル・バウンティ計算などを調整し、Needed LaneをBounty Laneに置き換え、準備画面を刷新。新モードBang Bang Modeは12月24日開始。出典はmlbbhubの正式サーバー版ページ（Original Server、2026-12-16）で、個別数値は同ページで確認した。",
+      "title": "Patch 2.2.38",
+      "version": "2.2.38"
+    },
+    {
+      "adjustments": [
+        {
           "detail": "バグ修正。スキル2のダメージが一部の場合にレベルで伸びない問題を修正。パッシブの説明文の数値を訂正。バランス変更ではない。",
           "en_keywords": [
             "Skill 2",
@@ -26720,6 +27306,6 @@
       "version": "1.3.90"
     }
   ],
-  "source_note": "正式サーバー（Original Server）のみ。アドバンスサーバーは含まない。2019〜2026年分の正式サーバーパッチ120件を収録（2019-06-27〜2026-12-02）。出典は各パッチのsource_url参照。ソース間でヒーロー数の数え方（スキル行単位かヒーロー単位か）やバージョン表記・日付が食い違う場合があり、食い違いは各パッチのsummary/detailに注記した。数値は出典で確認できたもののみを記載し、確認できない数値は作っていない。ヒーロー名は現在の名称で統一し、当時名称と違う場合は注記して両名称で検索できるようにした。",
-  "updated_at": "2026-12-15"
+  "source_note": "正式サーバー（Original Server）のみ。アドバンスサーバーは含まない。2019〜2026年分の正式サーバーパッチ121件を収録（2019-06-27〜2026-12-16）。出典は各パッチのsource_url参照。ソース間でヒーロー数の数え方（スキル行単位かヒーロー単位か）やバージョン表記・日付が食い違う場合があり、食い違いは各パッチのsummary/detailに注記した。数値は出典で確認できたもののみを記載し、確認できない数値は作っていない。ヒーロー名は現在の名称で統一し、当時名称と違う場合は注記して両名称で検索できるようにした。",
+  "updated_at": "2026-12-16"
 }
